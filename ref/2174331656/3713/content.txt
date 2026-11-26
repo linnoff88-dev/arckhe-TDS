@@ -10,7 +10,7 @@ Midias baixadas: 7
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:40:16+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3737_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3737_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:39:45+00:00
 Texto:
 =============
@@ -26,7 +26,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:39:38+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3735_003.jpg
@@ -34,7 +34,7 @@ Midia: MessageMediaPhoto -> photo_3735_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:39:35+00:00
 Texto:
 ================
@@ -42,7 +42,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:34:33+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3733_005.jpg
@@ -50,7 +50,7 @@ Midia: MessageMediaPhoto -> photo_3733_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:31:23+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3732_006.jpg
@@ -58,7 +58,7 @@ Midia: MessageMediaPhoto -> photo_3732_006.jpg
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:12:34+00:00
 Texto:
 ===================
@@ -66,7 +66,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:12:32+00:00
 Texto:
 =====================
@@ -74,7 +74,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:12:26+00:00
 Texto:
 (ROI).
@@ -176,7 +176,7 @@ Garantir o envolvimento da equipe e preparar o ambiente para uma transiçêo sua
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:12:26+00:00
 Texto:
 **7 passos** com **4 tópicos para cada um**, trazendo:
@@ -284,7 +284,7 @@ Desenvolver um roadmap com as automações organizadas por prioridade, impacto e
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:05:56+00:00
 Texto:
 ==============
@@ -292,7 +292,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:05:53+00:00
 Texto:
 ==================
@@ -300,7 +300,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:04:58+00:00
 Texto:
 ==================
@@ -308,7 +308,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T23:04:54+00:00
 Texto:
 **Processo de Auditoria de IA** em 7 etapas, com exemplos práticos e recomendações. Resumo:
@@ -353,7 +353,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:58:54+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Prompt Advisers AI Audit .pdf
@@ -361,7 +361,7 @@ Midia: MessageMediaDocument -> Prompt Advisers AI Audit .pdf
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:58:33+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3722_016.jpg
@@ -369,7 +369,7 @@ Midia: MessageMediaPhoto -> photo_3722_016.jpg
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:54+00:00
 Texto:
 MasterClass m2 - Auditoria Processo e Estrutura
@@ -377,7 +377,7 @@ MasterClass m2 - Auditoria Processo e Estrutura
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:52+00:00
 Texto:
 .
@@ -385,7 +385,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:52+00:00
 Texto:
 .
@@ -393,7 +393,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:52+00:00
 Texto:
 .
@@ -401,7 +401,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:52+00:00
 Texto:
 ..
@@ -409,7 +409,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:51+00:00
 Texto:
 .
@@ -417,7 +417,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:51+00:00
 Texto:
 https://chatgpt.com/c/686afcf3-a384-8009-965a-30501357c144
@@ -426,7 +426,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:50+00:00
 Texto:
 1
@@ -434,7 +434,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T22:51:43+00:00
 Texto: [Sem texto]
 

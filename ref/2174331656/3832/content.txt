@@ -10,7 +10,7 @@ Midias baixadas: 2
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:37:58+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Resumo_Automacao_Consultoria.pdf
@@ -18,7 +18,7 @@ Midia: MessageMediaDocument -> Resumo_Automacao_Consultoria.pdf
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:37:51+00:00
 Texto:
 =============
@@ -26,7 +26,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:37:47+00:00
 Texto:
 alavras-chave, tom técnico, estrutura lógica, e até "jargões".
@@ -39,7 +39,7 @@ Cole um texto base → gere o estilo → aplique nos conteúdos futuros para man
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:37:47+00:00
 Texto:
 Abaixo está a explicaçêo de **cada ponto do vídeo** com **exemplos práticos e aplicaçêo direta**,
@@ -165,7 +165,7 @@ Grave um Loom ou use o Scribe (print + passo a passo interativo)
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:36:57+00:00
 Texto:
 =======
@@ -173,7 +173,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:36:54+00:00
 Texto:
 Os Assuntos
@@ -201,7 +201,7 @@ Os Assuntos
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:36:27+00:00
 Texto:
 ==============
@@ -209,7 +209,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:36:24+00:00
 Texto:
 ## **Resumo Geral**
@@ -299,7 +299,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:35:02+00:00
 Texto:
 Resumo de Consultoria - Perguntas e Respostas
@@ -307,7 +307,7 @@ Resumo de Consultoria - Perguntas e Respostas
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:35:00+00:00
 Texto:
 .
@@ -315,7 +315,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:34:59+00:00
 Texto:
 .
@@ -323,7 +323,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:34:59+00:00
 Texto:
 ..
@@ -331,7 +331,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:34:58+00:00
 Texto:
 https://chatgpt.com/c/68942725-06c0-832b-84db-ee65424ebec9
@@ -340,7 +340,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:34:57+00:00
 Texto:
 1
@@ -348,7 +348,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-07T04:34:46+00:00
 Texto: [Sem texto]
 

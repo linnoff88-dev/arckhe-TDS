@@ -10,7 +10,7 @@ Midias baixadas: 0
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:42+00:00
 Texto:
 ✅ **Checklist visual: “Sua empresa está pronta para IA?”**  
@@ -52,7 +52,7 @@ Para vender soluções mais caras, é essencial **provar o impacto financeiro e 
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:42+00:00
 Texto:
 Para captar PMEs que estêo no momento certo para inserir IA nos processos e justificar um valor mais alto devido à personalizaçêo, você precisa de uma estratégia focada em **educaçêo, diferenciaçêo e urgência**. Vou estruturar em **metodologia, canais e conteúdos**, com foco em **métricas claras de ROI**.
@@ -130,7 +130,7 @@ A estratégia para atrair esses clientes exige uma abordagem mista de **inbound 
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:28+00:00
 Texto:
 .
@@ -138,7 +138,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:24+00:00
 Texto:
 .
@@ -146,7 +146,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:23+00:00
 Texto:
 .
@@ -154,7 +154,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:22+00:00
 Texto:
 .
@@ -162,7 +162,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:20+00:00
 Texto:
 .
@@ -170,7 +170,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:19+00:00
 Texto:
 .
@@ -178,7 +178,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:16+00:00
 Texto:
 1
@@ -186,7 +186,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-15T18:05:11+00:00
 Texto: [Sem texto]
 

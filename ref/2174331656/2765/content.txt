@@ -10,7 +10,7 @@ Midias baixadas: 7
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-27T00:57:04+00:00
 Texto:
 https://www.youtube.com/live/aFH-gTVPG5s?si=j_rrN2EbS4PzCgnN
@@ -19,7 +19,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-27T00:56:56+00:00
 Texto:
 https://www.youtube.com/live/fCveeAs5yhw?si=Segg8d9-dRWXzBjO
@@ -28,7 +28,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-23T17:42:30+00:00
 Texto:
 https://www.youtube.com/live/8EjmoBmTGRk?si=now4KjXXGlgvHR4n
@@ -37,7 +37,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-23T17:42:09+00:00
 Texto:
 https://www.youtube.com/live/5fW1fiZ4jnQ?si=NUFNSO_J_-MNnpqe
@@ -46,7 +46,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-21T07:07:25+00:00
 Texto:
 https://www.youtube.com/live/RrL_kOMKZug?si=swlroxkEMFWUTZXj
@@ -55,7 +55,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-21T07:07:25+00:00
 Texto:
 https://www.youtube.com/live/AO3qmmbZ8Qo?si=YfcZ2MEjgg8iLBDP
@@ -64,7 +64,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-21T07:07:24+00:00
 Texto:
 https://www.youtube.com/live/aMRcp4nrl9E?si=xCunulpVY60AYV-H
@@ -73,7 +73,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-21T07:07:24+00:00
 Texto:
 Esta semana Marketing de Conteúdo 
@@ -83,7 +83,7 @@ Imagens, Avatares e Vídeos...
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-21T07:06:58+00:00
 Texto:
 Uma base sobre Avatares e sobre Automaçêo Make
@@ -91,7 +91,7 @@ Uma base sobre Avatares e sobre Automaçêo Make
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:44+00:00
 Texto:
 Vamos ver se consigo trazer as gravacoes das Lives
@@ -99,7 +99,7 @@ Vamos ver se consigo trazer as gravacoes das Lives
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:23+00:00
 Texto:
 Aqui está um plano de marketing detalhado focado em roupas usadas em bom estado, promovendo o consumo consciente e a moda sustentável. Este plano inclui os objetivos, a definiçêo do público-alvo, estratégias de conteúdo, ações para redes sociais, parcerias, além de métricas para monitoramento.
@@ -178,7 +178,7 @@ Criar uma imagem de marca que inspire a transformaçêo do guarda-roupa por meio
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:22+00:00
 Texto:
 9
@@ -186,7 +186,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:22+00:00
 Texto:
 8
@@ -194,7 +194,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:21+00:00
 Texto:
 67
@@ -202,7 +202,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:21+00:00
 Texto:
 6
@@ -210,7 +210,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:20+00:00
 Texto:
 5
@@ -218,7 +218,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:20+00:00
 Texto:
 4
@@ -226,7 +226,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:20+00:00
 Texto:
 23
@@ -234,7 +234,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:19+00:00
 Texto:
 2
@@ -242,7 +242,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:19+00:00
 Texto:
 1
@@ -250,7 +250,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-11T16:17:16+00:00
 Texto: [Sem texto]
 

@@ -10,7 +10,7 @@ Midias baixadas: 6
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:14:31+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4371_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4371_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:13:22+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4370_002.jpg
@@ -26,7 +26,7 @@ Midia: MessageMediaPhoto -> photo_4370_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:04:51+00:00
 Texto:
 abordagem**.
@@ -40,7 +40,7 @@ cria um novo tipo de consultoria: **educaçêo aplicada à realidade operacional
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:04:51+00:00
 Texto:
 **Ponto mais sensível e verdadeiro** de toda essa discussêo — algo que poucos consultores ou “mestres” admitem publicamente:
@@ -155,7 +155,7 @@ e a maioria dos mestres **nêo tem interesse em adaptar sua
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:03:23+00:00
 Texto:
 ============
@@ -163,7 +163,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:03:21+00:00
 Texto:
 Essa é uma pergunta muito madura — e a resposta, sendo **honesta e realista**, é: **em parte sim, mas com fortes limitações dos dois lados**.
@@ -244,7 +244,7 @@ Assim, o pequeno ganha o que precisa — e o mestre mantém seu tempo e valor.
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:02:58+00:00
 Texto:
 ================
@@ -252,7 +252,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:02:54+00:00
 Texto:
 cliente como um projeto corporativo personalizado.
@@ -286,7 +286,7 @@ Em vez de ser o “consultor que analisa”, ele se torna o **estrategista que f
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:02:54+00:00
 Texto:
 Excelente pergunta — e extremamente pertinente.
@@ -405,7 +405,7 @@ Mas **nêo vale a pena** se ele tratar cada pequeno
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:02:25+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4361_010.jpg
@@ -413,7 +413,7 @@ Midia: MessageMediaPhoto -> photo_4361_010.jpg
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:01:43+00:00
 Texto:
 =================
@@ -421,7 +421,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:01:40+00:00
 Texto:
 de inovaçêo** interno.
@@ -451,7 +451,7 @@ de inovaçêo** interno.
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:01:40+00:00
 Texto:
 Vamos adaptar **o modelo internacional de consultoria estratégica** para **empresas médias**, onde o foco é resultado rápido, baixo custo e alto impacto.
@@ -578,7 +578,7 @@ Uma indústria percebe que 40% do tempo da equipe comercial é gasto digitando p
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:01:06+00:00
 Texto:
 ====================
@@ -586,7 +586,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:01:01+00:00
 Texto:
 valor tangível**.
@@ -618,7 +618,7 @@ A metodologia de sucesso combina:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T21:01:01+00:00
 Texto:
 ## 1. Mudança de Paradigma nas Consultorias Modernas
@@ -742,7 +742,7 @@ O consultor precisa entregar **resultado rápido** e **prova de
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:57:56+00:00
 Texto:
 https://gamma.app/docs/juyl549padggugf
@@ -751,7 +751,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:57:27+00:00
 Texto:
 https://gamma.app/docs/emm19qwlfefjlv3
@@ -760,7 +760,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:56:58+00:00
 Texto:
 Aqui estêo os **tópicos principais** da resposta anterior, organizados de forma direta e objetiva:
@@ -806,7 +806,7 @@ Aqui estêo os **tópicos principais** da resposta anterior, organizados de form
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:45+00:00
 Texto:
 Por Que os Mestres da Estratégia Nêo Transformam Pequenas Empresas?
@@ -814,7 +814,7 @@ Por Que os Mestres da Estratégia Nêo Transformam Pequenas Empresas?
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:43+00:00
 Texto:
 .
@@ -822,7 +822,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:42+00:00
 Texto:
 .....
@@ -830,7 +830,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:42+00:00
 Texto:
 ...
@@ -838,7 +838,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:41+00:00
 Texto:
 ..
@@ -846,7 +846,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:41+00:00
 Texto:
 .
@@ -854,7 +854,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:41+00:00
 Texto:
 .
@@ -862,7 +862,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 27
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:40+00:00
 Texto:
 https://chatgpt.com/c/68fd87e6-230c-832a-bd46-61f2dcacc2d8
@@ -871,7 +871,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 28
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:39+00:00
 Texto:
 1
@@ -879,7 +879,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 29
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-27T20:17:30+00:00
 Texto: [Sem texto]
 

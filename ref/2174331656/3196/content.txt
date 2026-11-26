@@ -10,7 +10,7 @@ Midias baixadas: 3
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T20:06:46+00:00
 Texto:
 https://gamma.app/docs/93vc6skzgz2waw9
@@ -19,7 +19,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T20:06:18+00:00
 Texto:
 https://gamma.app/docs/jhu76k0wrbtqqxa
@@ -28,7 +28,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:47:55+00:00
 Texto:
 ==============
@@ -36,7 +36,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:47:36+00:00
 Texto:
 ---  
@@ -74,7 +74,7 @@ Como adaptar estratégias para diferentes mercados:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:47:17+00:00
 Texto:
 De forma objetiva e prática, explicando como atingir o resultado para cada um dos tópicos  sobre Vendas de Alto Valor (High Ticket Sales):    
@@ -170,7 +170,7 @@ Como validar sua oferta high ticket:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:46:59+00:00
 Texto:
 ============================
@@ -178,7 +178,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:45:14+00:00
 Texto:
 Tópicos sobre **Vendas de Alto Valor (High Ticket Sales)** traduzidos para o português: 
@@ -247,7 +247,7 @@ Tópicos sobre **Vendas de Alto Valor (High Ticket Sales)** traduzidos para o po
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:44:15+00:00
 Texto:
 -------------------------------------
@@ -255,7 +255,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:29+00:00
 Texto:
 TDS1 - Vendas de Alto Valor (High Ticket Sales)
@@ -263,7 +263,7 @@ TDS1 - Vendas de Alto Valor (High Ticket Sales)
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:27+00:00
 Texto:
 .
@@ -271,7 +271,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:27+00:00
 Texto:
 .
@@ -279,7 +279,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:27+00:00
 Texto:
 ..
@@ -287,7 +287,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:27+00:00
 Texto:
 .
@@ -295,7 +295,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:26+00:00
 Texto:
 .
@@ -303,7 +303,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:26+00:00
 Texto:
 .
@@ -311,7 +311,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:26+00:00
 Texto:
 .
@@ -319,7 +319,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:25+00:00
 Texto:
 https://chatgpt.com/c/679fc710-0790-8009-a328-cad2eb53d97f
@@ -328,7 +328,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:24+00:00
 Texto:
 .
@@ -336,7 +336,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-02T19:43:11+00:00
 Texto: [Sem texto]
 

@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T06:03:27+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4007_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4007_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:57:47+00:00
 Texto:
 A **abordagem** precisa falar a língua de cada nível.
@@ -66,7 +66,7 @@ Olha como fica direto e aplicável:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:57:01+00:00
 Texto:
 ============
@@ -74,7 +74,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:56:58+00:00
 Texto:
 Aqui está a **funçêo de cada nível na empresa e o que cada um busca quando olha para tecnologia**:
@@ -131,7 +131,7 @@ Resumindo em **1 frase por nível**:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:55:24+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4003_005.jpg
@@ -139,7 +139,7 @@ Midia: MessageMediaPhoto -> photo_4003_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:52:25+00:00
 Texto:
 Se pensarmos em **empresas que têm decisores técnicos** (CTO, gerentes de TI, inovaçêo, operações), os assuntos precisam ser mais profundos, indo além de “economizar tempo/dinheiro”, e mostrando **como funciona na prática**.
@@ -217,7 +217,7 @@ O ideal é ter **dois níveis de vídeos**:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:51:14+00:00
 Texto:
 =============
@@ -225,7 +225,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:51:11+00:00
 Texto:
 Para empresas, muitas vezes o que prende atençêo nêo é só a “visêo estratégica”, mas **mostrar na prática como uma tecnologia específica pode ser usada dentro do negócio**. Isso conecta direto com o decisor técnico (CTO, gerente de inovaçêo, TI) e ao mesmo tempo mostra valor para o gestor.
@@ -289,7 +289,7 @@ Exemplo:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:50:59+00:00
 Texto:
 ==============
@@ -297,7 +297,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:49:51+00:00
 Texto:
 Dentro de uma empresa existem **três níveis que têm interesses diferentes em tecnologia**, mas todos se beneficiam de conteúdos no YouTube (ou em outras plataformas) quando bem direcionados:
@@ -345,7 +345,7 @@ Resumindo:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:49:37+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3997_011.jpg
@@ -353,7 +353,7 @@ Midia: MessageMediaPhoto -> photo_3997_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:47:57+00:00
 Texto:
 Resumindo:
@@ -367,7 +367,7 @@ Resumindo:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:35+00:00
 Texto:
 Venda - Canais Multi Nivel
@@ -375,7 +375,7 @@ Venda - Canais Multi Nivel
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:34+00:00
 Texto:
 .
@@ -383,7 +383,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:33+00:00
 Texto:
 .
@@ -391,7 +391,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:33+00:00
 Texto:
 .
@@ -399,7 +399,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:32+00:00
 Texto:
 .
@@ -407,7 +407,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:32+00:00
 Texto:
 .
@@ -415,7 +415,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:32+00:00
 Texto:
 .
@@ -423,7 +423,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:31+00:00
 Texto:
 https://chatgpt.com/c/68ae85a5-38dc-8325-b88d-584457edd72a
@@ -432,7 +432,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:30+00:00
 Texto:
 1
@@ -440,7 +440,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:45:22+00:00
 Texto: [Sem texto]
 

@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:15:45+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4408_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4408_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:14:10+00:00
 Texto:
 ### 1. Conceito e modelo de negócio
@@ -125,7 +125,7 @@ Comece simples, resolva um problema por vez e documente o processo — o crescim
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:44+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> 💼 How I Made $231,000 in 30 Days as an AI Consultant.pdf
@@ -133,7 +133,7 @@ Midia: MessageMediaDocument -> 💼 How I Made $231,000 in 30 Days as an AI Cons
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:35+00:00
 Texto:
 https://www.youtube.com/watch?v=VzOYty0siaM
@@ -142,7 +142,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:25+00:00
 Texto:
 231 mil Dolares Mes em Consultoria
@@ -150,7 +150,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:04+00:00
 Texto:
 .
@@ -158,7 +158,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:04+00:00
 Texto:
 .
@@ -166,7 +166,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:03+00:00
 Texto:
 .
@@ -174,7 +174,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:03+00:00
 Texto:
 .
@@ -182,7 +182,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:03+00:00
 Texto:
 .
@@ -190,7 +190,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:03+00:00
 Texto:
 https://chatgpt.com/c/6907d77c-b1e0-8328-8e51-8a150e0ebbc8
@@ -199,7 +199,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:12:02+00:00
 Texto:
 1
@@ -207,7 +207,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T22:11:57+00:00
 Texto: [Sem texto]
 

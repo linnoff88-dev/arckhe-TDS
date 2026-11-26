@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:37:15+00:00
 Texto:
 Aqui vai o resumo de tudo o que tratamos nesta sessêo:
@@ -62,7 +62,7 @@ Aqui vai o resumo de tudo o que tratamos nesta sessêo:
 
   * Criar roteiros de até 30s com forte impacto.
   * Usar ganchos baseados em **medo ou ganho** para reter público.
-  * Fechar com CTA para a **Comunidade Inema VIP**.
+  * Fechar com CTA para a **Comunidade ARCKHÉ VIP**.
   * Criar imagens no padrêo visual que fortaleçam a mensagem.
 
 ---
@@ -70,7 +70,7 @@ Aqui vai o resumo de tudo o que tratamos nesta sessêo:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:36:53+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4047_002.jpg
@@ -78,7 +78,7 @@ Midia: MessageMediaPhoto -> photo_4047_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:36:37+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4046_003.jpg
@@ -86,7 +86,7 @@ Midia: MessageMediaPhoto -> photo_4046_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:36:23+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4045_004.jpg
@@ -94,7 +94,7 @@ Midia: MessageMediaPhoto -> photo_4045_004.jpg
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:52+00:00
 Texto:
 Deu Ruim - Ficou Viral
@@ -102,7 +102,7 @@ Deu Ruim - Ficou Viral
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:50+00:00
 Texto:
 ..
@@ -110,7 +110,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:50+00:00
 Texto:
 .
@@ -118,7 +118,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:49+00:00
 Texto:
 .
@@ -126,7 +126,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:49+00:00
 Texto:
 .
@@ -134,7 +134,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:49+00:00
 Texto:
 .
@@ -142,7 +142,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:49+00:00
 Texto:
 https://chatgpt.com/c/68b6a5d4-ccbc-8327-bfac-01b439e5d704
@@ -151,7 +151,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:48+00:00
 Texto:
 1
@@ -159,7 +159,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-03T02:35:44+00:00
 Texto: [Sem texto]
 

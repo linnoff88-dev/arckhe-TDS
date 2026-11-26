@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:45:12+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3755_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3755_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:44:59+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3754_002.jpg
@@ -26,7 +26,7 @@ Midia: MessageMediaPhoto -> photo_3754_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:31:45+00:00
 Texto:
 ==============
@@ -34,7 +34,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:31:42+00:00
 Texto:
 Estratégia poderosa de **criaçêo de ecossistema** e é o que diferencia quem fica no mercado de quem só faz barulho por um tempo. Vou organizar isso no teu estilo, pra ficar bem claro:
@@ -81,7 +81,7 @@ Estratégia poderosa de **criaçêo de ecossistema** e é o que diferencia quem 
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:31:17+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3751_005.jpg
@@ -89,7 +89,7 @@ Midia: MessageMediaPhoto -> photo_3751_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:29:25+00:00
 Texto:
 Guia Diferente pra Vender Soluções de IA (e Criar Ofertas que Todo Mundo Quer)
@@ -116,7 +116,7 @@ Resumindo: você nêo precisa ficar correndo atrás de contratos de 10 mil que s
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:29:21+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3749_007.jpg
@@ -124,7 +124,7 @@ Midia: MessageMediaPhoto -> photo_3749_007.jpg
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:25:08+00:00
 Texto:
 Como Vender de Forma Distuptiva
@@ -132,7 +132,7 @@ Como Vender de Forma Distuptiva
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:57+00:00
 Texto:
 .
@@ -140,7 +140,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:56+00:00
 Texto:
 .
@@ -148,7 +148,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:56+00:00
 Texto:
 ..
@@ -156,7 +156,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:55+00:00
 Texto:
 .
@@ -164,7 +164,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:55+00:00
 Texto:
 .
@@ -172,7 +172,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:55+00:00
 Texto:
 .
@@ -180,7 +180,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:54+00:00
 Texto:
 https://chatgpt.com/c/686f3117-8f00-8009-93f5-d4b02b94f2b6
@@ -189,7 +189,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:54+00:00
 Texto:
 1
@@ -197,7 +197,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-10T03:24:47+00:00
 Texto: [Sem texto]
 

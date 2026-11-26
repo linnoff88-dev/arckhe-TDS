@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:44:48+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3984_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3984_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:40:18+00:00
 Texto:
 Qual estrategia Usar (veja na live)
@@ -26,7 +26,7 @@ Qual estrategia Usar (veja na live)
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:38:07+00:00
 Texto:
 ============
@@ -34,7 +34,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:38:04+00:00
 Texto:
 Se estamos falando de **vendas pela internet** e de **atingir diferentes níveis de decisêo em plena era das redes sociais**, precisamos ir além do tradicional (slides, relatórios, workshops). A chave é usar **formatos digitais nativos**, pensados para atrair atençêo e **falar na linguagem de cada público**.
@@ -109,7 +109,7 @@ Produzir **a mesma mensagem adaptada para três níveis diferentes**, mas circul
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:36:49+00:00
 Texto:
 ====================
@@ -117,7 +117,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:36:46+00:00
 Texto:
 Estamos falando de **como levar a mensagem nos canais certos e com os métodos adequados** para cada nível.
@@ -181,7 +181,7 @@ Pensando em **estratégia de vendas pela internet** e **comunicaçêo eficaz com
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:36:16+00:00
 Texto:
 ==============
@@ -189,7 +189,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:36:12+00:00
 Texto:
 ---
@@ -250,7 +250,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:33:15+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3975_009.jpg
@@ -258,7 +258,7 @@ Midia: MessageMediaPhoto -> photo_3975_009.jpg
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:27:31+00:00
 Texto:
 Vou resumir a **estratégia de comunicaçêo** para cada nível (alta gestêo, gestêo intermediária e equipe técnica), focando em **IA e automações**, e em como levar a informaçêo de forma eficaz de acordo com o interesse e consciência do público.
@@ -310,7 +310,7 @@ Vou resumir a **estratégia de comunicaçêo** para cada nível (alta gestêo, g
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:55+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3973_011.jpg
@@ -318,7 +318,7 @@ Midia: MessageMediaPhoto -> photo_3973_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:41+00:00
 Texto:
 Venda - Estratégia em Todos Niveis
@@ -326,7 +326,7 @@ Venda - Estratégia em Todos Niveis
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:39+00:00
 Texto:
 .
@@ -334,7 +334,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:38+00:00
 Texto:
 .
@@ -342,7 +342,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:37+00:00
 Texto:
 .
@@ -350,7 +350,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:36+00:00
 Texto:
 .
@@ -358,7 +358,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:36+00:00
 Texto:
 .
@@ -366,7 +366,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:35+00:00
 Texto:
 https://chatgpt.com/c/68ae8a20-2d6c-8328-b37e-78477f3b3ca8
@@ -375,7 +375,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:34+00:00
 Texto:
 1
@@ -383,7 +383,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-27T05:24:26+00:00
 Texto: [Sem texto]
 

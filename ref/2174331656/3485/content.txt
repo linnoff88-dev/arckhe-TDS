@@ -10,7 +10,7 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:13:53+00:00
 Texto:
 **Resumo prático – O que você deve fazer para viralizar no LinkedIn:**
@@ -70,7 +70,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:13:23+00:00
 Texto:
 =========
@@ -78,7 +78,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:13:20+00:00
 Texto:
 **Resumo completo – Masterclass sobre como viralizar no LinkedIn (com Pohoon)**
@@ -180,7 +180,7 @@ Você **nêo precisa ser criativo**, **precisa ser estratégico**. Copie o que j
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:40+00:00
 Texto:
 Estrategias Virais Pohoon Linkedin
@@ -188,7 +188,7 @@ Estrategias Virais Pohoon Linkedin
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:38+00:00
 Texto:
 .
@@ -196,7 +196,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:38+00:00
 Texto:
 .
@@ -204,7 +204,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:38+00:00
 Texto:
 .
@@ -212,7 +212,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:37+00:00
 Texto:
 .
@@ -220,7 +220,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:37+00:00
 Texto:
 .
@@ -228,7 +228,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:37+00:00
 Texto:
 https://chatgpt.com/c/68579c69-a264-8009-bc7e-a61d547db673
@@ -237,7 +237,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:36+00:00
 Texto:
 1
@@ -245,7 +245,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:12:31+00:00
 Texto: [Sem texto]
 

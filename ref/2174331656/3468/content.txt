@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:15:22+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3497_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3497_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:56:39+00:00
 Texto:
 https://gamma.app/docs/mww08a1w0jbwzcm
@@ -27,7 +27,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:56:08+00:00
 Texto:
 Baseado no que eu já sei sobre você, Nei, essa conversa da live com o Alex Hormozi está, em grande parte, **alinhada com seus valores**, mas há **alguns pontos de desconexêo ou contraste** em relaçêo ao que você costuma praticar ou defender. Abaixo, faço uma análise comparativa:
@@ -99,7 +99,7 @@ Mas se distanciam quando o foco se torna excessivamente técnico, centrado em gu
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:55:55+00:00
 Texto:
 https://gamma.app/docs/8cyrftjh4lxhtsp
@@ -108,7 +108,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:43:03+00:00
 Texto:
 https://gamma.app/docs/ep82bqro6fcmi28
@@ -117,7 +117,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:55+00:00
 Texto:
 =====================
@@ -125,7 +125,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:37+00:00
 Texto:
 Ações pequenas, mas bem feitas e constantes, geram crescimento.
@@ -143,7 +143,7 @@ Ações pequenas, mas bem feitas e constantes, geram crescimento.
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:37+00:00
 Texto:
 Aqui está o **resumo completo** do conteúdo da live *"Lessons from Alex Hormozi (POST-ROAST)"*, **sem o item 1**, focando nos aprendizados, estratégias e dicas práticas:
@@ -239,7 +239,7 @@ Aqui está o **resumo completo** do conteúdo da live *"Lessons from Alex Hormoz
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:17+00:00
 Texto:
 MasterClass Hormozi - Comunidades
@@ -247,7 +247,7 @@ MasterClass Hormozi - Comunidades
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:16+00:00
 Texto:
 .
@@ -255,7 +255,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:16+00:00
 Texto:
 .
@@ -263,7 +263,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:16+00:00
 Texto:
 .
@@ -271,7 +271,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:16+00:00
 Texto:
 https://chatgpt.com/c/68579373-2c78-8009-bb46-d534d8daa366
@@ -280,7 +280,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:15+00:00
 Texto:
 1
@@ -288,7 +288,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T05:36:06+00:00
 Texto: [Sem texto]
 

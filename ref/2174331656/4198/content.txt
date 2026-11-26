@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:06:25+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4211_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4211_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:57:03+00:00
 Texto:
 ### Hacks apresentados na fala de Zeb Evans
@@ -66,7 +66,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:53:32+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4208_003.jpg
@@ -74,7 +74,7 @@ Midia: MessageMediaPhoto -> photo_4208_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:53:07+00:00
 Texto:
 Aqui está o resumo da conversa com Zeb Evans, fundador e CEO da ClickUp:
@@ -101,7 +101,7 @@ Aqui está o resumo da conversa com Zeb Evans, fundador e CEO da ClickUp:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:45+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4206_005.jpg
@@ -109,7 +109,7 @@ Midia: MessageMediaPhoto -> photo_4206_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:37+00:00
 Texto:
 Fundador ClipUp -**Zeb Evans**
@@ -117,7 +117,7 @@ Fundador ClipUp -**Zeb Evans**
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:33+00:00
 Texto:
 .
@@ -125,7 +125,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:32+00:00
 Texto:
 .
@@ -133,7 +133,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:32+00:00
 Texto:
 .
@@ -141,7 +141,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:32+00:00
 Texto:
 .
@@ -149,7 +149,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:32+00:00
 Texto:
 https://chatgpt.com/c/68ca2ebe-5f68-8332-a2cd-a3714a0a40cb
@@ -158,7 +158,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:31+00:00
 Texto:
 1
@@ -166,7 +166,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T03:49:25+00:00
 Texto: [Sem texto]
 

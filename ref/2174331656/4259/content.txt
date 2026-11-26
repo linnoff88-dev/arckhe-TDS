@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:46:33+00:00
 Texto:
 Você levantou pontos muito pertinentes — e fiz uma pesquisa pra ver o que o mercado mostra. A resposta é: sim, há riscos grandes para o modelo dele continuar escalando como está, e já vemos sinais fortes de deslocamentos emergindo. Mas ainda existe espaço — especialmente se adaptar. A seguir, resumo minhas reflexões, com evidências + sugestões.
@@ -67,7 +67,7 @@ Você está certo em ter essas considerações — o modelo que funcionou até a
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:45:29+00:00
 Texto:
 =======
@@ -75,7 +75,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:45:27+00:00
 Texto:
 Avaliaçêo do Mercado
@@ -83,7 +83,7 @@ Avaliaçêo do Mercado
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:44:32+00:00
 Texto:
 ====================================
@@ -91,7 +91,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:44:29+00:00
 Texto:
 to.
@@ -99,7 +99,7 @@ to.
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:44:29+00:00
 Texto:
 Olhando para as tendências recentes, parece que muitos aspectos do modelo proposto no vídeo fazem sentido, mas há nuances e adaptações que você vai querer considerar. Vou primeiro mostrar o que os dados de mercado indicam agora, e depois comparar com o modelo do criador, apontando onde ele provavelmente acerta e onde pode precisar evoluir.
@@ -165,7 +165,7 @@ Em resumo: ele acertou muitas etapas e lógica escalonada. Mas quem quiser segui
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:43:46+00:00
 Texto:
 Algumas considerações
@@ -173,7 +173,7 @@ Algumas considerações
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:43:36+00:00
 Texto:
 =============
@@ -181,7 +181,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:35:51+00:00
 Texto:
 =============
@@ -189,7 +189,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:35:48+00:00
 Texto:
 Resumo completo do vídeo “How I’d Make Money with AI in 2026 (If I Had to Start Over)”
@@ -305,7 +305,7 @@ A estratégia final combina **prova, posicionamento, processos e presença** —
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:35:28+00:00
 Texto:
 =====================
@@ -313,7 +313,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:33:09+00:00
 Texto:
 dublado
@@ -321,7 +321,7 @@ dublado
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:33:06+00:00
 Texto:
 https://www.youtube.com/watch?v=Q46OLxFshAQ
@@ -330,7 +330,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:32:56+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4270_014.jpg
@@ -338,7 +338,7 @@ Midia: MessageMediaPhoto -> photo_4270_014.jpg
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:32:27+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> How to Make Money with AI in 2026.pdf
@@ -346,7 +346,7 @@ Midia: MessageMediaDocument -> How to Make Money with AI in 2026.pdf
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:32:20+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4268_016.jpg
@@ -354,7 +354,7 @@ Midia: MessageMediaPhoto -> photo_4268_016.jpg
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:31:00+00:00
 Texto:
 Como Ganhar Dinheiro em 2026 segundo NATE
@@ -362,7 +362,7 @@ Como Ganhar Dinheiro em 2026 segundo NATE
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:30:58+00:00
 Texto:
 ..
@@ -370,7 +370,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:30:57+00:00
 Texto:
 .
@@ -378,7 +378,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:30:57+00:00
 Texto:
 .
@@ -386,7 +386,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:30:57+00:00
 Texto:
 .
@@ -394,7 +394,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:30:56+00:00
 Texto:
 https://chatgpt.com/c/68e3ef5e-7658-832d-b9be-6b25975ec9bd
@@ -403,7 +403,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:30:56+00:00
 Texto:
 1
@@ -411,7 +411,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T16:29:24+00:00
 Texto: [Sem texto]
 

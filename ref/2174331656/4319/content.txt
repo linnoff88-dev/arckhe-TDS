@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:10:31+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4341_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4341_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:04:29+00:00
 Texto:
 ===================
@@ -26,7 +26,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:04:24+00:00
 Texto:
 ### **Respostas às Perguntas Mais Frequentes**
@@ -104,7 +104,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:03:41+00:00
 Texto:
 ==========
@@ -112,7 +112,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:03:15+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4337_005.jpg
@@ -120,7 +120,7 @@ Midia: MessageMediaPhoto -> photo_4337_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:03:09+00:00
 Texto:
 =================
@@ -128,7 +128,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:02:55+00:00
 Texto:
 ### Roteiro sugerido para aprender IA
@@ -187,7 +187,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:02:39+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4334_008.jpg
@@ -195,7 +195,7 @@ Midia: MessageMediaPhoto -> photo_4334_008.jpg
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:02:14+00:00
 Texto:
 =================
@@ -203,7 +203,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T03:02:10+00:00
 Texto:
 ### 1. Erros mais comuns
@@ -235,7 +235,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:57:58+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4331_011.jpg
@@ -243,7 +243,7 @@ Midia: MessageMediaPhoto -> photo_4331_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:55:21+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4329_012.jpg
@@ -251,7 +251,7 @@ Midia: MessageMediaPhoto -> photo_4329_012.jpg
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:49+00:00
 Texto:
 FUTURO da IA Profissinal
@@ -259,7 +259,7 @@ FUTURO da IA Profissinal
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:47+00:00
 Texto:
 .
@@ -267,7 +267,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:47+00:00
 Texto:
 .
@@ -275,7 +275,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:46+00:00
 Texto:
 .
@@ -283,7 +283,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:46+00:00
 Texto:
 .
@@ -291,7 +291,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:46+00:00
 Texto:
 .
@@ -299,7 +299,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:46+00:00
 Texto:
 ..
@@ -307,7 +307,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:45+00:00
 Texto:
 .
@@ -315,7 +315,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:45+00:00
 Texto:
 1
@@ -323,7 +323,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-25T02:51:38+00:00
 Texto: [Sem texto]
 

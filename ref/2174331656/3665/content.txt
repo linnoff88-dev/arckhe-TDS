@@ -10,7 +10,7 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:50:38+00:00
 Texto:
 Aqui estêo **hacks práticos** para turbinar sua automaçêo de vendas e aumentar os fechamentos **sem equipe extra**:
@@ -99,7 +99,7 @@ Aqui estêo **hacks práticos** para turbinar sua automaçêo de vendas e aument
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:50:30+00:00
 Texto:
 ========
@@ -107,7 +107,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:50:15+00:00
 Texto:
 Aqui está o **passo a passo objetivo** para automatizar o acompanhamento de orçamentos e contratos e **escalar vendas sem equipe extra**:
@@ -203,7 +203,7 @@ Aqui está o **passo a passo objetivo** para automatizar o acompanhamento de or�
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:49:47+00:00
 Texto:
 ============
@@ -211,7 +211,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:49:44+00:00
 Texto:
 Aqui está um **resumo completo e estruturado**  sobre **como escalar vendas sem equipe extra**:
@@ -320,7 +320,7 @@ Aqui está um **resumo completo e estruturado**  sobre **como escalar vendas sem
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:48:26+00:00
 Texto:
 =============
@@ -328,7 +328,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:48:23+00:00
 Texto:
 **Resumo objetivo – Aula: Como escalar vendas sem equipe extra**
@@ -368,7 +368,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:48:02+00:00
 Texto:
 .MasterClasse - Como escalar vendas sem equipe extra
@@ -376,7 +376,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:48:00+00:00
 Texto:
 .
@@ -384,7 +384,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:48:00+00:00
 Texto:
 ..
@@ -392,7 +392,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:48:00+00:00
 Texto:
 .
@@ -400,7 +400,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:47:59+00:00
 Texto:
 .
@@ -408,7 +408,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:47:59+00:00
 Texto:
 .
@@ -416,7 +416,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:47:59+00:00
 Texto:
 .
@@ -424,7 +424,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:47:58+00:00
 Texto:
 https://chatgpt.com/c/6865c417-bb2c-8009-abfd-d6ee06831e2a
@@ -433,7 +433,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:47:58+00:00
 Texto:
 1
@@ -441,7 +441,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T23:47:52+00:00
 Texto: [Sem texto]
 

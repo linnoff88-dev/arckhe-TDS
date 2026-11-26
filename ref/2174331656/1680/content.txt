@@ -10,7 +10,7 @@ Midias baixadas: 22
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-01-07T07:39:26+00:00
 Texto:
 https://vm.tiktok.com/ZMkyGFSpF/
@@ -19,7 +19,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T18:08:36+00:00
 Texto:
 https://sproutsocial.com/insights/tiktok-algorithm/
@@ -28,7 +28,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T18:08:36+00:00
 Texto:
 https://blog.hootsuite.com/tiktok-algorithm/
@@ -37,7 +37,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T18:08:36+00:00
 Texto:
 https://later.com/blog/tiktok-algorithm/
@@ -47,7 +47,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T18:08:36+00:00
 Texto:
 Aqui estêo os tópicos principais do artigo sobre **TikTok SEO**:
@@ -84,7 +84,7 @@ Esses tópicos cobrem as principais áreas discutidas no artigo, que se concentr
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T18:08:36+00:00
 Texto:
 https://chatgpt.com/c/66ea4f03-32ec-8009-8f44-47339bebe8d9
@@ -93,7 +93,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T18:08:36+00:00
 Texto:
 https://backlinko.com/tiktok-seo
@@ -102,7 +102,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://chatgpt.com/c/66fa22ba-18bc-8009-9df4-e9110ef2d5c6
@@ -111,7 +111,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/oflsahat0v6z2qy
@@ -120,7 +120,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/d5aupx123m86nul
@@ -129,7 +129,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/1ab8726kbw9jdsn
@@ -138,7 +138,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/00siygsiv7jpxtx
@@ -147,7 +147,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/z053725bcse7mia
@@ -156,7 +156,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/87nc5o9hb3fngy8
@@ -165,7 +165,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/vtwftzdwa786h8p
@@ -174,7 +174,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/gpjkb93ec32dnqz
@@ -183,7 +183,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/eqo2vhnsrya5jp2
@@ -192,7 +192,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/8fo0w8c2ogcdocr
@@ -201,7 +201,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/z6v3a17gqkw22e0
@@ -210,7 +210,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/x08rf95ns8h7efe
@@ -219,7 +219,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 https://gamma.app/docs/qhoh6c7g4mysvyk
@@ -228,7 +228,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_1683_022.jpg
@@ -236,7 +236,7 @@ Midia: MessageMediaPhoto -> photo_1683_022.jpg
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto:
 Discas para TikTok
@@ -244,7 +244,7 @@ Discas para TikTok
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:37:47+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> DALL·E_2024_09_30_02_10_02_A_vibrant_and_engaging_image_depicting.webp
@@ -252,7 +252,7 @@ Midia: MessageMediaDocument -> DALL·E_2024_09_30_02_10_02_A_vibrant_and_engagin
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T17:36:36+00:00
 Texto: [Sem texto]
 

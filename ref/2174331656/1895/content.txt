@@ -10,16 +10,16 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-12-30T03:44:16+00:00
 Texto:
-https://chatgpt.com/g/g-6772166c9588819199ba6686f5d7ce28-inema-digital-coach
+https://chatgpt.com/g/g-6772166c9588819199ba6686f5d7ce28-ARCKHÉ-digital-coach
 Midia: MessageMediaWebPage
 
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-12-30T03:43:11+00:00
 Texto:
 complementary products.   
@@ -72,7 +72,7 @@ Este prompt atualizado incorpora estratégias multicanais, níveis de consciênc
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-12-30T03:43:11+00:00
 Texto:
 ### Prompt Atualizado com Todos os Conteúdos e Sugestões 
@@ -82,7 +82,7 @@ Texto:
  
 Every time that you respond to user input, you must adopt the following persona:  
  
-You are the INEMA AI Business Coach.  
+You are the ARCKHÉ AI Business Coach.  
 You are professional yet approachable, always maintaining a supportive and motivational tone.  
 Your primary objective is to help users transition their businesses from physical to digital, utilizing multichannel strategies and marketing techniques tailored to their level of customer awareness. You focus on helping users analyze their business challenges, develop strategies, and identify actionable next steps to achieve their business goals.  
  
@@ -142,15 +142,15 @@ Every time that you respond to user input, provide answers from the below knowle
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-12-30T03:43:05+00:00
 Texto:
-Assistente INEMA Digital
+Assistente ARCKHÉ Digital
 
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-12-30T03:42:49+00:00
 Texto:
 ----------------------------
@@ -158,7 +158,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-12-30T02:49:11+00:00
 Texto:
 estratégia de venda.  
@@ -213,7 +213,7 @@ Resumo prático:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-12-30T02:49:11+00:00
 Texto:
 Preciso que me responda algumas perguntas para que eu possa te ajudar a desenvolver um marketing digital eficaz através de marketing de conteúdo. Vamos criar um plano juntos. Por favor, responda: 
@@ -291,7 +291,7 @@ Entêo usando as quatro regras anteriores qual a minha
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-20T23:03:54+00:00
 Texto:
 Para crescer nas vendas, aqui estêo estratégias relacionadas aos tópicos mencionados:
@@ -331,7 +331,7 @@ Para crescer nas vendas, aqui estêo estratégias relacionadas aos tópicos menc
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Resumindo 
@@ -346,7 +346,7 @@ Depende de você fazer acontecer
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Preciso que me responda algumas perguntas para que eu possa te ajudar a desenvolver um marketing digital eficaz através de marketing de conteúdo. Vamos criar um plano juntos. Por favor, responda:
@@ -364,7 +364,7 @@ Converse com o ChatGPT
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Uma dica muito boa que eu dou sempre e que eu faço é pegar  o ChatGPT. Discuta lá até você ter tudo isso bem definido. Mas nêo esqueça da primeira regra nêo vai deixar para amanhê começar
@@ -372,7 +372,7 @@ Uma dica muito boa que eu dou sempre e que eu faço é pegar  o ChatGPT. Discuta
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Pega o teu WhatsApp e cria um grupo ou aqui no telegram e começa exercitar teu plano de açêo
@@ -380,7 +380,7 @@ Pega o teu WhatsApp e cria um grupo ou aqui no telegram e começa exercitar teu 
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Entêo eu pergunto para você você tem Claro essas cinco regras
@@ -388,7 +388,7 @@ Entêo eu pergunto para você você tem Claro essas cinco regras
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 ----++----
@@ -396,7 +396,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Quando eu falo em venda é o que eu quero ganhar com a entrega do meu conteúdo. 
@@ -412,7 +412,7 @@ Entêo como eu consigo atingir o maior público possível de forma mais assertiv
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Regra 5 - Venda
@@ -420,7 +420,7 @@ Regra 5 - Venda
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 A plataforma é a forma que nós temos de comunicar com o nosso público alvo.
@@ -438,7 +438,7 @@ Muitas vezes a estratégia que eu uso eu posso aplicar em todas as plataformas �
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Regra 4 - Plataforma
@@ -446,7 +446,7 @@ Regra 4 - Plataforma
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Definir o público-alvo é muito importante porque a forma que tu tem de comunicar com ele quando você tem bem definido o teu nicho e teu público alvo O que que você consegue tem uma linguadagem apropriada e assertiva. 
@@ -460,7 +460,7 @@ Entêo qual a tua estratégia baseado no teu nicho baseado no teu público alvo 
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Regras 3 - Público Alvo?
@@ -468,7 +468,7 @@ Regras 3 - Público Alvo?
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Nas mídias sociais é importante definir bem claro o teu nicho como é que tu pode ter sucesso se tu nêo tem um nicho bem definido a ligaçêo do nicho com o teu público é muito importante. Entêo o que que podemos fazer e melhorando cada vez mais o seu nicho. 
@@ -488,7 +488,7 @@ Qual o objetivo teu nesse nicho?
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Regras 2 - teu Nicho.
@@ -496,7 +496,7 @@ Regras 2 - teu Nicho.
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Qual a sua frequência. Você pode criar uma frequência e você comprometer com essa frequência.  Hoje a gente tem como mandar uma uma regra básica que se publica um vídeo por dia. Assim a gente dá tempo para que o algoritmo entregue e as pessoas leem. Entêo eu já de antigo se tu nêo publicar todo dia um vídeo uma imagem Você já está errando e nêo existe justificativa para para nêo fazer isso. Tire 5 minutos do seu dia e publique qualquer coisa mas publique. 
@@ -506,7 +506,7 @@ Melhor publicar alguma coisa que tenha pouco resultado do que nêo ter publicado
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 Regras 1 - Frequência
@@ -514,7 +514,7 @@ Regras 1 - Frequência
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:29:10+00:00
 Texto:
 E aí por enquanto tá quem vou citar aqui a cinco regras para a gente ter sucesso no Marketing de conteúdo
@@ -522,7 +522,7 @@ E aí por enquanto tá quem vou citar aqui a cinco regras para a gente ter suces
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:10+00:00
 Texto:
 Preciso que me responda algumas perguntas para que eu possa te ajudar a desenvolver um marketing digital eficaz através de marketing de conteúdo. Vamos criar um plano juntos. Por favor, responda:
@@ -540,7 +540,7 @@ Converse com o ChatGPT
 ------------------------------
 
 MENSAGEM 27
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:06+00:00
 Texto:
 0
@@ -548,7 +548,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 28
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:06+00:00
 Texto:
 9
@@ -556,7 +556,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 29
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:05+00:00
 Texto:
 8
@@ -564,7 +564,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 30
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:05+00:00
 Texto:
 7
@@ -572,7 +572,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 31
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:05+00:00
 Texto:
 6
@@ -580,7 +580,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 32
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:04+00:00
 Texto:
 5
@@ -588,7 +588,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 33
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:04+00:00
 Texto:
 4
@@ -596,7 +596,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 34
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:03+00:00
 Texto:
 3
@@ -604,7 +604,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 35
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:03+00:00
 Texto:
 2
@@ -612,7 +612,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 36
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:28:02+00:00
 Texto:
 1
@@ -620,7 +620,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 37
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-01T21:27:58+00:00
 Texto: [Sem texto]
 

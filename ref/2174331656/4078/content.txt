@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T03:01:40+00:00
 Texto:
 **plano de desenvolvimento em IA** para cada talento (Empreendedor, Oportunista, Diretor e Operacional) em três etapas: **curto prazo, médio prazo e longo prazo**.
@@ -106,7 +106,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T03:01:20+00:00
 Texto:
 ================
@@ -114,7 +114,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T03:01:16+00:00
 Texto:
 **plano de longo prazo** (visêo de futuro) para cada talento dentro da área de IA, mantendo o foco nos pontos-chave que você pediu: **prompts, LLMs, automações, soluções, escalabilidade, personalizaçêo, robotizaçêo humanoide e comportamento humano/adaptaçêo**.
@@ -162,7 +162,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:57:48+00:00
 Texto:
 ================
@@ -170,7 +170,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:57:43+00:00
 Texto:
 **os planos diretos e objetivos**, todos dentro da área de IA e alinhados com os pontos que você citou: **prompts, LLMs, automações, soluções, escalabilidade, personalizaçêo, robotizaçêo e comportamento humano**.
@@ -220,7 +220,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:56:54+00:00
 Texto:
 ===================
@@ -228,7 +228,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:56:51+00:00
 Texto:
 **Plano de Desenvolvimento** dos quatro talentos (Empreendedor, Oportunista, Diretor e Operacional), mas agora totalmente voltado para a área de **Inteligência Artificial (IA)**.
@@ -337,7 +337,7 @@ Resumo rápido:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:54:04+00:00
 Texto:
 =================
@@ -345,7 +345,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:54:00+00:00
 Texto:
 **Plano de Desenvolvimento** para cada um dos quatro talentos (Empreendedor, Oportunista, Diretor e Operacional). A ideia é que cada perfil tenha um **passo a passo prático** para evoluir suas habilidades.
@@ -445,7 +445,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:52:50+00:00
 Texto:
 ========
@@ -453,7 +453,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:52:13+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4092_011.jpg
@@ -461,7 +461,7 @@ Midia: MessageMediaPhoto -> photo_4092_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:51:52+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4090_012.jpg
@@ -469,7 +469,7 @@ Midia: MessageMediaPhoto -> photo_4090_012.jpg
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:44:04+00:00
 Texto:
 =====================
@@ -477,7 +477,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:44:01+00:00
 Texto:
 Vamos organizar os **talentos de cada perfil** (Empreendedor, Oportunista, Diretor e Operacional) e como eles podem se desenvolver de forma prática:
@@ -542,7 +542,7 @@ Vamos organizar os **talentos de cada perfil** (Empreendedor, Oportunista, Diret
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:46+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4087_015.jpg
@@ -550,7 +550,7 @@ Midia: MessageMediaPhoto -> photo_4087_015.jpg
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:38+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4086_016.jpg
@@ -558,7 +558,7 @@ Midia: MessageMediaPhoto -> photo_4086_016.jpg
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:10+00:00
 Texto:
 4 Talentos Humanos
@@ -566,7 +566,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:08+00:00
 Texto:
 .
@@ -574,7 +574,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:08+00:00
 Texto:
 .
@@ -582,7 +582,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:07+00:00
 Texto:
 .
@@ -590,7 +590,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:07+00:00
 Texto:
 .
@@ -598,7 +598,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:07+00:00
 Texto:
 https://chatgpt.com/c/68c0c4a1-7e54-8322-9d09-47d528defb9b
@@ -607,7 +607,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:06+00:00
 Texto:
 1
@@ -615,7 +615,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-10T02:43:01+00:00
 Texto: [Sem texto]
 

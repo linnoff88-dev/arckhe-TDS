@@ -10,7 +10,7 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:18:03+00:00
 Texto:
 Aqui estêo **os principais hacks** extraídos da masterclass de Evelyn para **crescimento e escala de memberships de baixo custo**, com exemplos práticos:
@@ -122,7 +122,7 @@ Aqui estêo **os principais hacks** extraídos da masterclass de Evelyn para **c
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:16:51+00:00
 Texto:
 =============
@@ -130,7 +130,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:16:19+00:00
 Texto:
 **Conclusões práticas**
@@ -142,7 +142,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:16:18+00:00
 Texto:
 **Resumo completo da Masterclass com Evelyn: Como Crescer e Escalar Memberships de Baixo Custo (Low Ticket)**
@@ -231,7 +231,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:48+00:00
 Texto:
 Masterclass com Evelyn - Comunidade
@@ -239,7 +239,7 @@ Masterclass com Evelyn - Comunidade
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:46+00:00
 Texto:
 .
@@ -247,7 +247,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:46+00:00
 Texto:
 .
@@ -255,7 +255,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:45+00:00
 Texto:
 .
@@ -263,7 +263,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:45+00:00
 Texto:
 .
@@ -271,7 +271,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:44+00:00
 Texto:
 .
@@ -279,7 +279,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:44+00:00
 Texto:
 https://chatgpt.com/c/6857c988-89c8-8009-96cb-7c142ef8c221
@@ -288,7 +288,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:43+00:00
 Texto:
 1
@@ -296,7 +296,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:15:39+00:00
 Texto: [Sem texto]
 

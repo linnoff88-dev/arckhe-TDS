@@ -10,7 +10,7 @@ Midias baixadas: 13
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:38:24+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4196_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4196_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:38:10+00:00
 Texto:
 ### Hacks de Venda de Agentes de IA
@@ -70,7 +70,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:37:17+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Why No One Is Buying Your AI Agents (and How to Fix It).pdf
@@ -78,7 +78,7 @@ Midia: MessageMediaDocument -> Why No One Is Buying Your AI Agents (and How to F
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:33:57+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4193_004.jpg
@@ -86,7 +86,7 @@ Midia: MessageMediaPhoto -> photo_4193_004.jpg
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:33:22+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4192_005.jpg
@@ -94,7 +94,7 @@ Midia: MessageMediaPhoto -> photo_4192_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:32:56+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4191_006.jpg
@@ -102,7 +102,7 @@ Midia: MessageMediaPhoto -> photo_4191_006.jpg
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:32:24+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4190_007.jpg
@@ -110,7 +110,7 @@ Midia: MessageMediaPhoto -> photo_4190_007.jpg
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:32:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4189_008.jpg
@@ -118,7 +118,7 @@ Midia: MessageMediaPhoto -> photo_4189_008.jpg
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:31:16+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4188_009.jpg
@@ -126,7 +126,7 @@ Midia: MessageMediaPhoto -> photo_4188_009.jpg
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:30:49+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4187_010.jpg
@@ -134,7 +134,7 @@ Midia: MessageMediaPhoto -> photo_4187_010.jpg
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:30:01+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4186_011.jpg
@@ -142,7 +142,7 @@ Midia: MessageMediaPhoto -> photo_4186_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:28:44+00:00
 Texto:
 https://www.youtube.com/watch?v=SAerRtQLD0I
@@ -151,7 +151,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:26:20+00:00
 Texto:
 ### Por que ninguém compra seus agentes de IA (e como resolver)
@@ -232,7 +232,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:22:56+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4181_014.jpg
@@ -240,7 +240,7 @@ Midia: MessageMediaPhoto -> photo_4181_014.jpg
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:22:46+00:00
 Texto:
 Vendendo Automações de Forma Certa
@@ -248,7 +248,7 @@ Vendendo Automações de Forma Certa
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:22:46+00:00
 Texto:
 .
@@ -256,7 +256,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:22:46+00:00
 Texto:
 .
@@ -264,7 +264,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:22:45+00:00
 Texto:
 .
@@ -272,7 +272,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:22:45+00:00
 Texto:
 https://chatgpt.com/c/68c6ddfd-4410-8331-b309-eeaa753ffc27
@@ -281,7 +281,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:22:44+00:00
 Texto:
 1
@@ -289,7 +289,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-14T15:22:39+00:00
 Texto: [Sem texto]
 

@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:35:22+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3804_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3804_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:34:25+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3803_002.jpg
@@ -26,7 +26,7 @@ Midia: MessageMediaPhoto -> photo_3803_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:25:17+00:00
 Texto:
 Aqui está uma validaçêo aprofundada das informações do artigo da *The Economist*, com referências atualizadas para confirmar os dados apresentados:
@@ -100,7 +100,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:24:21+00:00
 Texto:
 Conclusêo
@@ -128,7 +128,7 @@ As informações do artigo da __The Economist__ sêo amplamente confirmadas por 
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:24:07+00:00
 Texto:
 Futuro da Internet 2025/07
@@ -136,7 +136,7 @@ Futuro da Internet 2025/07
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:23:25+00:00
 Texto:
 .
@@ -144,7 +144,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:23:25+00:00
 Texto:
 ..
@@ -152,7 +152,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:23:24+00:00
 Texto:
 .
@@ -160,7 +160,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:23:24+00:00
 Texto:
 https://chatgpt.com/c/6883cf2f-e0f4-8330-9974-90d866393ac2
@@ -169,7 +169,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:23:23+00:00
 Texto:
 1
@@ -177,7 +177,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-27T03:23:18+00:00
 Texto: [Sem texto]
 

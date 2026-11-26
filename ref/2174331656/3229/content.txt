@@ -10,7 +10,7 @@ Midias baixadas: 3
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-07T20:11:40+00:00
 Texto:
 https://vm.tiktok.com/ZMkprP5SN/
@@ -19,7 +19,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-07T20:11:37+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3231_002.jpg
@@ -27,7 +27,7 @@ Midia: MessageMediaPhoto -> photo_3231_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-07T20:11:37+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3230_003.jpg
@@ -35,7 +35,7 @@ Midia: MessageMediaPhoto -> photo_3230_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-02-07T20:11:26+00:00
 Texto: [Sem texto]
 

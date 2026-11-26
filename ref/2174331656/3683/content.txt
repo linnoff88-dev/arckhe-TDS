@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T00:01:42+00:00
 Texto:
 ## 🚀 Hack Geral – A Auditoria de IA que Fecha Contratos (Efeito WOW)
@@ -98,7 +98,7 @@ Esse hack faz você parecer:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-06T00:00:04+00:00
 Texto:
 ===============
@@ -106,7 +106,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:59:49+00:00
 Texto:
 ### 🚀 Hacks para o Formulário de Auditoria de IA
@@ -173,7 +173,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:59:33+00:00
 Texto:
 ============
@@ -181,7 +181,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:59:29+00:00
 Texto:
 **Formulário de Auditoria de IA **
@@ -266,7 +266,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:59:11+00:00
 Texto:
 ============
@@ -274,7 +274,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:59:10+00:00
 Texto:
 Formulario
@@ -282,7 +282,7 @@ Formulario
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:58:45+00:00
 Texto:
 ==========
@@ -290,7 +290,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:58:29+00:00
 Texto:
 ## ✅ Passo a Passo – Como Fazer uma Auditoria de IA Que Fecha Contratos
@@ -384,7 +384,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:57:34+00:00
 Texto:
 entao vamos la
@@ -392,7 +392,7 @@ entao vamos la
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:57:31+00:00
 Texto:
 ===========
@@ -400,7 +400,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:57:28+00:00
 Texto:
 ### Resumo completo – “How to Conduct an AI Audit (Part 1)”
@@ -475,7 +475,7 @@ Ao final dessa etapa você já terá:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:56:10+00:00
 Texto:
 ======
@@ -483,7 +483,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:55:38+00:00
 Texto:
 =========
@@ -491,7 +491,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:55:35+00:00
 Texto:
 ### Propósito geral da sessêo
@@ -568,7 +568,7 @@ Mostrar como **realizar uma Auditoria de IA** de forma estratégica e impactante
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:54:50+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3695_016.jpg
@@ -576,7 +576,7 @@ Midia: MessageMediaPhoto -> photo_3695_016.jpg
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:54:16+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3694_017.jpg
@@ -584,7 +584,7 @@ Midia: MessageMediaPhoto -> photo_3694_017.jpg
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:52:45+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> AI Audit Prompts for Perplexity.docx
@@ -592,7 +592,7 @@ Midia: MessageMediaDocument -> AI Audit Prompts for Perplexity.docx
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:49:33+00:00
 Texto:
 MasterClass m1 -Vendas - Auditoria como Imê
@@ -600,7 +600,7 @@ MasterClass m1 -Vendas - Auditoria como Imê
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:49:15+00:00
 Texto:
 .
@@ -608,7 +608,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:49:14+00:00
 Texto:
 .
@@ -616,7 +616,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:49:14+00:00
 Texto:
 .
@@ -624,7 +624,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:49:14+00:00
 Texto:
 .
@@ -632,7 +632,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:49:14+00:00
 Texto:
 https://chatgpt.com/c/6869b27b-0894-8009-83c3-b25a3e5ff96e
@@ -641,7 +641,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:49:13+00:00
 Texto:
 1
@@ -649,7 +649,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-05T23:49:09+00:00
 Texto: [Sem texto]
 

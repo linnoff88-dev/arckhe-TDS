@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:18:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4226_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4226_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:16:25+00:00
 Texto:
 ======================
@@ -26,7 +26,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:16:22+00:00
 Texto:
 ### Resumo Geral
@@ -103,7 +103,7 @@ O criador explica como conseguiu faturar **US\$ 41.230** em apenas **5 horas de 
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:15:22+00:00
 Texto:
 https://www.youtube.com/watch?v=IKLc9INgRqE
@@ -112,7 +112,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:15:00+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> 📈 Opportunity one-pager.pdf
@@ -120,7 +120,7 @@ Midia: MessageMediaDocument -> 📈 Opportunity one-pager.pdf
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:14:24+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4221_006.jpg
@@ -128,7 +128,7 @@ Midia: MessageMediaPhoto -> photo_4221_006.jpg
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:39+00:00
 Texto:
 **US$ 41.230** em apenas **5 horas**
@@ -136,7 +136,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:38+00:00
 Texto:
 .
@@ -144,7 +144,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:37+00:00
 Texto:
 .
@@ -152,7 +152,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:37+00:00
 Texto:
 .
@@ -160,7 +160,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:37+00:00
 Texto:
 .
@@ -168,7 +168,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:37+00:00
 Texto:
 .
@@ -176,7 +176,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:37+00:00
 Texto:
 https://chatgpt.com/c/68ca353f-781c-832c-a949-3c2dc4278f8f
@@ -185,7 +185,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:36+00:00
 Texto:
 1
@@ -193,7 +193,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-17T04:13:29+00:00
 Texto: [Sem texto]
 

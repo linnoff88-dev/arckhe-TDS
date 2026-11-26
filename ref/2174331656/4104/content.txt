@@ -10,7 +10,7 @@ Midias baixadas: 6
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T19:48:14+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4130_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4130_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T19:37:23+00:00
 Texto:
 =========
@@ -26,7 +26,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T19:37:19+00:00
 Texto:
 **checklist visual, estilo quadro de execuçêo (Kanban)**, dividido em fases. Assim dá para ver o passo a passo como um plano prático.
@@ -96,7 +96,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T19:35:44+00:00
 Texto:
 =================
@@ -104,7 +104,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T19:35:03+00:00
 Texto:
 📌 O que aprender com TikTok Ads para marca pessoal
@@ -200,7 +200,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T19:05:17+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4124_006.jpg
@@ -208,7 +208,7 @@ Midia: MessageMediaPhoto -> photo_4124_006.jpg
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T19:01:56+00:00
 Texto:
 ==============
@@ -216,7 +216,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T19:01:53+00:00
 Texto:
 Restruturado como um Resumo para memorizar.
@@ -337,7 +337,7 @@ Conclusêo
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:56:15+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4120_009.jpg
@@ -345,7 +345,7 @@ Midia: MessageMediaPhoto -> photo_4120_009.jpg
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:54:01+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4119_010.jpg
@@ -353,7 +353,7 @@ Midia: MessageMediaPhoto -> photo_4119_010.jpg
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:53:52+00:00
 Texto:
 =====================
@@ -361,7 +361,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:53:47+00:00
 Texto:
 =============
@@ -369,7 +369,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:53:38+00:00
 Texto:
 ======================
@@ -377,7 +377,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:53:23+00:00
 Texto:
 organicamente, teste como anúncio.
@@ -416,7 +416,7 @@ O mesmo conteúdo deve servir para ambos se for bem feito.
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:53:23+00:00
 Texto:
 Parte 1 – Fundamentos estratégicos para TikTok Ads
@@ -538,7 +538,7 @@ Se um vídeo vai bem
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:50:36+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4113_016.jpg
@@ -546,7 +546,7 @@ Midia: MessageMediaPhoto -> photo_4113_016.jpg
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:58+00:00
 Texto:
 **TikTok Ads: de 0 a 100k seguidores**
@@ -554,7 +554,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:57+00:00
 Texto:
 .
@@ -562,7 +562,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:56+00:00
 Texto:
 .
@@ -570,7 +570,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:56+00:00
 Texto:
 .
@@ -578,7 +578,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:55+00:00
 Texto:
 .
@@ -586,7 +586,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:55+00:00
 Texto:
 .
@@ -594,7 +594,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:55+00:00
 Texto:
 https://chatgpt.com/c/68c31859-622c-8324-aa4e-ed0610b11a0d
@@ -603,7 +603,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:54+00:00
 Texto:
 1
@@ -611,7 +611,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T18:49:43+00:00
 Texto: [Sem texto]
 

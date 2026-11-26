@@ -10,7 +10,7 @@ Midias baixadas: 6
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:54:01+00:00
 Texto:
 Resumo completo  sobre **como vender soluções de IA de forma sustentável**:
@@ -117,7 +117,7 @@ O autor compartilha sua jornada e visêo sobre o mercado de soluções de inteli
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:50:00+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3452_002.jpg
@@ -125,7 +125,7 @@ Midia: MessageMediaPhoto -> photo_3452_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:49:16+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3451_003.jpg
@@ -133,7 +133,7 @@ Midia: MessageMediaPhoto -> photo_3451_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:48:33+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3450_004.jpg
@@ -141,7 +141,7 @@ Midia: MessageMediaPhoto -> photo_3450_004.jpg
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:54+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3449_005.jpg
@@ -149,7 +149,7 @@ Midia: MessageMediaPhoto -> photo_3449_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:25+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3448_006.jpg
@@ -157,7 +157,7 @@ Midia: MessageMediaPhoto -> photo_3448_006.jpg
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:19+00:00
 Texto:
 .
@@ -165,7 +165,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:18+00:00
 Texto:
 .
@@ -173,7 +173,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:18+00:00
 Texto:
 .
@@ -181,7 +181,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:18+00:00
 Texto:
 .
@@ -189,7 +189,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:17+00:00
 Texto:
 https://chatgpt.com/c/68564864-2790-8009-b8b5-9e2ef051cc8d
@@ -198,7 +198,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:17+00:00
 Texto:
 1
@@ -206,7 +206,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-21T05:47:11+00:00
 Texto: [Sem texto]
 

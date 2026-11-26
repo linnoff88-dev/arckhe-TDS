@@ -10,7 +10,7 @@ Midias baixadas: 25
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-17T16:21:54+00:00
 Texto:
 ainda devo melhorar o conteudo
@@ -18,7 +18,7 @@ ainda devo melhorar o conteudo
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-17T16:21:44+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais (3).md
@@ -26,7 +26,7 @@ Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais (3).md
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-17T16:20:09+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais_FINAL_REVISADO.pdf
@@ -34,7 +34,7 @@ Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais_FINAL_REVISADO.p
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T22:01:05+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3914_004.jpg
@@ -42,7 +42,7 @@ Midia: MessageMediaPhoto -> photo_3914_004.jpg
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T22:00:50+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais_FINAL.pdf
@@ -50,7 +50,7 @@ Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais_FINAL.pdf
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T21:39:09+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais (2).md
@@ -58,7 +58,7 @@ Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais (2).md
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T02:54:50+00:00
 Texto:
 **📊 ESTATÍSTICAS CONFIRMADAS:**
@@ -71,7 +71,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T02:54:47+00:00
 Texto:
 ===========
@@ -79,7 +79,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T02:54:21+00:00
 Texto:
 **📚 TODOS OS CAPÍTULOS ESTêO COMPLETOS:**
@@ -101,7 +101,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:31+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3906_010.jpg
@@ -109,7 +109,7 @@ Midia: MessageMediaPhoto -> photo_3906_010.jpg
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:31+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3905_011.jpg
@@ -117,7 +117,7 @@ Midia: MessageMediaPhoto -> photo_3905_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:31+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3904_012.jpg
@@ -125,7 +125,7 @@ Midia: MessageMediaPhoto -> photo_3904_012.jpg
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:31+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3903_013.jpg
@@ -133,7 +133,7 @@ Midia: MessageMediaPhoto -> photo_3903_013.jpg
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:30+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3902_014.jpg
@@ -141,7 +141,7 @@ Midia: MessageMediaPhoto -> photo_3902_014.jpg
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:30+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3901_015.jpg
@@ -149,7 +149,7 @@ Midia: MessageMediaPhoto -> photo_3901_015.jpg
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3900_016.jpg
@@ -157,7 +157,7 @@ Midia: MessageMediaPhoto -> photo_3900_016.jpg
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3899_017.jpg
@@ -165,7 +165,7 @@ Midia: MessageMediaPhoto -> photo_3899_017.jpg
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3898_018.jpg
@@ -173,7 +173,7 @@ Midia: MessageMediaPhoto -> photo_3898_018.jpg
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3897_019.jpg
@@ -181,7 +181,7 @@ Midia: MessageMediaPhoto -> photo_3897_019.jpg
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3896_020.jpg
@@ -189,7 +189,7 @@ Midia: MessageMediaPhoto -> photo_3896_020.jpg
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3895_021.jpg
@@ -197,7 +197,7 @@ Midia: MessageMediaPhoto -> photo_3895_021.jpg
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3894_022.jpg
@@ -205,7 +205,7 @@ Midia: MessageMediaPhoto -> photo_3894_022.jpg
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3893_023.jpg
@@ -213,7 +213,7 @@ Midia: MessageMediaPhoto -> photo_3893_023.jpg
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:58:29+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3892_024.jpg
@@ -221,7 +221,7 @@ Midia: MessageMediaPhoto -> photo_3892_024.jpg
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:54:55+00:00
 Texto:
 ==================
@@ -229,7 +229,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:54:50+00:00
 Texto:
 Resumo do conteúdo:
@@ -294,7 +294,7 @@ Resumo do conteúdo:
 ------------------------------
 
 MENSAGEM 27
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:53:05+00:00
 Texto:
 https://www.youtube.com/watch?v=oN6-HO_rcj8
@@ -303,7 +303,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 28
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:51:26+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais.pdf
@@ -311,7 +311,7 @@ Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais.pdf
 ------------------------------
 
 MENSAGEM 29
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:59+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais.md
@@ -319,7 +319,7 @@ Midia: MessageMediaDocument -> manual_ia_oportunidades_digitais.md
 ------------------------------
 
 MENSAGEM 30
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:50+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3885_030.jpg
@@ -327,7 +327,7 @@ Midia: MessageMediaPhoto -> photo_3885_030.jpg
 ------------------------------
 
 MENSAGEM 31
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:39+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3884_031.jpg
@@ -335,7 +335,7 @@ Midia: MessageMediaPhoto -> photo_3884_031.jpg
 ------------------------------
 
 MENSAGEM 32
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:27+00:00
 Texto:
 Tsunami da IA 2025
@@ -343,7 +343,7 @@ Tsunami da IA 2025
 ------------------------------
 
 MENSAGEM 33
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:23+00:00
 Texto:
 .
@@ -351,7 +351,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 34
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:21+00:00
 Texto:
 .
@@ -359,7 +359,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 35
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:20+00:00
 Texto:
 .
@@ -367,7 +367,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 36
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:18+00:00
 Texto:
 .
@@ -375,7 +375,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 37
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:18+00:00
 Texto:
 .
@@ -383,7 +383,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 38
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:15+00:00
 Texto:
 ...
@@ -391,7 +391,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 39
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:14+00:00
 Texto:
 ..
@@ -399,7 +399,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 40
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:13+00:00
 Texto:
 .
@@ -407,7 +407,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 41
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:11+00:00
 Texto:
 1
@@ -415,7 +415,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 42
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-16T01:50:02+00:00
 Texto: [Sem texto]
 

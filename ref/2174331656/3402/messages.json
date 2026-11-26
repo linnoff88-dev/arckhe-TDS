@@ -1,7 +1,7 @@
 [
   {
     "id": 3410,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:38+00:00",
     "text": "Aqui está uma **lista estruturada de passos padrêo** para um projeto de desenvolvimento de soluçêo com IA, com base na metodologia e nas melhores práticas:\n\n---\n\n### Lista de passos de um projeto padrêo com IA prática e validada:\n\n#### 1. **Identificaçêo da Oportunidade**\n\n* Levantamento de dores reais em nichos específicos\n* Conversas com possíveis usuários (ex: clínicas, empresas)\n* Observaçêo de rotinas e gargalos operacionais\n\n#### 2. **Imersêo no Contexto**\n\n* Participaçêo em eventos, grupos e ambientes do público-alvo\n* Estudo do vocabulário, processos e rotina dos usuários\n* Análise de soluções já utilizadas (ou ausência delas)\n\n#### 3. **Proposta de Valor Inicial**\n\n* Definir o que será resolvido com clareza (problema central)\n* Apresentar uma hipótese de soluçêo (ex: automaçêo via IA)\n* Testar verbalmente a ideia com usuários antes de qualquer prototipagem\n\n#### 4. **Protótipo de Baixa e Alta Fidelidade**\n\n* Criar fluxos básicos no papel ou em ferramentas como Figma\n* Validar o **fluxo de uso e as telas** com usuários reais\n* Ajustar o protótipo até que ele reflita 100% do processo ideal\n\n#### 5. **Coleta de Feedback Detalhado**\n\n* Apresentar o protótipo em sessões privadas ou eventos com o público-alvo\n* Coletar feedback sobre cada etapa do fluxo\n* Registrar as necessidades e sugestões de melhorias\n\n#### 6. **Planejamento de Arquitetura Técnica**\n\n* Definir tecnologias: front-end, back-end, IA, banco de dados, APIs\n* Planejar a infraestrutura (ex: escalabilidade, segurança, compliance)\n* Identificar quais agentes de IA serêo necessários (text-to-text, audio, análise etc.)\n\n#### 7. **Construçêo do MVP (Produto Mínimo Viável)**\n\n* Desenvolver uma versêo funcional com as funções centrais validadas\n* Incluir sistema de transcriçêo, geraçêo de conteúdo e armazenamento\n* Garantir usabilidade e estabilidade para testes reais\n\n#### 8. **Testes com Usuários Reais (PoC)**\n\n* Entregar o MVP a um pequeno grupo de clientes reais\n* Coletar dados de uso e feedback prático\n* Ajustar comportamento da IA e interface com base na experiência\n\n#### 9. **Modelagem de Negócio**\n\n* Definir planos (freemium, licenciamento, assinatura por clínica ou por usuário)\n* Calcular o custo por uso (ex: custo por transcriçêo, uso de APIs)\n* Garantir a viabilidade financeira e operacional\n\n#### 10. **Escala e Lançamento Oficial**\n\n* Preparar a infraestrutura para múltiplos usuários\n* Lançar para o mercado com canais bem definidos (parcerias, eventos, redes)\n* Ter um plano de suporte e melhoria contínua baseado em feedback\n\n---\n\n### Bônus: Etapas pós-lançamento\n\n11. **Monitoramento e Otimizaçêo**\n\n* Acompanhamento diário de uso, erros e sugestões\n* Melhorias contínuas com base nos dados e na evoluçêo da IA\n\n12. **Expansêo da Soluçêo**\n\n* Adiçêo de novos módulos (ex: agendamento, integraçêo com CRM, app mobile)\n* Entrada em novos nichos (ex: oftalmologia, fisioterapia etc.)\n\n---\n\nSe quiser, posso transformar essa lista em:\n\n* Checklist para projeto real\n* Documento com modelo de cronograma\n* Mural interativo de planejamento (ex: para usar no Trello ou Notion)",
     "has_media": false,
@@ -9,7 +9,7 @@
   },
   {
     "id": 3409,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:19+00:00",
     "text": "Passo para um Projeto de IA para Cliente",
     "has_media": false,
@@ -17,7 +17,7 @@
   },
   {
     "id": 3408,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:19+00:00",
     "text": "..",
     "has_media": false,
@@ -25,7 +25,7 @@
   },
   {
     "id": 3407,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:18+00:00",
     "text": ".",
     "has_media": false,
@@ -33,7 +33,7 @@
   },
   {
     "id": 3406,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:18+00:00",
     "text": ".",
     "has_media": false,
@@ -41,7 +41,7 @@
   },
   {
     "id": 3405,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:18+00:00",
     "text": ".",
     "has_media": false,
@@ -49,7 +49,7 @@
   },
   {
     "id": 3404,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:17+00:00",
     "text": "https://chatgpt.com/c/6844895c-97a4-8009-84fe-af77220be7c7",
     "has_media": true,
@@ -57,7 +57,7 @@
   },
   {
     "id": 3403,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:17+00:00",
     "text": "1",
     "has_media": false,
@@ -65,7 +65,7 @@
   },
   {
     "id": 3402,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-06-07T18:58:12+00:00",
     "text": "",
     "has_media": false,

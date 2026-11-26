@@ -10,7 +10,7 @@ Midias baixadas: 2
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T03:44:51+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Clase 14_  Dashboard (1).docx
@@ -18,7 +18,7 @@ Midia: MessageMediaDocument -> Clase 14_  Dashboard (1).docx
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T03:42:18+00:00
 Texto:
 analise de quadro de monitormanto minimalista
@@ -26,7 +26,7 @@ analise de quadro de monitormanto minimalista
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T02:00:07+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> 🐲 The 5 AI dragons of 2025 (Cheat Sheet).docx
@@ -34,7 +34,7 @@ Midia: MessageMediaDocument -> 🐲 The 5 AI dragons of 2025 (Cheat Sheet).docx
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T01:59:55+00:00
 Texto:
 .
@@ -42,7 +42,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T01:59:55+00:00
 Texto:
 .
@@ -50,7 +50,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T01:59:54+00:00
 Texto:
 .
@@ -58,7 +58,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T01:59:54+00:00
 Texto:
 .
@@ -66,7 +66,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T01:59:54+00:00
 Texto:
 .
@@ -74,7 +74,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T01:59:54+00:00
 Texto:
 .
@@ -82,7 +82,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T01:59:53+00:00
 Texto:
 1
@@ -90,7 +90,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-05-29T01:59:45+00:00
 Texto: [Sem texto]
 

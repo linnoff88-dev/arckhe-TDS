@@ -10,7 +10,7 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:21:53+00:00
 Texto:
 ### HACKS COM IA
@@ -41,7 +41,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:21:39+00:00
 Texto:
 ### HACKS DE LINKEDIN
@@ -79,7 +79,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:21:23+00:00
 Texto:
 Aqui estêo **os principais hacks práticos de copywriting e crescimento no LinkedIn** apresentados por Patrice, organizados por categoria e com exemplos claros para facilitar a aplicaçêo:
@@ -134,7 +134,7 @@ Aqui estêo **os principais hacks práticos de copywriting e crescimento no Link
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:20:15+00:00
 Texto:
 ==============
@@ -142,7 +142,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:20:11+00:00
 Texto:
 Aqui está um resumo prático, completo e dividido em tópicos com exemplos do conteúdo apresentado por **Patrice**, especialista em copywriting para LinkedIn e marketing digital, focando em escrita persuasiva, crescimento de marca pessoal e uso de IA.
@@ -258,7 +258,7 @@ Aqui está um resumo prático, completo e dividido em tópicos com exemplos do c
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:19:59+00:00
 Texto:
 Estrategias Virais Pratice
@@ -266,7 +266,7 @@ Estrategias Virais Pratice
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:19:58+00:00
 Texto:
 .
@@ -274,7 +274,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:19:58+00:00
 Texto:
 .
@@ -282,7 +282,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:19:58+00:00
 Texto:
 .
@@ -290,7 +290,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:19:58+00:00
 Texto:
 .
@@ -298,7 +298,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:19:58+00:00
 Texto:
 https://chatgpt.com/c/6857a013-c090-8009-a00d-ae83e9889d40
@@ -307,7 +307,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:19:57+00:00
 Texto:
 1
@@ -315,7 +315,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:19:46+00:00
 Texto: [Sem texto]
 

@@ -10,7 +10,7 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-13T08:04:11+00:00
 Texto:
 resolve o churn, só gerencia.**
@@ -34,7 +34,7 @@ resolve o churn, só gerencia.**
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-13T08:04:11+00:00
 Texto:
 **41 lições** para aprender ao escalar um negócio de automaçêo com IA que atingiu 1 milhêo de dólares em apenas 12 meses. A proposta é mostrar erros, aprendizados e estratégias para crescer com mais velocidade, menos dor de cabeça e mais foco no que realmente gera resultado.
@@ -154,7 +154,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-13T08:03:16+00:00
 Texto:
 .
@@ -162,7 +162,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-13T08:03:16+00:00
 Texto:
 .
@@ -170,7 +170,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-13T08:03:15+00:00
 Texto:
 .
@@ -178,7 +178,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-13T08:03:15+00:00
 Texto:
 https://chatgpt.com/c/67fb6f1f-dce8-8009-957a-77d9c38eb162
@@ -187,7 +187,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-13T08:03:14+00:00
 Texto:
 1
@@ -195,7 +195,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-13T08:03:10+00:00
 Texto: [Sem texto]
 

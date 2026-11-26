@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:17:38+00:00
 Texto:
 ### **Como superar o desconforto do "nêo"?**
@@ -36,7 +36,7 @@ O "nêo" é desconfortável porque ativa áreas do cérebro associadas à dor, a
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:16:46+00:00
 Texto:
 A neurociência explica que o motivo pelo qual as pessoas nêo gostam de receber um "nêo" está profundamente enraizado na forma como o cérebro humano processa rejeiçêo, recompensa e proteçêo social. Vamos analisar os principais fatores neurocientíficos por trás desse desconforto:
@@ -90,7 +90,7 @@ Receber um "nêo" ativa um processo de análise emocional e cognitiva que demand
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:13:51+00:00
 Texto:
 https://gamma.app/docs/h691u4s3w0izmui
@@ -99,7 +99,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:13:38+00:00
 Texto:
 https://gamma.app/docs/f1gj5vr09e3mxyv
@@ -108,7 +108,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:13:23+00:00
 Texto:
 https://gamma.app/docs/09g40vue05aiyp6
@@ -117,7 +117,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:13:01+00:00
 Texto:
 https://gamma.app/docs/7c8i9g69umb124h
@@ -126,7 +126,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:12:44+00:00
 Texto:
 https://chatgpt.com/c/6738c69c-20b8-8009-8241-195439a07fda
@@ -135,7 +135,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:12:24+00:00
 Texto:
 0
@@ -143,7 +143,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:12:23+00:00
 Texto:
 9
@@ -151,7 +151,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:12:23+00:00
 Texto:
 8
@@ -159,7 +159,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:12:23+00:00
 Texto:
 7
@@ -167,7 +167,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:12:22+00:00
 Texto:
 6
@@ -175,7 +175,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:12:22+00:00
 Texto:
 45
@@ -183,7 +183,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:11:11+00:00
 Texto:
 43
@@ -191,7 +191,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:11:11+00:00
 Texto:
 23
@@ -199,7 +199,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:11:11+00:00
 Texto:
 2
@@ -207,7 +207,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:11:10+00:00
 Texto:
 1
@@ -215,7 +215,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-18T22:11:04+00:00
 Texto: [Sem texto]
 

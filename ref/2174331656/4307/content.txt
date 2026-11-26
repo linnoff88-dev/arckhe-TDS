@@ -10,7 +10,7 @@ Midias baixadas: 2
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:49:39+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4317_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4317_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:38+00:00
 Texto:
 .🏆 Pedidos de Conexêo no LinkedIn (78% de Taxa de Aceitaçêo)
@@ -111,7 +111,7 @@ Dicas Profissionais
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:18+00:00
 Texto:
 Estratégia de LinkEdin
@@ -119,7 +119,7 @@ Estratégia de LinkEdin
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:17+00:00
 Texto:
 .
@@ -127,7 +127,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:17+00:00
 Texto:
 .
@@ -135,7 +135,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:17+00:00
 Texto:
 .
@@ -143,7 +143,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:16+00:00
 Texto:
 .
@@ -151,7 +151,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:16+00:00
 Texto:
 https://chatgpt.com/c/68f336fd-a9b8-8329-ab1c-0e6773069781
@@ -160,7 +160,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:16+00:00
 Texto:
 1
@@ -168,7 +168,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-18T06:45:09+00:00
 Texto: [Sem texto]
 

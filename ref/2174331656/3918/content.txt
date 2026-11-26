@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:55:38+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3934_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3934_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:49:11+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3933_002.jpg
@@ -26,7 +26,7 @@ Midia: MessageMediaPhoto -> photo_3933_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:45:32+00:00
 Texto:
 https://chatgpt.com/g/g-68a6cd8bd668819180dac861e5d87996-construtor-de-marca
@@ -35,7 +35,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:40:23+00:00
 Texto:
 ======================
@@ -43,7 +43,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:40:04+00:00
 Texto:
 🔍 Funil de Contrataçêo:
@@ -110,7 +110,7 @@ Lembre-se: é uma maratona, nêo uma corrida. Consistência > perfeiçêo.
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:39:02+00:00
 Texto:
 Como Construir uma Marca (Curso de 6 Horas)
@@ -233,7 +233,7 @@ Defina necessidades antes de contratar: contrate para resolver problemas, nêo p
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:37:20+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3927_007.jpg
@@ -241,7 +241,7 @@ Midia: MessageMediaPhoto -> photo_3927_007.jpg
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:34:01+00:00
 Texto:
 Como Construir MARCAS
@@ -249,7 +249,7 @@ Como Construir MARCAS
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:33:59+00:00
 Texto:
 ..
@@ -257,7 +257,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:33:59+00:00
 Texto:
 .
@@ -265,7 +265,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:33:58+00:00
 Texto:
 .
@@ -273,7 +273,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:33:58+00:00
 Texto:
 .
@@ -281,7 +281,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:33:58+00:00
 Texto:
 .
@@ -289,7 +289,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:33:57+00:00
 Texto:
 https://chatgpt.com/c/68a6cb90-9eac-8329-998f-429cc26fe3dc
@@ -298,7 +298,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:33:57+00:00
 Texto:
 1
@@ -306,7 +306,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-21T07:33:52+00:00
 Texto: [Sem texto]
 

@@ -10,7 +10,7 @@ Midias baixadas: 10
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:23:02+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4077_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4077_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:18:59+00:00
 Texto:
 ===========
@@ -26,7 +26,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:18:55+00:00
 Texto:
 sem saber front-end?” Use dashboard HTML via webhook do n8n; evolua depois para Lovable.
@@ -37,7 +37,7 @@ sem saber front-end?” Use dashboard HTML via webhook do n8n; evolua depois par
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:18:55+00:00
 Texto:
 hacks de planejamento
@@ -118,7 +118,7 @@ perguntas comuns com respostas curtas
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:17:51+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4072_005.jpg
@@ -126,7 +126,7 @@ Midia: MessageMediaPhoto -> photo_4072_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:17:34+00:00
 Texto:
 ==================
@@ -134,7 +134,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:17:31+00:00
 Texto:
 Aqui está um resumo:
@@ -189,7 +189,7 @@ Aqui está um resumo:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:16:34+00:00
 Texto:
 ================
@@ -197,7 +197,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:16:31+00:00
 Texto:
 03/09 Nêo venda bots, venda soluções
@@ -254,7 +254,7 @@ Caso 3 – Sistema de agendamento para Swim Studio:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:15:44+00:00
 Texto:
 ==================
@@ -262,7 +262,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:15:41+00:00
 Texto:
 Pare de vender automações, comece a vender soluções completas
@@ -282,7 +282,7 @@ Você pode aplicar isso se for agência, SaaS, consultor ou criar produtos digit
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:14:20+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4065_012.jpg
@@ -290,7 +290,7 @@ Midia: MessageMediaPhoto -> photo_4065_012.jpg
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:14:06+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4064_013.jpg
@@ -298,7 +298,7 @@ Midia: MessageMediaPhoto -> photo_4064_013.jpg
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:12:46+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4063_014.jpg
@@ -306,7 +306,7 @@ Midia: MessageMediaPhoto -> photo_4063_014.jpg
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:12:26+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4062_015.jpg
@@ -314,7 +314,7 @@ Midia: MessageMediaPhoto -> photo_4062_015.jpg
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:11:54+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4061_016.jpg
@@ -322,7 +322,7 @@ Midia: MessageMediaPhoto -> photo_4061_016.jpg
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:11:06+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4060_017.jpg
@@ -330,7 +330,7 @@ Midia: MessageMediaPhoto -> photo_4060_017.jpg
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:09:05+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4059_018.jpg
@@ -338,7 +338,7 @@ Midia: MessageMediaPhoto -> photo_4059_018.jpg
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:35+00:00
 Texto:
 Nêo Venda Automações e Sim Soluções
@@ -346,7 +346,7 @@ Nêo Venda Automações e Sim Soluções
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:35+00:00
 Texto:
 .
@@ -354,7 +354,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:35+00:00
 Texto:
 .
@@ -362,7 +362,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:34+00:00
 Texto:
 .
@@ -370,7 +370,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:34+00:00
 Texto:
 .
@@ -378,7 +378,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:34+00:00
 Texto:
 .
@@ -386,7 +386,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:34+00:00
 Texto:
 https://chatgpt.com/c/68bb17ca-6a40-832f-b3a0-00f1d18b21c9
@@ -395,7 +395,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:33+00:00
 Texto:
 1
@@ -403,7 +403,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 27
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-05T17:08:23+00:00
 Texto: [Sem texto]
 

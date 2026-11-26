@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:59:35+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3378_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3378_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:59:35+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3377_002.jpg
@@ -26,7 +26,7 @@ Midia: MessageMediaPhoto -> photo_3377_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:59:35+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3376_003.jpg
@@ -34,7 +34,7 @@ Midia: MessageMediaPhoto -> photo_3376_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:59:13+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3375_004.jpg
@@ -42,7 +42,7 @@ Midia: MessageMediaPhoto -> photo_3375_004.jpg
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:58:55+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3374_005.jpg
@@ -50,7 +50,7 @@ Midia: MessageMediaPhoto -> photo_3374_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:58:38+00:00
 Texto:
 ========
@@ -58,7 +58,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:39:58+00:00
 Texto:
 Aqui estêo as **10 principais tendências de 2025** explicadas com clareza, foco em prática e **exemplos diretos**:
@@ -91,7 +91,7 @@ O usuário nêo quer abrir mais apps. Quer resolver por voz, mensagem ou QR Code
 **4. Comunidades como Canal de Aquisiçêo**  
 Comunidade deixou de ser suporte. Virou marketing, boca a boca e retençêo.
 
-*Exemplo:* Grupos no Telegram ou Discord onde clientes se ajudam, geram conteúdo e indicam outros — como o grupo do INEMA VIP.
+*Exemplo:* Grupos no Telegram ou Discord onde clientes se ajudam, geram conteúdo e indicam outros — como o grupo do ARCKHÉ VIP.
 
 ---
 
@@ -142,13 +142,13 @@ InfoSaaS junta conteúdo + soluçêo funcional.
 ---
 
 Quer transformar uma dessas tendências em produto ou projeto real?  
-**No INEMA VIP é isso que fazemos: ajudamos você a aprender, construir e escalar com IA e automaçêo.**  
+**No ARCKHÉ VIP é isso que fazemos: ajudamos você a aprender, construir e escalar com IA e automaçêo.**  
 Só vem.
 
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:38:05+00:00
 Texto:
 ===================
@@ -156,7 +156,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:37:51+00:00
 Texto:
 10 tópicos principais**, que representam **tendências ampliadas e atuais**:
@@ -175,7 +175,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:37:01+00:00
 Texto:
 =======================
@@ -183,7 +183,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:36:59+00:00
 Texto:
 =================================
@@ -191,7 +191,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:34:27+00:00
 Texto:
 **As 10 Tendências que Estêo Moldando o Sucesso em 2025 no Brasil**
@@ -258,7 +258,7 @@ Transforme conhecimento em produto. Escale com microSaaS.
 Você nêo vence jogando o jogo dos outros.  
 Você vence **criando seu próprio ecossistema**.
 
-**É isso que desenvolvemos no INEMA VIP.**  
+**É isso que desenvolvemos no ARCKHÉ VIP.**  
 Ensinamos a **resolver problemas reais**, criar soluções que **atendem dores e desejos**, e **viver daquilo que entrega valor de verdade**.
 
 Quer aprender? **Vem pro lado de quem constrói.**
@@ -266,7 +266,7 @@ Quer aprender? **Vem pro lado de quem constrói.**
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:29:42+00:00
 Texto:
 =============
@@ -274,7 +274,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:29:37+00:00
 Texto:
 **Pare de tentar ganhar dinheiro na monetizaçêo das plataformas. Isso já era.**
@@ -327,7 +327,7 @@ Criador que só ensina perde. Criador que resolve ganha. Crie microSaaS a partir
 
 ---
 
-**É isso que fazemos no INEMA VIP.**  
+**É isso que fazemos no ARCKHÉ VIP.**  
 A gente ensina você a **parar de depender das plataformas** e começar a **resolver problemas reais**.  
 Criar soluções que **atendem dor, despertam desejo e geram resultado**.
 
@@ -337,7 +337,7 @@ Criar soluções que **atendem dor, despertam desejo e geram resultado**.
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:27:49+00:00
 Texto:
 ===============
@@ -345,7 +345,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:27:45+00:00
 Texto:
 **Quer vencer em 2025? Entêo imprime isso na sua mente:**
@@ -382,7 +382,7 @@ Nêo basta ensinar. Resolva. Crie microSaaS com base no seu conhecimento e venda
 
 ---
 
-**É isso que a gente faz no INEMA VIP.**  
+**É isso que a gente faz no ARCKHÉ VIP.**  
 A gente ensina você a **resolver problema de verdade**, criar soluçêo que **atende dor e desejo**, e **monetizar com inteligência**.
 
 **Quer jogar pra ganhar? Entêo se vira, resolva.**
@@ -390,7 +390,7 @@ A gente ensina você a **resolver problema de verdade**, criar soluçêo que **a
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:26:28+00:00
 Texto:
 ==============
@@ -398,7 +398,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:26:24+00:00
 Texto:
 **Você tá perdendo tempo demais tentando aprender o caminho... quando devia estar construindo o seu.**
@@ -424,10 +424,10 @@ Nada disso importa se você nêo tem **clareza do problema que resolve e para qu
 Você ainda tá esperando um plano...  
 Enquanto outros estêo criando soluções.
 
-**No INEMA VIP, a gente nêo ensina. A gente ativa.**  
+**No ARCKHÉ VIP, a gente nêo ensina. A gente ativa.**  
 Você aprende a pensar como soluçêo e agir como empresa.
 
-**É isso que desenvolvemos no INEMA VIP.  
+**É isso que desenvolvemos no ARCKHÉ VIP.  
 Aprender a resolver problemas reais e criar soluções que atendem dor e desejo.  
 Simples. Direto. Lucrativo.**
 
@@ -437,7 +437,7 @@ Entêo pare de estudar *sobre* e venha construir *com a gente*.
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:24:41+00:00
 Texto:
 =====================
@@ -445,7 +445,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:24:38+00:00
 Texto:
 O que faz as pessoas aceitarem receber mensagem no whats?
@@ -453,7 +453,7 @@ O que faz as pessoas aceitarem receber mensagem no whats?
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:24:19+00:00
 Texto:
 =============================
@@ -461,7 +461,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:24:14+00:00
 Texto:
 Uma Visêo de um Excelente Panorama! 
@@ -593,7 +593,7 @@ Transforme seus conteúdos em soluções práticas. Saia do “te ensino” para
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:13+00:00
 Texto:
 .10 Topicos Agencias Digitais 2025
@@ -601,7 +601,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:10+00:00
 Texto:
 .
@@ -609,7 +609,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:09+00:00
 Texto:
 ..
@@ -617,7 +617,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:09+00:00
 Texto:
 .
@@ -625,7 +625,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 27
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:09+00:00
 Texto:
 ..
@@ -633,7 +633,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 28
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:08+00:00
 Texto:
 ...
@@ -641,7 +641,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 29
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:08+00:00
 Texto:
 ..
@@ -649,7 +649,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 30
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:08+00:00
 Texto:
 .
@@ -657,7 +657,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 31
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:08+00:00
 Texto:
 ..
@@ -665,7 +665,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 32
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:08+00:00
 Texto:
 .
@@ -673,7 +673,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 33
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:07+00:00
 Texto:
 .
@@ -681,7 +681,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 34
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:22:06+00:00
 Texto:
 1
@@ -689,7 +689,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 35
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:21:52+00:00
 Texto: [Sem texto]
 

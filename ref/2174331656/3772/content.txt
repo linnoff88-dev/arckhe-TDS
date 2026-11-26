@@ -10,7 +10,7 @@ Midias baixadas: 3
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:52:27+00:00
 Texto:
 🚀 Modelo Estratégico de Serviços: Escalabilidade e Proteçêo
@@ -171,7 +171,7 @@ Limites claros de responsabilidade → menos risco.
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:48:42+00:00
 Texto:
 =========================
@@ -179,7 +179,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:48:37+00:00
 Texto:
 Minha sugestao , visitar junto clientes aquecidos com o vendendor e demonstrar produto
@@ -187,7 +187,7 @@ Minha sugestao , visitar junto clientes aquecidos com o vendendor e demonstrar p
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:47:57+00:00
 Texto:
 ### 🚀 Como resolver a dificuldade de vender: contratar ou se associar a vendedores
@@ -284,7 +284,7 @@ Para que o vendedor saiba o que falar e como vender:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:45:28+00:00
 Texto:
 ====================
@@ -292,7 +292,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:45:23+00:00
 Texto:
 Agora estamos falando de um **plano de açêo realmente agressivo e estratégico**, pensado para quem **nêo tem experiência, clientes e precisa construir autoridade do zero**. 
@@ -406,7 +406,7 @@ Agora estamos falando de um **plano de açêo realmente agressivo e estratégico
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:40:27+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3787_007.jpg
@@ -414,7 +414,7 @@ Midia: MessageMediaPhoto -> photo_3787_007.jpg
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:37:57+00:00
 Texto:
 Uma aula detalhada sobre estratégias de precificaçêo para serviços e produtos de IA, com base na experiência do autor desde 2022. Ele aborda diferentes tipos de serviços (auditorias de IA, projetos customizados, workshops, automações, aplicativos customizados e agentes de voz) e compartilha aprendizados sobre como precificar, considerando fatores como reputaçêo, tamanho da audiência, nível de experiência e maturidade do mercado.
@@ -482,7 +482,7 @@ Aqui está o resumo completo com os tópicos principais:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:37:48+00:00
 Texto:
 ============
@@ -490,7 +490,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:37:27+00:00
 Texto:
 **Introduçêo**
@@ -519,7 +519,7 @@ O conteúdo apresenta orientações práticas sobre como definir estratégias de
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:36:48+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3783_011.jpg
@@ -527,7 +527,7 @@ Midia: MessageMediaPhoto -> photo_3783_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:22:24+00:00
 Texto:
 .
@@ -535,7 +535,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:22:23+00:00
 Texto:
 .
@@ -543,7 +543,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:22:23+00:00
 Texto:
 ..
@@ -551,7 +551,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:22:23+00:00
 Texto:
 .
@@ -559,7 +559,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:22:22+00:00
 Texto:
 .
@@ -567,7 +567,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T03:22:20+00:00
 Texto:
 .
@@ -575,7 +575,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T01:07:31+00:00
 Texto:
 https://chatgpt.com/c/6871d86b-4a48-8009-88f2-64fd49be39b6
@@ -584,7 +584,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T01:07:26+00:00
 Texto:
 1
@@ -592,7 +592,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-14T01:07:19+00:00
 Texto: [Sem texto]
 

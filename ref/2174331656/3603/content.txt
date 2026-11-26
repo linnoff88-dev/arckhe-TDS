@@ -10,7 +10,7 @@ Midias baixadas: 3
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:30:32+00:00
 Texto:
 Aqui estêo os **principais hacks (atalhos estratégicos)** extraídos da fala de Dan Martell sobre adoçêo e sucesso com IA:
@@ -107,7 +107,7 @@ Aqui estêo os **principais hacks (atalhos estratégicos)** extraídos da fala d
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:29:10+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3616_002.jpg
@@ -115,7 +115,7 @@ Midia: MessageMediaPhoto -> photo_3616_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:28:36+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3615_003.jpg
@@ -123,7 +123,7 @@ Midia: MessageMediaPhoto -> photo_3615_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:28:12+00:00
 Texto:
 =================
@@ -131,7 +131,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:28:09+00:00
 Texto:
 **Resumo completo da Masterclass com Dan Martell – Adoçêo de IA**
@@ -221,7 +221,7 @@ Dan Martell compartilhou sua trajetória pessoal, sua filosofia como investidor 
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:26+00:00
 Texto:
 Masterclass com Dan Martell – Adoçêo de IA
@@ -229,7 +229,7 @@ Masterclass com Dan Martell – Adoçêo de IA
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:24+00:00
 Texto:
 .
@@ -237,7 +237,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:24+00:00
 Texto:
 .
@@ -245,7 +245,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:23+00:00
 Texto:
 ..
@@ -253,7 +253,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:23+00:00
 Texto:
 ..
@@ -261,7 +261,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:22+00:00
 Texto:
 .
@@ -269,7 +269,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:22+00:00
 Texto:
 .
@@ -277,7 +277,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:22+00:00
 Texto:
 https://chatgpt.com/c/6857cc2e-54a0-8009-899e-863ce1fd5696
@@ -286,7 +286,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:21+00:00
 Texto:
 1
@@ -294,7 +294,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:27:16+00:00
 Texto: [Sem texto]
 

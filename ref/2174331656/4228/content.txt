@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:53:48+00:00
 Texto:
 ### Passo a Passo SEO + Automaçêo
@@ -77,7 +77,7 @@ Isso gera:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:53:37+00:00
 Texto:
 =================
@@ -85,7 +85,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:53:22+00:00
 Texto:
 ### Hacks de Conteúdo e Estrutura
@@ -132,7 +132,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:52:41+00:00
 Texto:
 ===================
@@ -140,7 +140,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:52:20+00:00
 Texto:
 ### Contexto
@@ -205,7 +205,7 @@ O apresentador fala para uma comunidade de freelancers e empresas interessadas e
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:51:07+00:00
 Texto:
 https://peter.academy/curso-seo/gratis/
@@ -214,7 +214,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:50:28+00:00
 Texto:
 =================
@@ -222,7 +222,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:50:25+00:00
 Texto:
 SEO real: IA + estrutura + negócio
@@ -274,7 +274,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:49:36+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> SEO-con-IA-De-los-Fundamentos-a-la-Automatizacion.pdf
@@ -282,7 +282,7 @@ Midia: MessageMediaDocument -> SEO-con-IA-De-los-Fundamentos-a-la-Automatizacion
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:48:37+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4237_010.jpg
@@ -290,7 +290,7 @@ Midia: MessageMediaPhoto -> photo_4237_010.jpg
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:41+00:00
 Texto:
 SEO real: IA + estrutura + negócio
@@ -298,7 +298,7 @@ SEO real: IA + estrutura + negócio
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:40+00:00
 Texto:
 .
@@ -306,7 +306,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:40+00:00
 Texto:
 .
@@ -314,7 +314,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:39+00:00
 Texto:
 .
@@ -322,7 +322,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:39+00:00
 Texto:
 .
@@ -330,7 +330,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:39+00:00
 Texto:
 .
@@ -338,7 +338,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:39+00:00
 Texto:
 https://chatgpt.com/c/68df391f-02d0-8325-bc28-1dc03a278ea5
@@ -347,7 +347,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:38+00:00
 Texto:
 1
@@ -355,7 +355,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-03T02:47:23+00:00
 Texto: [Sem texto]
 

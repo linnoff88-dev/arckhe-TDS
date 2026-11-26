@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-23T08:54:40+00:00
 Texto:
 https://vm.tiktok.com/ZMBSahCwD/
@@ -19,7 +19,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-23T08:53:23+00:00
 Texto:
 https://vm.tiktok.com/ZMBSaBSNC/
@@ -28,7 +28,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T19:10:07+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3261_003.jpg
@@ -36,7 +36,7 @@ Midia: MessageMediaPhoto -> photo_3261_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T19:07:35+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> gTxDvaqxSnesF7amQcOQNA.zip
@@ -44,7 +44,7 @@ Midia: MessageMediaDocument -> gTxDvaqxSnesF7amQcOQNA.zip
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:46+00:00
 Texto:
 **NOVO CURSO: Comece no Digital do Zero e Venda Online**
@@ -55,7 +55,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:41+00:00
 Texto:
 É um potencial gigantesco! Você está olhando para uma abordagem que nêo só capacita indivíduos para empreender online e automatizar seus negócios, mas também cria um ecossistema de profissionais qualificados para atender empresas que precisam dessa transformaçêo digital.
@@ -71,7 +71,7 @@ A sua abordagem pode incluir treinamentos práticos, mentoria, materiais online 
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:40+00:00
 Texto:
 **Uma Revoluçêo Digital ao Seu Alcance** 🚀  
@@ -91,7 +91,7 @@ A capacitaçêo inclui treinamentos práticos, mentorias, materiais exclusivos e
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:36+00:00
 Texto:
 Formaçêo Transformaçêo Digital
@@ -99,7 +99,7 @@ Formaçêo Transformaçêo Digital
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:36+00:00
 Texto:
 .
@@ -107,7 +107,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:36+00:00
 Texto:
 .
@@ -115,7 +115,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:35+00:00
 Texto:
 .
@@ -123,7 +123,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:35+00:00
 Texto:
 .
@@ -131,7 +131,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:35+00:00
 Texto:
 .
@@ -139,7 +139,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:33+00:00
 Texto:
 1
@@ -147,7 +147,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-03-20T17:51:24+00:00
 Texto: [Sem texto]
 

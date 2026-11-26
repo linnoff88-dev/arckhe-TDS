@@ -10,7 +10,7 @@ Midias baixadas: 2
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:49:22+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4447_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4447_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:48:18+00:00
 Texto:
 =========
@@ -26,7 +26,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:48:10+00:00
 Texto:
 # 🧠 **Resumo — How to Price AI Workflows**
@@ -154,7 +154,7 @@ Formas de cobrar:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:28+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4444_004.jpg
@@ -162,7 +162,7 @@ Midia: MessageMediaPhoto -> photo_4444_004.jpg
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:12+00:00
 Texto:
 Como Cobrar Automações ou Serviços
@@ -170,7 +170,7 @@ Como Cobrar Automações ou Serviços
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:10+00:00
 Texto:
 .
@@ -178,7 +178,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:09+00:00
 Texto:
 .
@@ -186,7 +186,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:09+00:00
 Texto:
 .
@@ -194,7 +194,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:09+00:00
 Texto:
 .
@@ -202,7 +202,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:08+00:00
 Texto:
 .
@@ -210,7 +210,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:08+00:00
 Texto:
 1
@@ -218,7 +218,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T19:47:00+00:00
 Texto: [Sem texto]
 

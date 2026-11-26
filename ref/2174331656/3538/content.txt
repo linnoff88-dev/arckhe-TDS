@@ -10,7 +10,7 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:55:21+00:00
 Texto:
 Aqui estêo os **principais hacks** extraídos da masterclass com Mina para crescer nas redes sociais, gerar leads e monetizar com automaçêo e autenticidade:
@@ -109,7 +109,7 @@ Aqui estêo os **principais hacks** extraídos da masterclass com Mina para cres
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:54+00:00
 Texto:
 ===========
@@ -117,7 +117,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:45+00:00
 Texto:
 Resumo completo e estruturado da Masterclass com Mina sobre criaçêo de conteúdo, automaçêo e construçêo de marca pessoal:
@@ -209,7 +209,7 @@ Resumo completo e estruturado da Masterclass com Mina sobre criaçêo de conteú
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:16+00:00
 Texto:
 Masterclass com Mina
@@ -217,7 +217,7 @@ Masterclass com Mina
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:14+00:00
 Texto:
 .
@@ -225,7 +225,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:14+00:00
 Texto:
 .
@@ -233,7 +233,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:14+00:00
 Texto:
 ..
@@ -241,7 +241,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:13+00:00
 Texto:
 .
@@ -249,7 +249,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:13+00:00
 Texto:
 .
@@ -257,7 +257,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:13+00:00
 Texto:
 https://chatgpt.com/c/6857c431-d2dc-8009-bfe2-a0392f9a8fe0
@@ -266,7 +266,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:12+00:00
 Texto:
 1
@@ -274,7 +274,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T08:53:03+00:00
 Texto: [Sem texto]
 

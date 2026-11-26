@@ -812,7 +812,7 @@ document.addEventListener('keydown', function(e) {
       <!-- Coluna 3: Contato -->
       <div>
         <h4 class="font-semibold mb-4">Contato</h4>
-        <p class="text-neutral-400 text-sm">inematds@gmail.com</p>
+        <p class="text-neutral-400 text-sm">linnoff88-dev@gmail.com</p>
         <div class="flex gap-4 mt-4">
           <a href="#" class="text-neutral-400 hover:text-white">
             <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">...</svg>
@@ -1118,6 +1118,6 @@ curso/
 **Última atualizaçêo:** 2025-11-30
 **Versêo:** 1.0
 **Autor:** TDS Team
-**Repositório:** https://github.com/inematds/TDS
+**Repositório:** https://github.com/linnoff88-dev/TDS
 
 ---

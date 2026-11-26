@@ -10,7 +10,7 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:38+00:00
 Texto:
 Aqui está uma **lista estruturada de passos padrêo** para um projeto de desenvolvimento de soluçêo com IA, com base na metodologia e nas melhores práticas:
@@ -104,7 +104,7 @@ Se quiser, posso transformar essa lista em:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:19+00:00
 Texto:
 Passo para um Projeto de IA para Cliente
@@ -112,7 +112,7 @@ Passo para um Projeto de IA para Cliente
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:19+00:00
 Texto:
 ..
@@ -120,7 +120,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:18+00:00
 Texto:
 .
@@ -128,7 +128,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:18+00:00
 Texto:
 .
@@ -136,7 +136,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:18+00:00
 Texto:
 .
@@ -144,7 +144,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:17+00:00
 Texto:
 https://chatgpt.com/c/6844895c-97a4-8009-84fe-af77220be7c7
@@ -153,7 +153,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:17+00:00
 Texto:
 1
@@ -161,7 +161,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-07T18:58:12+00:00
 Texto: [Sem texto]
 

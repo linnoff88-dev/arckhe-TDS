@@ -10,14 +10,14 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-12-29T02:09:36+00:00
 Texto: [Sem texto]
 
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-27T06:10:09+00:00
 Texto:
 https://landingi.com/pt-br/landing-page/ferramentas-de-geracao-de-landing-pages-com-ia/
@@ -26,7 +26,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T01:02:44+00:00
 Texto:
 https://gamma.app/docs/doa3a3lpcayzehn
@@ -35,7 +35,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T01:02:00+00:00
 Texto:
 https://gamma.app/docs/6tyfs827byniwcm
@@ -44,7 +44,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:40+00:00
 Texto:
 https://gamma.app/docs/zcila8dq0a9nydu
@@ -53,7 +53,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:34+00:00
 Texto:
 9
@@ -61,7 +61,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:33+00:00
 Texto:
 8
@@ -69,7 +69,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:33+00:00
 Texto:
 455667
@@ -77,7 +77,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:32+00:00
 Texto:
 4556
@@ -85,7 +85,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:32+00:00
 Texto:
 45
@@ -93,7 +93,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:32+00:00
 Texto:
 4
@@ -101,7 +101,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:32+00:00
 Texto:
 3
@@ -109,7 +109,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:31+00:00
 Texto:
 2
@@ -117,7 +117,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:28+00:00
 Texto:
 1
@@ -125,7 +125,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-10-21T00:59:22+00:00
 Texto: [Sem texto]
 

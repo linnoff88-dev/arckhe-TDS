@@ -10,7 +10,7 @@ Midias baixadas: 10
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:23:45+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3963_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3963_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:20:06+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3962_002.jpg
@@ -26,7 +26,7 @@ Midia: MessageMediaPhoto -> photo_3962_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:16:22+00:00
 Texto:
 **evoluçêo profissional recomendada** para quem quer vender workflows de IA sem se perder no modelo de agência. A sequência é assim:
@@ -77,7 +77,7 @@ Quer que eu monte uma **linha do tempo visual com as habilidades e valores médi
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:15:43+00:00
 Texto:
 ===================
@@ -85,7 +85,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:15:40+00:00
 Texto:
 # Hacks para Vender Workflows de IA
@@ -191,7 +191,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:11:24+00:00
 Texto:
 dublado
@@ -199,7 +199,7 @@ dublado
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:11:20+00:00
 Texto:
 https://www.youtube.com/watch?v=QIsJe-nZ5XE
@@ -208,7 +208,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:09:21+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3956_008.jpg
@@ -216,7 +216,7 @@ Midia: MessageMediaPhoto -> photo_3956_008.jpg
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:06:57+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3955_009.jpg
@@ -224,7 +224,7 @@ Midia: MessageMediaPhoto -> photo_3955_009.jpg
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:05:48+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3954_010.jpg
@@ -232,7 +232,7 @@ Midia: MessageMediaPhoto -> photo_3954_010.jpg
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:05:28+00:00
 Texto:
 ==============
@@ -240,7 +240,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:05:26+00:00
 Texto:
 Fallback humano claro.
@@ -383,7 +383,7 @@ Dia 10: publicar oferta e repetir.
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:05:25+00:00
 Texto:
 # Passo a passo para vender workflows de IA sem abrir agência
@@ -537,7 +537,7 @@ Boas práticas
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:03:45+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3950_014.jpg
@@ -545,7 +545,7 @@ Midia: MessageMediaPhoto -> photo_3950_014.jpg
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:02:35+00:00
 Texto:
 ==========
@@ -553,7 +553,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:02:32+00:00
 Texto:
 Aqui está um resumo estruturado:
@@ -600,7 +600,7 @@ Aqui está um resumo estruturado:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:01:58+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> How to Sell AI Workflows (w_o starting an agency).pdf
@@ -608,7 +608,7 @@ Midia: MessageMediaDocument -> How to Sell AI Workflows (w_o starting an agency)
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:01:43+00:00
 Texto:
 ===============
@@ -616,7 +616,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:01:36+00:00
 Texto:
 Como Vender Workflows de IA (Sem Precisar Criar uma Agência)
@@ -628,7 +628,7 @@ Entêo, hoje vou compartilhar meu guia passo a passo de como vender workflows de
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:25+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3943_020.jpg
@@ -636,7 +636,7 @@ Midia: MessageMediaPhoto -> photo_3943_020.jpg
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:22+00:00
 Texto:
 Nêo Crie uma Agencia de IA
@@ -644,7 +644,7 @@ Nêo Crie uma Agencia de IA
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:19+00:00
 Texto:
 .
@@ -652,7 +652,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:18+00:00
 Texto:
 .
@@ -660,7 +660,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:18+00:00
 Texto:
 .
@@ -668,7 +668,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:18+00:00
 Texto:
 .
@@ -676,7 +676,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:17+00:00
 Texto:
 https://chatgpt.com/c/68abed1b-7ef0-8328-b339-c895d2c3bf19
@@ -685,7 +685,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 27
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:17+00:00
 Texto:
 1
@@ -693,7 +693,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 28
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-08-25T05:00:08+00:00
 Texto: [Sem texto]
 

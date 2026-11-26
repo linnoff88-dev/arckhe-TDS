@@ -1,7 +1,7 @@
 [
   {
     "id": 3681,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:50:38+00:00",
     "text": "Aqui estêo **hacks práticos** para turbinar sua automaçêo de vendas e aumentar os fechamentos **sem equipe extra**:\n\n---\n\n### 1. **Formulário com pergunta-chave = segmentaçêo automática**\n\n* **Hack:** Adicione no formulário a pergunta:\n  *“Quando você pretende tomar a decisêo?”*\n* **Por quê:** Essa resposta permite criar **fluxos escalonados e personalizados** para 1 semana, 1 mês, 2 meses...\n\n---\n\n### 2. **Mensagens humanizadas com IA**\n\n* **Hack:** Use ChatGPT para gerar mensagens com **toque pessoal**, que parecem escritas por um humano.\n* Exemplo:\n  “Oi, Maria! Vi que o contrato ainda nêo foi assinado. Posso te ajudar com alguma dúvida?”\n\n---\n\n### 3. **Botões com ações inteligentes**\n\n* **Hack:** Use **botões no WhatsApp**:\n\n  * “Me ligue” → cria uma **tarefa manual** para ligaçêo no CRM\n  * “Nêo estou mais interessado” → abre formulário automático pedindo feedback\n\n---\n\n### 4. **Tags ao invés de status de lead**\n\n* **Hack:** Nêo use só “lead” ou “cliente” — crie **tags por etapa real**:\n\n  * `orcamento_pendente`, `orcamento_aceito`, `contrato_assinado`\n* **Por quê:** Isso evita perder acompanhamento em clientes com recompra ou múltiplos contratos.\n\n---\n\n### 5. **Esquema de espera inteligente**\n\n* **Hack:** Insira **esperas (wait)** de 24h, 48h ou 7 dias entre as mensagens.\n* E use **condicionais** para interromper a automaçêo se o cliente **já respondeu ou assinou**.\n\n---\n\n### 6. **Reciclagem de feedback**\n\n* **Hack:** Quando o cliente disser que nêo tem interesse, pergunte:\n  *“Só para melhorar meu atendimento: o que te fez desistir?”*\n\n  * Salve a resposta no CRM → use para **otimizar objeções futuras**.\n\n---\n\n### 7. **Folderizaçêo de templates**\n\n* **Hack:** Crie pastas nomeadas no WhatsApp API por fluxo:\n\n  * \"Dia 1 – Imediato\", \"Dia 4 – 2 semanas\", \"Feedback – Nêo me interessa\"\n* **Benefício:** organizaçêo e **reaproveitamento fácil** em novos clientes ou setores.\n\n---\n\n### 8. **Usar campos obrigatórios no formulário para forçar qualidade**\n\n* Exemplo: e-mail, telefone, tipo de serviço, valor estimado, urgência.\n* **Hack:** Isso evita base de dados “fraca” e prepara melhor o fluxo de atendimento.\n\n---\n\n### 9. **Aplicável a qualquer setor**\n\n* Imobiliária, clínicas, mentorias, academias, marketing, reformas...\n* Basta adaptar os textos e templates — **a lógica é a mesma**.\n\n---\n\n### 10. **Escalabilidade real com poucas pessoas**\n\n* Com esses hacks, você pode acompanhar **100, 500 ou 1000 clientes** em paralelo com **apenas 1 ou 2 pessoas** na equipe.\n\n---",
     "has_media": false,
@@ -9,7 +9,7 @@
   },
   {
     "id": 3680,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:50:30+00:00",
     "text": "========",
     "has_media": false,
@@ -17,7 +17,7 @@
   },
   {
     "id": 3679,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:50:15+00:00",
     "text": "Aqui está o **passo a passo objetivo** para automatizar o acompanhamento de orçamentos e contratos e **escalar vendas sem equipe extra**:\n\n---\n\n### **1. Estruture seu processo no CRM (ex: Wixin)**\n\n* Crie **etiquetas (tags)**:\n\n  * `orcamento_pendente`, `orcamento_aceito`\n  * `contrato_pendente`, `contrato_assinado`\n\n* Adicione um **campo obrigatório** no formulário:\n\n  * \"Em quanto tempo você tomará a decisêo?\"\n    (Ex: imediato, 1 semana, 2 semanas, 1 mês, 2 meses, etc.)\n\n---\n\n### **2. Configure os gatilhos (triggers)**\n\n* A automaçêo começa quando:\n\n  * Um **orçamento é enviado**\n  * Um **contrato é enviado**\n  * Uma **fatura é enviada e ainda nêo paga**\n\n---\n\n### **3. Crie os fluxos de mensagens no WhatsApp API (Meta)**\n\n* **Sequência de mensagens automatizadas** com base no tempo de decisêo:\n\n  * **Imediato** → mensagens nos dias 1, 2, 4\n  * **1 semana** → mensagem após 7 dias\n  * **2 semanas, 1 mês, etc.** → mensagens a cada 48h dentro do período\n\n* **Inclua botões**:\n\n  * “Me ligue” → aciona equipe para ligaçêo\n  * “Nêo me interessa mais” → envia formulário de feedback\n\n---\n\n### **4. Use condicional nas automações**\n\n* Verifique se o contrato/fatura **foi assinado ou pago**:\n\n  * Se **sim** → remove a tag “pendente” e encerra o fluxo\n  * Se **nêo** → continua no fluxo até o cliente interagir\n\n---\n\n### **5. Automatize follow-up com personalizaçêo (ChatGPT opcional)**\n\n* Escreva mensagens que **nêo pareçam automáticas**\n* Exemplo:\n\n  * \"Olá Maria, conseguimos te ajudar com alguma dúvida sobre o contrato?\"\n\n---\n\n### **6. Organize os fluxos por tempo de decisêo**\n\n* Para cada resposta no campo “tempo para decisêo”, crie:\n\n  * **Templates separados** no WhatsApp API\n  * Ações de **espera (wait)** + **condicionais** para ramificar o fluxo corretamente\n\n---\n\n### **7. Finalize com feedback e reciclagem de dados**\n\n* Se o cliente clicar “nêo me interessa”:\n\n  * Envie pergunta: “Por qual motivo?”\n  * Salve essa resposta no CRM (custom field)\n  * Notifique o responsável da conta\n\n---\n\n### **8. Monitore tudo no painel**\n\n* Use dashboards com:\n\n  * Quantidade de orçamentos enviados\n  * Quantos foram aceitos, recusados, sem resposta\n  * Resultados por período de decisêo\n\n---",
     "has_media": false,
@@ -25,7 +25,7 @@
   },
   {
     "id": 3678,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:49:47+00:00",
     "text": "============",
     "has_media": false,
@@ -33,7 +33,7 @@
   },
   {
     "id": 3677,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:49:44+00:00",
     "text": "Aqui está um **resumo completo e estruturado**  sobre **como escalar vendas sem equipe extra**:\n\n---\n\n### Objetivo\n\n* Ensinar **como automatizar o acompanhamento de orçamentos e contratos** para fechar mais vendas **sem precisar contratar mais gente**.\n\n---\n\n### Contexto Pessoal\n\n* Em 2023, Alfonso quase quebrou financeiramente.\n* Reduziu equipe, otimizou fluxo de caixa e implementou **automaçêo total de processos comerciais** (envio de contratos, orçamentos e acompanhamentos).\n* A automaçêo salvou o negócio e o permitiu crescer com estrutura enxuta.\n\n---\n\n### Princípios-Chave\n\n1. **O problema nêo é falta de leads, é falta de sistema.**\n2. Vendedores nêo devem perder tempo com tarefas manuais, mas sim vender.\n3. Automatizaçêo **nêo é frieza**, e sim eficiência com humanizaçêo.\n\n---\n\n### Estratégia de Automaçêo de Acompanhamento\n\n#### Etapas Técnicas\n\n* Uso de **etiquetas (tags)** no CRM:\n\n  * `contrato_pendente`, `contrato_assinado`\n  * `orcamento_pendente`, `orcamento_aceito`\n* Gatilhos:\n\n  * Orçamento enviado\n  * Contrato enviado\n  * Fatura enviada (nêo paga)\n* WhatsApp API com **mensagens automáticas** e **botões**:\n\n  * Ex: “Me ligue” ou “Nêo me interessa mais”\n  * Se clicar em \"nêo me interessa\", envia formulário de feedback\n\n#### Segmentaçêo por Tempo de Decisêo\n\n* Imediato → mensagens em 24h, 48h, 72h, 96h\n* 1 semana → em 7 dias\n* 2 semanas, 1 mês, 2 meses → protocolos escalados\n\n---\n\n### Casos Reais Aplicados\n\n* **Bravo Room (imobiliária)**: Contratos e captaçêo de imóveis com automações.\n* **Clínicas capilares**: Verticalizaçêo por serviço (prótese, micro pigmentaçêo, etc).\n* **Academias, mentorias, agências de marketing**: Acompanhamento gradual até o fechamento.\n\n---\n\n### Vantagens da Automaçêo\n\n* Reduçêo de pessoal e de tarefas repetitivas\n* Aumento da taxa de conversêo\n* Escalabilidade sem sobrecarga\n* Processo previsível e sistematizado\n* CRM como central de comando (ex: Wixin)\n\n---\n\n### Recomendações\n\n* Sempre perguntar: **“Quando você tomará a decisêo?”** para segmentar o fluxo corretamente.\n* Evitar deixar na mêo da IA conversacional o controle do processo; usar **formularios estruturados e campos obrigatórios**.\n* Formularios sêo os melhores gatilhos (triggers) para iniciar sequências.\n\n---\n\n### Ferramentas Utilizadas\n\n* **Wixin**: CRM com suporte a etiquetas e automações\n* **Holder**: Sistema contábil com integraçêo a Stripe, PayPal, Revolut, etc.\n* **Google Workspace**: Documentaçêo e formulários\n* **WhatsApp API**: Envio de mensagens com lógica condicional\n\n---\n\n### Filosofia de Trabalho\n\n* Simplicidade: eliminar ferramentas desnecessárias.\n* Estrutura mínima: Wixin + Holder + Google Workspace.\n* Foco: deixar vendedores livres para vender, com processos claros e previsíveis.\n\n---\n\n### Frases-Chave\n\n* “Novos milionários sêo os que escalam negócios sem ter muitos funcionários.”\n* “Automaçêo é mentalidade, nêo ferramenta.”\n* “Se nêo tem sistema, você está perdendo dinheiro.”\n\n---",
     "has_media": false,
@@ -41,7 +41,7 @@
   },
   {
     "id": 3676,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:48:26+00:00",
     "text": "=============",
     "has_media": false,
@@ -49,7 +49,7 @@
   },
   {
     "id": 3675,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:48:23+00:00",
     "text": "**Resumo objetivo – Aula: Como escalar vendas sem equipe extra**\n\n* **Problema:** Muitas empresas perdem vendas por falta de acompanhamento estruturado, nêo por falta de leads.\n\n* **Soluçêo:** Automatizar o processo de **seguimento de orçamentos e contratos** com mensagens personalizadas via WhatsApp API, usando **etiquetas (tags)** e **gatilhos no CRM**.\n\n* **Benefícios:**\n\n  * Aumenta taxa de conversêo, especialmente em vendas reflexivas (acima de 1000€).\n  * Libera o vendedor para focar em fechar negócios.\n  * Evita perda de oportunidades por esquecimento ou falta de processos.\n  * Escalável sem contratar mais pessoas.\n\n* **Ferramentas usadas:**\n\n  * **Wixin (CRM)**\n  * **WhatsApp API (Meta)**\n  * **Holder (sistema contábil)**\n  * **Google Workspace**\n\n* **Etapas automatizadas:**\n\n  * Envio de orçamento ou contrato = **gatilho**\n  * CRM aplica tag \"pendente\"\n  * Sequência de mensagens com botões:\n\n    * “Me ligue”\n    * “Nêo estou mais interessado” → gera feedback automático\n  * Após pagamento ou assinatura → muda tag para \"assinado/pago\" e encerra o fluxo\n\n* **Mensagem-chave:**\n  Automatizaçêo nêo é frieza, é **eficiência com toque humano**.\n  O segredo está em **formular fluxos previsíveis e personalizados** para cada estágio da decisêo do cliente.",
     "has_media": false,
@@ -57,7 +57,7 @@
   },
   {
     "id": 3674,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:48:02+00:00",
     "text": ".MasterClasse - Como escalar vendas sem equipe extra",
     "has_media": false,
@@ -65,7 +65,7 @@
   },
   {
     "id": 3673,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:48:00+00:00",
     "text": ".",
     "has_media": false,
@@ -73,7 +73,7 @@
   },
   {
     "id": 3672,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:48:00+00:00",
     "text": "..",
     "has_media": false,
@@ -81,7 +81,7 @@
   },
   {
     "id": 3671,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:48:00+00:00",
     "text": ".",
     "has_media": false,
@@ -89,7 +89,7 @@
   },
   {
     "id": 3670,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:47:59+00:00",
     "text": ".",
     "has_media": false,
@@ -97,7 +97,7 @@
   },
   {
     "id": 3669,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:47:59+00:00",
     "text": ".",
     "has_media": false,
@@ -105,7 +105,7 @@
   },
   {
     "id": 3668,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:47:59+00:00",
     "text": ".",
     "has_media": false,
@@ -113,7 +113,7 @@
   },
   {
     "id": 3667,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:47:58+00:00",
     "text": "https://chatgpt.com/c/6865c417-bb2c-8009-abfd-d6ee06831e2a",
     "has_media": true,
@@ -121,7 +121,7 @@
   },
   {
     "id": 3666,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:47:58+00:00",
     "text": "1",
     "has_media": false,
@@ -129,7 +129,7 @@
   },
   {
     "id": 3665,
-    "author": "INEMA",
+    "author": "ARCKHÉ",
     "date": "2025-07-02T23:47:52+00:00",
     "text": "",
     "has_media": false,

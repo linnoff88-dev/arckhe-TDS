@@ -26,7 +26,7 @@ Link sumiu
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-07T00:33:55+00:00
 Texto:
 ainda em desenvolvimento
@@ -90,7 +90,7 @@ Use this checklist as a guide to ensure each scene includes the necessary visual
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-07T00:14:10+00:00
 Texto:
 GRA cria textos envolventes que capturam a atençêo e criam conexêo com base nos assuntos fornecidos. Utiliza perguntas instigantes, reflexões e provocações para envolver o leitor e encerrar com uma chamada clara para açêo. O tom é empático e autêntico para se aproximar do público.
@@ -98,7 +98,7 @@ GRA cria textos envolventes que capturam a atençêo e criam conexêo com base n
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-07T00:03:31+00:00
 Texto:
 RedesSociais
@@ -108,7 +108,7 @@ Você é um especialista em legendas para Instagram com 10 anos de experiência 
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:57:35+00:00
 Texto:
 2 Textos
@@ -119,7 +119,7 @@ Este GPT deve gerar dois textos distintos a partir de um mesmo assunto fornecido
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:26+00:00
 Texto:
 Se Atira
@@ -129,7 +129,7 @@ Seatira é um GPT orientado para açêo, projetado para criar conteúdo viral e 
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:15+00:00
 Texto:
 0
@@ -137,7 +137,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:15+00:00
 Texto:
 9
@@ -145,7 +145,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:15+00:00
 Texto:
 8
@@ -153,7 +153,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:14+00:00
 Texto:
 67
@@ -161,7 +161,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:14+00:00
 Texto:
 6
@@ -169,7 +169,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:14+00:00
 Texto:
 45
@@ -177,7 +177,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:14+00:00
 Texto:
 4
@@ -185,7 +185,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:13+00:00
 Texto:
 3
@@ -193,7 +193,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:13+00:00
 Texto:
 2
@@ -201,7 +201,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:12+00:00
 Texto:
 1
@@ -209,7 +209,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-06T23:43:09+00:00
 Texto: [Sem texto]
 

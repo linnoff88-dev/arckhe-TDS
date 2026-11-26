@@ -10,7 +10,7 @@ Midias baixadas: 0
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:13:01+00:00
 Texto:
 Para desenvolver empreendedorismo em **crianças, adolescentes e adultos**, precisamos trabalhar **3 pilares**:
@@ -167,7 +167,7 @@ Se quiser, posso **adaptar o prompt** para:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:11:52+00:00
 Texto:
 Formaçêo de Emprendedores
@@ -175,7 +175,7 @@ Formaçêo de Emprendedores
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:11:50+00:00
 Texto:
 ..
@@ -183,7 +183,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:11:49+00:00
 Texto:
 .
@@ -191,7 +191,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:11:49+00:00
 Texto:
 .
@@ -199,7 +199,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:11:49+00:00
 Texto:
 .
@@ -207,7 +207,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:11:48+00:00
 Texto:
 .
@@ -215,7 +215,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:11:47+00:00
 Texto:
 1
@@ -223,7 +223,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-30T20:11:40+00:00
 Texto: [Sem texto]
 

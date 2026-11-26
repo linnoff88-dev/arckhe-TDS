@@ -10,7 +10,7 @@ Midias baixadas: 4
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:47:38+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4387_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4387_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:19:26+00:00
 Texto:
 | De conhecimento para açêo                       | Ensinar a “fazer” com IA                 |
@@ -27,7 +27,7 @@ Texto:
 | Oportunidades            | Software, hardware e serviços para robôs        | Treinamento e simulaçêo                  |
 | Açêo prática             | Projetos feitos em horas com IA                 | Sistema de telemedicina criado em 2h     |
 | Nova geraçêo             | Descoberta de talentos naturais                 | Filhos criando conteúdo com IA           |
-| Escala e comunidade      | Modelos acessíveis e sustentáveis               | inema.vip e marketing de redes           |
+| Escala e comunidade      | Modelos acessíveis e sustentáveis               | ARCKHÉ.vip e marketing de redes           |
 
 ---
 
@@ -36,7 +36,7 @@ Deseja que eu monte uma versêo visual (banner 16:9) com os principais conceitos
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:19:25+00:00
 Texto:
 Resumo completo da palestra **“Futuro Chegou — Da IA 2.0 aos Humanoides”**
@@ -120,7 +120,7 @@ Ao criar um projeto com várias funções e papéis, cada instruçêo pode ser u
 
 * O futuro pertence a quem **age**, nêo apenas aprende.
 * O sucesso vem de combinar **tecnologia, comportamento humano e automaçêo**.
-* Ele encerra falando sobre sua comunidade **INEMA.VIP**, que ensina essas práticas e demonstra o poder da **escala digital**:
+* Ele encerra falando sobre sua comunidade **ARCKHÉ.VIP**, que ensina essas práticas e demonstra o poder da **escala digital**:
 
   * R$ 10/mês × 1 milhêo de pessoas = R$ 10 milhões/mês.
   * Mostra como o modelo de baixo custo e alto valor pode transformar vidas e negócios.
@@ -137,7 +137,7 @@ Ao criar um projeto com várias funções e papéis, cada instruçêo pode ser u
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:18:40+00:00
 Texto:
 https://www.youtube.com/watch?v=WkjKeT8mCkM
@@ -146,7 +146,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:18:28+00:00
 Texto:
 https://www.instagram.com/reel/DQh8DAeD4e2/
@@ -155,7 +155,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:27+00:00
 Texto:
 Aula - O futuro Chegou - AI -> Humanoides
@@ -163,7 +163,7 @@ Aula - O futuro Chegou - AI -> Humanoides
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:26+00:00
 Texto:
 .
@@ -171,7 +171,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:25+00:00
 Texto:
 .
@@ -179,7 +179,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:25+00:00
 Texto:
 .
@@ -187,7 +187,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:25+00:00
 Texto:
 .
@@ -195,7 +195,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:24+00:00
 Texto:
 .
@@ -203,7 +203,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:24+00:00
 Texto:
 https://chatgpt.com/c/6906be5f-ffdc-8332-930b-74492553d6ca
@@ -212,7 +212,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:23+00:00
 Texto:
 1
@@ -220,7 +220,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-02T02:17:17+00:00
 Texto: [Sem texto]
 

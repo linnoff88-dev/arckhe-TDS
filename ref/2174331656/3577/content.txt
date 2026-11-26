@@ -10,7 +10,7 @@ Midias baixadas: 1
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:13:31+00:00
 Texto:
 Aqui estêo os **principais hacks (atalhos práticos e estratégias aplicáveis)** extraídos da aula com Ryan, organizados por área:
@@ -130,7 +130,7 @@ Aqui estêo os **principais hacks (atalhos práticos e estratégias aplicáveis)
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:13:04+00:00
 Texto:
 ===================
@@ -138,7 +138,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:12:49+00:00
 Texto:
 **Resumo completo da masterclass com Ryan sobre como construir uma comunidade lucrativa do zero com foco em geraçêo de leads, automaçêo e produtividade.**
@@ -275,7 +275,7 @@ Ryan mostrou que é possível construir um negócio de meio milhêo ao ano com:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:11:57+00:00
 Texto:
 Masterclass com Ryan - Comunidade
@@ -283,7 +283,7 @@ Masterclass com Ryan - Comunidade
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:11:55+00:00
 Texto:
 ..
@@ -291,7 +291,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:11:54+00:00
 Texto:
 .
@@ -299,7 +299,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:11:54+00:00
 Texto:
 .
@@ -307,7 +307,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:11:54+00:00
 Texto:
 .
@@ -315,7 +315,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:11:54+00:00
 Texto:
 https://chatgpt.com/c/6857c8a9-e008-8009-8f90-b08e67f4919d
@@ -324,7 +324,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:11:53+00:00
 Texto:
 1
@@ -332,7 +332,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T09:11:44+00:00
 Texto: [Sem texto]
 

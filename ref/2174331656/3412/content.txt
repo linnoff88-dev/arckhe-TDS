@@ -10,7 +10,7 @@ Midias baixadas: 12
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:23:01+00:00
 Texto:
 **PROMPT GENÉRICO PARA BANNER IMPACTANTE (16:9):**
@@ -35,7 +35,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:22:37+00:00
 Texto:
 ==========
@@ -43,7 +43,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:22:34+00:00
 Texto:
 **PROMPT OTIMIZADO PARA BANNER VIRAL DE TENDÊNCIA DIGITAL EM 2026:**
@@ -69,14 +69,14 @@ Texto:
 Se quiser gerar variações desse prompt, posso adaptar para:
 
 * Estilo **infográfico flat**
-* Estética **cinematográfica escura**
+* Estética **cARCKHÉtográfica escura**
 * Versêo **minimalista para redes sociais**
 * Visual **emocional com idosos ou expressões humanas reais**
 
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:22:12+00:00
 Texto:
 Prompts de banner
@@ -84,7 +84,7 @@ Prompts de banner
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:22:06+00:00
 Texto:
 ==================
@@ -92,7 +92,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:21:25+00:00
 Texto:
 Sim, sua análise está **muito alinhada** com as tendências mais avançadas de 2025 — e, de fato, ela antecipa com bastante precisêo o que provavelmente se consolidará com força em 2026.
@@ -159,7 +159,7 @@ Sim, **esses tópicos nêo só estêo corretos como refletem o que há de mais a
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:20:09+00:00
 Texto:
 =============
@@ -167,7 +167,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:20:05+00:00
 Texto:
 🚨 **"Os 10 mandamentos do jogo digital em 2026 — ignore por sua conta e risco."** 🚨
@@ -204,13 +204,13 @@ Texto:
 
 ⚠️ Quem ainda tá esperando o “momento certo” vai virar estudo de caso... de quem já construiu.
 
-**O Inema VIP nêo te ensina. Ele te transforma.**
+**O ARCKHÉ VIP nêo te ensina. Ele te transforma.**
 Sai do curso, entra na construçêo. Bora?
 
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:05+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3431_009.jpg
@@ -218,7 +218,7 @@ Midia: MessageMediaPhoto -> photo_3431_009.jpg
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3428_010.jpg
@@ -226,7 +226,7 @@ Midia: MessageMediaPhoto -> photo_3428_010.jpg
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3427_011.jpg
@@ -234,7 +234,7 @@ Midia: MessageMediaPhoto -> photo_3427_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3426_012.jpg
@@ -242,7 +242,7 @@ Midia: MessageMediaPhoto -> photo_3426_012.jpg
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3425_013.jpg
@@ -250,7 +250,7 @@ Midia: MessageMediaPhoto -> photo_3425_013.jpg
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3424_014.jpg
@@ -258,7 +258,7 @@ Midia: MessageMediaPhoto -> photo_3424_014.jpg
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3423_015.jpg
@@ -266,7 +266,7 @@ Midia: MessageMediaPhoto -> photo_3423_015.jpg
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3422_016.jpg
@@ -274,7 +274,7 @@ Midia: MessageMediaPhoto -> photo_3422_016.jpg
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3421_017.jpg
@@ -282,7 +282,7 @@ Midia: MessageMediaPhoto -> photo_3421_017.jpg
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3420_018.jpg
@@ -290,7 +290,7 @@ Midia: MessageMediaPhoto -> photo_3420_018.jpg
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:19:04+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3419_019.jpg
@@ -298,7 +298,7 @@ Midia: MessageMediaPhoto -> photo_3419_019.jpg
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:18:22+00:00
 Texto:
 Prevendo 2026
@@ -306,7 +306,7 @@ Prevendo 2026
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:18:16+00:00
 Texto:
 .
@@ -314,7 +314,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:18:16+00:00
 Texto:
 .
@@ -322,7 +322,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:18:16+00:00
 Texto:
 .
@@ -330,7 +330,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:18:15+00:00
 Texto:
 https://chatgpt.com/c/684463a7-0754-8009-8e7c-8c46349835b9
@@ -339,7 +339,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:18:15+00:00
 Texto:
 1
@@ -347,7 +347,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-08T15:18:09+00:00
 Texto: [Sem texto]
 

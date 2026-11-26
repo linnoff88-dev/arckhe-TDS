@@ -10,7 +10,7 @@ Midias baixadas: 9
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-12T01:36:49+00:00
 Texto:
 https://gamma.app/docs/8tpjb6bqydfaw2o
@@ -19,7 +19,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:57:01+00:00
 Texto:
 Você está no caminho certo — **a validaçêo crítica de ideias é o coraçêo de todo negócio que dá certo**.
@@ -115,12 +115,12 @@ Assim você transforma **crítica em direçêo**.
 
 ---
 
-Se quiser, posso **adaptar esse prompt para um formato visual (modelo de canvas de validaçêo com IA)** — algo que você possa imprimir, preencher ou usar como ferramenta de mentoria no Espaço INEMA.
+Se quiser, posso **adaptar esse prompt para um formato visual (modelo de canvas de validaçêo com IA)** — algo que você possa imprimir, preencher ou usar como ferramenta de mentoria no Espaço ARCKHÉ.
 
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:56:10+00:00
 Texto:
 ===============
@@ -128,7 +128,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:56:08+00:00
 Texto:
 ## 🧭 O PODER DO SIMPLES: COMO CRIAR UM NEGÓCIO DE SUCESSO NA ERA DA IA
@@ -222,7 +222,7 @@ Quem entende isso agora, **sai anos-luz à frente**.
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:55:45+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4427_005.jpg
@@ -230,7 +230,7 @@ Midia: MessageMediaPhoto -> photo_4427_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:55:36+00:00
 Texto:
 ===============
@@ -238,7 +238,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:54:54+00:00
 Texto:
 ---
@@ -297,7 +297,7 @@ Empresas (ou pessoas) que buscam **clareza, foco e leveza nas soluções** tende
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:52:11+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4424_008.jpg
@@ -305,7 +305,7 @@ Midia: MessageMediaPhoto -> photo_4424_008.jpg
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:45:38+00:00
 Texto:
 .....
@@ -313,7 +313,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:45:38+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4422_010.jpg
@@ -321,7 +321,7 @@ Midia: MessageMediaPhoto -> photo_4422_010.jpg
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:44:59+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4421_011.jpg
@@ -329,7 +329,7 @@ Midia: MessageMediaPhoto -> photo_4421_011.jpg
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:44:34+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4420_012.jpg
@@ -337,7 +337,7 @@ Midia: MessageMediaPhoto -> photo_4420_012.jpg
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:44:06+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4419_013.jpg
@@ -345,7 +345,7 @@ Midia: MessageMediaPhoto -> photo_4419_013.jpg
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:30+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4418_014.jpg
@@ -353,7 +353,7 @@ Midia: MessageMediaPhoto -> photo_4418_014.jpg
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:27+00:00
 Texto:
 O Sucesso do Simples
@@ -361,7 +361,7 @@ O Sucesso do Simples
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:20+00:00
 Texto:
 .
@@ -369,7 +369,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:20+00:00
 Texto:
 ..
@@ -377,7 +377,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:20+00:00
 Texto:
 .
@@ -385,7 +385,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:19+00:00
 Texto:
 .
@@ -393,7 +393,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:19+00:00
 Texto:
 https://chatgpt.com/c/6913cab8-513c-8333-9ce9-334bf61a6828
@@ -402,7 +402,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:18+00:00
 Texto:
 1
@@ -410,7 +410,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-11-11T23:42:14+00:00
 Texto: [Sem texto]
 

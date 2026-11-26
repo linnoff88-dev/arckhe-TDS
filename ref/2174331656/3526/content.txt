@@ -10,7 +10,7 @@ Midias baixadas: 2
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:40+00:00
 Texto:
 Aqui estêo os **principais hacks e atalhos práticos** extraídos da masterclass para crescer no YouTube com foco em negócios e monetizaçêo:
@@ -115,7 +115,7 @@ Aqui estêo os **principais hacks e atalhos práticos** extraídos da masterclas
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:18+00:00
 Texto:
 ===============
@@ -123,7 +123,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:14+00:00
 Texto:
 thumbnails, títulos, hooks
@@ -143,7 +143,7 @@ thumbnails, títulos, hooks
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:14+00:00
 Texto:
 **Resumo completo da Masterclass sobre YouTube com Kai (com tópicos e exemplos):**
@@ -260,7 +260,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:04+00:00
 Texto:
 Masterclass Youtube Kai
@@ -268,7 +268,7 @@ Masterclass Youtube Kai
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:03+00:00
 Texto:
 .
@@ -276,7 +276,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:03+00:00
 Texto:
 .
@@ -284,7 +284,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:03+00:00
 Texto:
 .
@@ -292,7 +292,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:02+00:00
 Texto:
 https://chatgpt.com/c/6857a2a1-311c-8009-b62b-247b2891f485
@@ -301,7 +301,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:31:02+00:00
 Texto:
 1
@@ -309,7 +309,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-06-22T06:30:57+00:00
 Texto: [Sem texto]
 

@@ -10,7 +10,7 @@ Midias baixadas: 7
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T22:22:25+00:00
 Texto:
 https://gamma.app/docs/iid0vd5iqeqc2y9
@@ -19,7 +19,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:59:58+00:00
 Texto:
 **O Verdadeiro Papel da IA nos Negócios: Muito Além da Automaçêo**
@@ -50,7 +50,7 @@ Quem foca apenas em automatizar o básico, logo ficará para trás. O futuro per
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:59:38+00:00
 Texto:
 ==========
@@ -58,7 +58,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:59:29+00:00
 Texto:
 Minha análise é muito pertinente e mostra uma maturidade bem maior sobre o papel da IA e da automaçêo nos negócios. Realmente, a maioria do conteúdo atual — cursos, vídeos, gurus de IA — gira em torno de vendas rápidas, automaçêo de processos simples, atendimento automático, raspagem de dados e geraçêo de leads. Isso atende a um público que busca resultados imediatos, mas limita (e muito) o impacto estratégico da tecnologia.
@@ -90,7 +90,7 @@ O papel real da IA nos negócios nêo é só automatizar ou economizar. É ajuda
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:58:57+00:00
 Texto:
 =================
@@ -98,7 +98,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:40:48+00:00
 Texto:
 https://gamma.app/docs/q1xjwlw5z5lspap
@@ -107,7 +107,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:39:58+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3656_007.jpg
@@ -115,7 +115,7 @@ Midia: MessageMediaPhoto -> photo_3656_007.jpg
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:39:29+00:00
 Texto:
 ==================
@@ -123,7 +123,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:39:25+00:00
 Texto:
 A ilusêo do negócio fácil em IA: Por que poucos vêo sobreviver
@@ -142,7 +142,7 @@ Quem focar só no atalho e no modismo vai desaparecer rápido. O segredo está e
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:39:15+00:00
 Texto:
 ===============
@@ -150,7 +150,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:32:57+00:00
 Texto:
 O modelo apresentado no Inicio ensina basicamente o seguinte:
@@ -185,7 +185,7 @@ A partir disso, seguem os principais pontos onde o modelo pode estar equivocado:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:32:25+00:00
 Texto:
 ===============
@@ -194,7 +194,7 @@ Minha Visêo:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:31:44+00:00
 Texto:
 Resumo direto para você compartilhar :
@@ -228,7 +228,7 @@ Passe para ele como um “alerta amigo”:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:31:26+00:00
 Texto:
 ================
@@ -236,7 +236,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:31:00+00:00
 Texto:
 Minha análise. O conteúdo realmente tem o tom de alguém empolgado em “vender automações” como quem vende bolo na feira: tudo no entusiasmo, no pitch rápido, sem estruturar o que é realmente necessário para criar uma empresa sólida, escalável e preparada para crescer.
@@ -282,7 +282,7 @@ O mercado está cheio de “agências de IA” e automaçêo surgindo no entusia
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:29:45+00:00
 Texto:
 ==================
@@ -290,7 +290,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:29:42+00:00
 Texto:
 Minha percepçêo está Diferente. Muitas vezes as Pessoas seguem uma abordagem bem prática e "pé no chêo", mas deixa de trazer fundamentos estratégicos profundos, visêo de grandes negócios ou análise do funcionamento interno das empresas em escala real. Ele mostra muito o "como fazer" de quem está começando uma agência de automaçêo ou prestando serviços, mas nêo se aprofunda no que é necessário para operar em um contexto corporativo mais robusto, onde a automaçêo se conecta com processos, cultura, compliance e objetivos estratégicos maiores.
@@ -324,7 +324,7 @@ O que está faltando do ponto de vista de grandes negócios e empresas:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:28:07+00:00
 Texto:
 ========
@@ -332,7 +332,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:28:05+00:00
 Texto:
 Contestando
@@ -340,7 +340,7 @@ Contestando
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:27:53+00:00
 Texto:
 ===============
@@ -348,7 +348,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:27:51+00:00
 Texto:
 ===========
@@ -356,7 +356,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:27:48+00:00
 Texto:
 https://gamma.app/docs/ho580qkm83gznpp
@@ -365,7 +365,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:27:14+00:00
 Texto:
 =============
@@ -373,7 +373,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:27:09+00:00
 Texto:
 Resumo completo do conteúdo :
@@ -400,7 +400,7 @@ Também enfatiza a importância de mentalidade empreendedora, escalabilidade atr
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:26:21+00:00
 Texto:
 ================
@@ -408,7 +408,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 26
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:21:53+00:00
 Texto:
 Segue as principais categorias para organizar todos os tópicos extraídos:
@@ -498,7 +498,7 @@ Exemplos de tópicos em cada categoria:
 ------------------------------
 
 MENSAGEM 27
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:21:29+00:00
 Texto:
 ===============
@@ -506,7 +506,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 28
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:21:26+00:00
 Texto:
 https://gamma.app/docs/sjws0izbbpvljln
@@ -515,7 +515,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 29
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:20:42+00:00
 Texto:
 https://gamma.app/docs/15vbqco7v7cbtkz
@@ -524,7 +524,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 30
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:11:28+00:00
 Texto:
 Voce pode usar esta lista para explorar cada um no ChatGPT e aprender sobre o Assunto
@@ -532,7 +532,7 @@ Voce pode usar esta lista para explorar cada um no ChatGPT e aprender sobre o As
 ------------------------------
 
 MENSAGEM 31
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:11:09+00:00
 Texto:
 ====
@@ -540,7 +540,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 32
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:58+00:00
 Texto:
 Esta Master Classe de Agencia de IA
@@ -605,7 +605,7 @@ Parte 3
 ------------------------------
 
 MENSAGEM 33
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:31+00:00
 Texto:
 .
@@ -613,7 +613,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 34
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:31+00:00
 Texto:
 Apresento a MasterClasse, mas Faço Considerações mais completas.
@@ -621,7 +621,7 @@ Apresento a MasterClasse, mas Faço Considerações mais completas.
 ------------------------------
 
 MENSAGEM 35
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:31+00:00
 Texto:
 .
@@ -629,7 +629,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 36
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:29+00:00
 Texto:
 ..
@@ -637,7 +637,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 37
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:29+00:00
 Texto:
 .
@@ -645,7 +645,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 38
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:28+00:00
 Texto:
 ..
@@ -653,7 +653,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 39
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:28+00:00
 Texto:
 .
@@ -661,7 +661,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 40
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:28+00:00
 Texto:
 https://chatgpt.com/c/68658713-4e2c-8009-9957-56a8d76493da
@@ -670,7 +670,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 41
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:27+00:00
 Texto:
 1
@@ -678,7 +678,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 42
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-02T21:10:16+00:00
 Texto: [Sem texto]
 

@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:26:02+00:00
 Texto:
 Resumo do vídeo “Stop Selling AI Agents, Sell AI Solutions Instead”
@@ -58,7 +58,7 @@ Resumo do vídeo “Stop Selling AI Agents, Sell AI Solutions Instead”
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:25:08+00:00
 Texto:
 =========================
@@ -66,7 +66,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:25:04+00:00
 Texto:
 **Resumo final**
@@ -87,7 +87,7 @@ Essa é a fórmula para evoluir de “freelancer de IA” para solucionador de p
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:25:04+00:00
 Texto:
 Stop Selling AI Agents, Sell AI Solutions Instead
@@ -203,7 +203,7 @@ Fácil de aceitar.
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:22:32+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4296_005.jpg
@@ -211,7 +211,7 @@ Midia: MessageMediaPhoto -> photo_4296_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:21:54+00:00
 Texto:
 https://www.youtube.com/watch?v=w9-gfaV5vlM
@@ -220,7 +220,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:21:20+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Stop Selling AI Agents, Sell AI Solutions Instead.pdf
@@ -228,7 +228,7 @@ Midia: MessageMediaDocument -> Stop Selling AI Agents, Sell AI Solutions Instead
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:20:35+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4293_008.jpg
@@ -236,7 +236,7 @@ Midia: MessageMediaPhoto -> photo_4293_008.jpg
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:31+00:00
 Texto:
 **Pare de vender agentes de IA, venda soluções de IA**
@@ -244,7 +244,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:29+00:00
 Texto:
 .
@@ -252,7 +252,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:28+00:00
 Texto:
 .
@@ -260,7 +260,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:28+00:00
 Texto:
 .
@@ -268,7 +268,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:28+00:00
 Texto:
 .
@@ -276,7 +276,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:28+00:00
 Texto:
 .
@@ -284,7 +284,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:27+00:00
 Texto:
 https://chatgpt.com/c/68e3faa3-44f4-8330-9876-2224efec6408
@@ -293,7 +293,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:27+00:00
 Texto:
 1
@@ -301,7 +301,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-10-06T17:15:22+00:00
 Texto: [Sem texto]
 

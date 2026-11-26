@@ -10,7 +10,7 @@ Midias baixadas: 12
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:47:14+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4173_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_4173_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:44:28+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_4171_002.jpg
@@ -26,7 +26,7 @@ Midia: MessageMediaPhoto -> photo_4171_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:13+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> relatorio_estrategico_tiktok.pdf
@@ -34,7 +34,7 @@ Midia: MessageMediaDocument -> relatorio_estrategico_tiktok.pdf
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:13+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Pesquisa_Profunda_Algoritmos_do_TikTok.pdf
@@ -42,7 +42,7 @@ Midia: MessageMediaDocument -> Pesquisa_Profunda_Algoritmos_do_TikTok.pdf
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:13+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Posicionamento_Global_do_TikTok_-_Análise_por_Países.pdf
@@ -50,7 +50,7 @@ Midia: MessageMediaDocument -> Posicionamento_Global_do_TikTok_-_Análise_por_Pa
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:13+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> TikTok_Brasil_-_Análise_Estratégica_Completa.pdf
@@ -58,7 +58,7 @@ Midia: MessageMediaDocument -> TikTok_Brasil_-_Análise_Estratégica_Completa.pd
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:13+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Estratégias_TikTok_para_Grandes_Resultados_-_Setembro_2025.pdf
@@ -66,7 +66,7 @@ Midia: MessageMediaDocument -> Estratégias_TikTok_para_Grandes_Resultados_-_Set
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:01+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> relatorio_estrategico_tiktok.pdf
@@ -74,7 +74,7 @@ Midia: MessageMediaDocument -> relatorio_estrategico_tiktok.pdf
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:01+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Pesquisa Profunda_ Algoritmos do TikTok.md
@@ -82,7 +82,7 @@ Midia: MessageMediaDocument -> Pesquisa Profunda_ Algoritmos do TikTok.md
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:01+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Posicionamento Global do TikTok - Análise por Países.md
@@ -90,7 +90,7 @@ Midia: MessageMediaDocument -> Posicionamento Global do TikTok - Análise por Pa
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:01+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> TikTok Brasil - Análise Estratégica Completa.md
@@ -98,7 +98,7 @@ Midia: MessageMediaDocument -> TikTok Brasil - Análise Estratégica Completa.md
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:41:01+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> Estratégias TikTok para Grandes Resultados - Setembro 2025.md
@@ -106,7 +106,7 @@ Midia: MessageMediaDocument -> Estratégias TikTok para Grandes Resultados - Set
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:39:26+00:00
 Texto:
 ===============
@@ -114,7 +114,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:39:21+00:00
 Texto:
 🎯 **Análise Estratégica Completa do TikTok - Setembro 2025
@@ -195,7 +195,7 @@ Custos de aquisiçêo ainda baixos
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:20+00:00
 Texto:
 Analise TikTOK - 09/2025
@@ -203,7 +203,7 @@ Analise TikTOK - 09/2025
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:19+00:00
 Texto:
 .
@@ -211,7 +211,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:19+00:00
 Texto:
 .
@@ -219,7 +219,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:18+00:00
 Texto:
 .
@@ -227,7 +227,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:18+00:00
 Texto:
 .
@@ -235,7 +235,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:18+00:00
 Texto:
 .
@@ -243,7 +243,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:17+00:00
 Texto:
 .
@@ -251,7 +251,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:17+00:00
 Texto:
 1
@@ -259,7 +259,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-09-11T23:36:08+00:00
 Texto: [Sem texto]
 

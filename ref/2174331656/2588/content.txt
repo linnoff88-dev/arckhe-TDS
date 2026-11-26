@@ -10,7 +10,7 @@ Midias baixadas: 0
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:06:45+00:00
 Texto:
 Temos um sistema de Automacao no Make n56
@@ -18,7 +18,7 @@ Temos um sistema de Automacao no Make n56
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:06:10+00:00
 Texto:
 Aqui estêo os principais tópicos e exemplos que você pode implementar no seu sistema de email marketing para atrair e converter leads de forma mais eficaz:
@@ -86,7 +86,7 @@ Estes sêo recursos valiosos para otimizar o seu sistema de email marketing, gar
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:06:01+00:00
 Texto:
 7
@@ -94,7 +94,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:05:57+00:00
 Texto:
 6
@@ -102,7 +102,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:05:56+00:00
 Texto:
 45
@@ -110,7 +110,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:05:56+00:00
 Texto:
 4
@@ -118,7 +118,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:05:55+00:00
 Texto:
 23
@@ -126,7 +126,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:05:55+00:00
 Texto:
 2
@@ -134,7 +134,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:05:55+00:00
 Texto:
 1
@@ -142,7 +142,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2024-11-04T16:05:51+00:00
 Texto: [Sem texto]
 

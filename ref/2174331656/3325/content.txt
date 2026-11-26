@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:19:21+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3342_001.jpg
@@ -18,7 +18,7 @@ Midia: MessageMediaPhoto -> photo_3342_001.jpg
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:14:57+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3341_002.jpg
@@ -26,7 +26,7 @@ Midia: MessageMediaPhoto -> photo_3341_002.jpg
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:13:39+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3340_003.jpg
@@ -34,7 +34,7 @@ Midia: MessageMediaPhoto -> photo_3340_003.jpg
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:11:52+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3339_004.jpg
@@ -42,7 +42,7 @@ Midia: MessageMediaPhoto -> photo_3339_004.jpg
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:08:40+00:00
 Texto:
 ================
@@ -50,7 +50,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:08:35+00:00
 Texto:
 resolve seu problema X e gera Y resultado em Z tempo”. Simples e mensurável.
@@ -64,14 +64,14 @@ resolve seu problema X e gera Y resultado em Z tempo”. Simples e mensurável.
 ---
 
 Se você aplicar essas soluções, estará anos-luz à frente de 90% das agências no mercado.  
-**E é exatamente isso que desenvolvemos na INEMA VIP: aprender a resolver problemas reais e criar soluções que atendem à dor e ao desejo do mercado.**  
+**E é exatamente isso que desenvolvemos na ARCKHÉ VIP: aprender a resolver problemas reais e criar soluções que atendem à dor e ao desejo do mercado.**  
 
 Pronto para agir?
 
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:08:35+00:00
 Texto:
 Abaixo estêo as soluções diretas, práticas e estratégicas para cada um dos principais erros identificados nas 173 agências de IA, como se fosse o conselho de um especialista de elite na área:
@@ -169,7 +169,7 @@ Abaixo estêo as soluções diretas, práticas e estratégicas para cada um dos 
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:07:25+00:00
 Texto:
 ===============
@@ -177,7 +177,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:07:21+00:00
 Texto:
 Analisando 173 agências de IA e esses foram seus maiores erros…
@@ -230,7 +230,7 @@ Espero que ache essas observações úteis!
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:39+00:00
 Texto:
 .
@@ -238,7 +238,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:38+00:00
 Texto:
 Aqui estêo os 5 principais tópicos abordados no estudo das 173 agências de IA:
@@ -261,7 +261,7 @@ Aqui estêo os 5 principais tópicos abordados no estudo das 173 agências de IA
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:36+00:00
 Texto:
 ..
@@ -269,7 +269,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:36+00:00
 Texto:
 2025 - Erros de Agencias de IA Fracassadas
@@ -277,7 +277,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:36+00:00
 Texto:
 ..
@@ -285,7 +285,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:36+00:00
 Texto:
 .
@@ -293,7 +293,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:35+00:00
 Texto:
 https://chatgpt.com/c/68087495-035c-8009-bc53-04c1fe18b3db?model=gpt-4o
@@ -302,7 +302,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:35+00:00
 Texto:
 1
@@ -310,7 +310,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-04-23T05:06:27+00:00
 Texto: [Sem texto]
 

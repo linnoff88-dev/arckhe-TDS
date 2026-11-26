@@ -10,7 +10,7 @@ Midias baixadas: 5
 --------------------------------------------------
 
 MENSAGEM 1
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:42:36+00:00
 Texto:
 **Resumo final:**
@@ -23,7 +23,7 @@ O crescimento empresarial sustentável exige:
 ------------------------------
 
 MENSAGEM 2
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:42:36+00:00
 Texto:
 ## e23. Domine a Arte de Vender com Perguntas
@@ -146,7 +146,7 @@ Sistema com N8N + GPT que:
 ------------------------------
 
 MENSAGEM 3
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:40:39+00:00
 Texto:
 ====================
@@ -154,7 +154,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 4
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:36:19+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3827_004.jpg
@@ -162,7 +162,7 @@ Midia: MessageMediaPhoto -> photo_3827_004.jpg
 ------------------------------
 
 MENSAGEM 5
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:36:11+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3826_005.jpg
@@ -170,7 +170,7 @@ Midia: MessageMediaPhoto -> photo_3826_005.jpg
 ------------------------------
 
 MENSAGEM 6
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:34:51+00:00
 Texto:
 ### 🚀 HACKS PARA SER UM SUPERVENDEDOR MODERNO
@@ -223,7 +223,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 7
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:33:51+00:00
 Texto:
 ============
@@ -231,7 +231,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 8
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:33:47+00:00
 Texto:
 ## 🧭 Principais Temas e Estrutura do Treinamento
@@ -297,7 +297,7 @@ Esta aula final (“Supervendedor”) reforçou conceitos cruciais de vendas con
 ------------------------------
 
 MENSAGEM 9
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:31:38+00:00
 Texto:
 ====================
@@ -305,7 +305,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 10
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:31:21+00:00
 Texto:
 **O supervendedor** é um profissional que domina técnicas avançadas de vendas baseadas em empatia, escuta ativa e estratégia. Ele vai além de apenas oferecer um produto – seu foco é **ajudar o cliente a perceber sua necessidade**, apresentar a **soluçêo certa no momento certo**, e fazer o **acompanhamento com propósito**, sem pressêo.
@@ -337,7 +337,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 11
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:31:14+00:00
 Texto:
 ================
@@ -345,7 +345,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 12
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:30:55+00:00
 Texto:
 funciona e traz resultado              |
@@ -388,7 +388,7 @@ funciona e traz resultado              |
 ------------------------------
 
 MENSAGEM 13
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:30:55+00:00
 Texto:
 Abaixo está um resumo completo com todos os tópicos da aula **CLASE 23 – El supervendedor**, incluindo exemplos e respostas para facilitar o aprendizado e aplicaçêo:
@@ -496,7 +496,7 @@ Abaixo está um resumo completo com todos os tópicos da aula **CLASE 23 – El 
 ------------------------------
 
 MENSAGEM 14
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:30:39+00:00
 Texto:
 =======================
@@ -504,7 +504,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 15
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:28:59+00:00
 Texto:
 O documento "CLASE 23 - El supervendedor" é uma aula completa voltada ao treinamento de vendedores de alta performance. Ele está dividido em cinco tópicos principais e inclui exercícios práticos. Abaixo, apresento um resumo completo com tópicos listados, exemplos e respostas esperadas para facilitar o entendimento e aplicaçêo.
@@ -659,7 +659,7 @@ Com açêo clara, é serviço.”
 ------------------------------
 
 MENSAGEM 16
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:28:22+00:00
 Texto: [Sem texto]
 Midia: MessageMediaDocument -> CLASE_23_El_supervendedor_Etapa_de_necesidades,_manejo_de_objeciones.docx
@@ -667,7 +667,7 @@ Midia: MessageMediaDocument -> CLASE_23_El_supervendedor_Etapa_de_necesidades,_m
 ------------------------------
 
 MENSAGEM 17
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:26:22+00:00
 Texto: [Sem texto]
 Midia: MessageMediaPhoto -> photo_3814_017.jpg
@@ -675,7 +675,7 @@ Midia: MessageMediaPhoto -> photo_3814_017.jpg
 ------------------------------
 
 MENSAGEM 18
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:26:01+00:00
 Texto:
 e23 - Supervendedor
@@ -683,7 +683,7 @@ e23 - Supervendedor
 ------------------------------
 
 MENSAGEM 19
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:25:23+00:00
 Texto:
 .
@@ -691,7 +691,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 20
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:25:23+00:00
 Texto:
 .
@@ -699,7 +699,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 21
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:25:22+00:00
 Texto:
 .
@@ -707,7 +707,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 22
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:25:22+00:00
 Texto:
 .
@@ -715,7 +715,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 23
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:25:22+00:00
 Texto:
 https://chatgpt.com/c/688852ff-9f14-832d-beec-e253ae17e550
@@ -724,7 +724,7 @@ Midia: MessageMediaWebPage
 ------------------------------
 
 MENSAGEM 24
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:25:21+00:00
 Texto:
 1
@@ -732,7 +732,7 @@ Texto:
 ------------------------------
 
 MENSAGEM 25
-Autor: INEMA
+Autor: ARCKHÉ
 Data: 2025-07-30T21:25:15+00:00
 Texto: [Sem texto]
 
