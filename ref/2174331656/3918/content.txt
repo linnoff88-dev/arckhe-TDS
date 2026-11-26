@@ -46,9 +46,9 @@ MENSAGEM 5
 Autor: INEMA
 Data: 2025-08-21T07:40:04+00:00
 Texto:
-🔍 Funil de Contratação:
+🔍 Funil de Contrataçêo:
 
-1. Aplicação (CV + vídeo opcional)
+1. Aplicaçêo (CV + vídeo opcional)
 2. Triagem rápida
 3. Entrevista técnica
 4. Teste prático de 72h
@@ -57,13 +57,13 @@ Texto:
 
 🎭 Contrate pela cultura, treine habilidades.
 
-🎓 Onboarding 30-60-90 dias → orientação, depois autonomia, depois integração.
+🎓 Onboarding 30-60-90 dias → orientaçêo, depois autonomia, depois integraçêo.
 
-Crie cultura de propriedade → incentive soluções, não problemas.
+Crie cultura de propriedade → incentive soluções, nêo problemas.
 Ensine como liderança → treinos semanais rotativos.
 Alinhe crescimento com metas de carreira.
 
-### Monetização
+### Monetizaçêo
 
 ✅ Antes de monetizar → gere valor, credibilidade e relacionamento.
 
@@ -73,7 +73,7 @@ Modelos:
 * Produtos (digitais ou físicos)
 * Afiliados/Patrocínios (apenas o que você usa)
 * Comunidade/Assinaturas
-* Anúncios/Monetização de conteúdo
+* Anúncios/Monetizaçêo de conteúdo
 
 Progresso:
 
@@ -83,28 +83,28 @@ Progresso:
 4. Produto médio valor → clientes comprometidos
 5. Produto premium → serviços exclusivos
 
-📚 Fórmula: Compartilhe o conhecimento, venda a execução.
+📚 Fórmula: Compartilhe o conhecimento, venda a execuçêo.
 
-### Roteiro de Implementação
+### Roteiro de Implementaçêo
 
-🌱 Meses 1-3: fundação → framework, associações, meio de conteúdo, plataformas, calendário.
-⚡ Meses 4-6: otimização → analisar top 10%, lead magnet, lista de e-mails.
+🌱 Meses 1-3: fundaçêo → framework, associações, meio de conteúdo, plataformas, calendário.
+⚡ Meses 4-6: otimizaçêo → analisar top 10%, lead magnet, lista de e-mails.
 🚀 Meses 7-12: escala → contratar 1º membro, reaproveitar conteúdo, lançar oferta de baixo valor.
-📈 Ano 2+: crescimento → ofertas médias/altas, equipe especializada, modelos de monetização escalados.
+📈 Ano 2+: crescimento → ofertas médias/altas, equipe especializada, modelos de monetizaçêo escalados.
 
 Métricas-chave:
 
 * Conteúdo: engajamento, assinaturas, comentários, compartilhamentos
 * Negócio: crescimento de lista, conversões, LTV, receita por conteúdo
-* Equipe: tempo até produtividade, satisfação, consistência
+* Equipe: tempo até produtividade, satisfaçêo, consistência
 
 Checklists rápidos:
 
-* Revisão semanal de conteúdo
+* Revisêo semanal de conteúdo
 * Check-in mensal da equipe
-* Revisão trimestral do negócio
+* Revisêo trimestral do negócio
 
-Lembre-se: é uma maratona, não uma corrida. Consistência > perfeição.
+Lembre-se: é uma maratona, nêo uma corrida. Consistência > perfeiçêo.
 "Perfeito é inimigo do postado. Velocidade vence." ⚡
 
 ------------------------------
@@ -121,8 +121,8 @@ Se você está criando conteúdo, reserve tempo para aprender isso.
 Eu resumi as 6 horas abaixo para que você possa colocar em prática 👇
 
 🧠 Entendendo Marca vs. Branding
-Definição-chave:
-Branding = Associação intencional de coisas relevantes feitas de forma consistente
+Definiçêo-chave:
+Branding = Associaçêo intencional de coisas relevantes feitas de forma consistente
 Marca = Quando o público naturalmente associa essas coisas juntas
 Exemplo da Nike: a Nike se associou intencionalmente à grandeza do basquete (Michael Jordan) de forma consistente, e agora as pessoas associam Nike à excelência atlética.
 
@@ -142,16 +142,16 @@ Agora, defina suas associações de marca...
 * Confiabilidade
 * Bem-estar mental
 * Entrega de valor
-* Inovação
+* Inovaçêo
 
-❌ O que você NÃO quer que seja associado a você:
+❌ O que você NêO quer que seja associado a você:
 
 * Comportamento enganoso
-* Pessoas não confiáveis
+* Pessoas nêo confiáveis
 * Conteúdo de baixa qualidade
 * Inconsistência
 
-🎯 Passo de ação: Crie duas listas e seja intencional com ambas.
+🎯 Passo de açêo: Crie duas listas e seja intencional com ambas.
 
 🔍 Estratégia de Encontrar a Lacuna:
 
@@ -175,13 +175,13 @@ Opções:
 
 * Ideal para: LinkedIn, Twitter/X, newsletters
 * Habilidade: Escrita clara e concisa
-* Teste: Faz sentido sem explicação oral?
+* Teste: Faz sentido sem explicaçêo oral?
 
 2. 🎥 Conteúdo em Vídeo (Maior Alcance)
 
 * Benefícios: Pode ser reutilizado em shorts, podcasts, posts sociais
 * Plataformas: YouTube, TikTok, Instagram, LinkedIn
-* Requisito: Conforto na câmera ou disposição para melhorar publicamente
+* Requisito: Conforto na câmera ou disposiçêo para melhorar publicamente
 
 3. 🎙️ Conteúdo em Áudio
 
@@ -195,9 +195,9 @@ Opções:
 * Ferramentas: Canva, Figma, Adobe
 * Objetivo: Simplificar conceitos complexos visualmente
 
-📱 Estratégia de Seleção de Plataformas
+📱 Estratégia de Seleçêo de Plataformas
 
-* Escolha no máximo 2-3 plataformas para não se dispersar.
+* Escolha no máximo 2-3 plataformas para nêo se dispersar.
 * Combine plataforma com público:
 
   * 💼 LinkedIn → profissionais de negócios, conteúdo longo
@@ -213,10 +213,10 @@ Opções:
 
 * 70% conteúdo já comprovado
 * 20% melhorias
-* 10% experimentação
+* 10% experimentaçêo
 
 📚 Estrutura de Storytelling
-🪝 Gancho → ⚠️ Problema → 🚶 Jornada → 🎓 Lição → 📢 CTA
+🪝 Gancho → ⚠️ Problema → 🚶 Jornada → 🎓 Liçêo → 📢 CTA
 Tipos de histórias: origem, fracasso (gera confiança), sucesso (credibilidade), conquistas de clientes, visões contrárias ao setor.
 
 👥 Conteúdo Orientado pela Comunidade
@@ -224,11 +224,11 @@ Tipos de histórias: origem, fracasso (gera confiança), sucesso (credibilidade)
 * Ouça seu público: comentários, DMs, perguntas frequentes → transformados em conteúdo.
 * Engajamento é o objetivo: responda, crie piadas internas, mostre conquistas do público.
 
-### Construção de Equipe
+### Construçêo de Equipe
 
-Defina necessidades antes de contratar: contrate para resolver problemas, não para preencher funções.
+Defina necessidades antes de contratar: contrate para resolver problemas, nêo para preencher funções.
 
-📱 Contratação por plataforma: não “gestores de redes sociais”, mas especialistas (ex.: editor de YouTube, redator de LinkedIn, estrategista de TikTok).
+📱 Contrataçêo por plataforma: nêo “gestores de redes sociais”, mas especialistas (ex.: editor de YouTube, redator de LinkedIn, estrategista de TikTok).
 
 ------------------------------
 

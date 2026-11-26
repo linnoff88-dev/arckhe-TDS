@@ -24,7 +24,7 @@ Texto:
 ### 1. Conceito e modelo de negócio
 
 Nate, cofundador da True Horizon AI, explica como ganha US$231 mil por mês atuando como **consultor de IA**.
-Um consultor de IA aplica o conhecimento em inteligência artificial para **ajudar empresas e pessoas a economizar tempo, reduzir custos ou aumentar lucros**, seja ensinando (educação) ou implementando soluções.
+Um consultor de IA aplica o conhecimento em inteligência artificial para **ajudar empresas e pessoas a economizar tempo, reduzir custos ou aumentar lucros**, seja ensinando (educaçêo) ou implementando soluções.
 
 ---
 
@@ -32,8 +32,8 @@ Um consultor de IA aplica o conhecimento em inteligência artificial para **ajud
 
 A renda mensal vem de várias frentes:
 
-* **Educação (B2C)** – cursos, comunidade online, vídeos e mentorias.
-* **Consultoria e implementação (B2B)** – projetos diretos com empresas.
+* **Educaçêo (B2C)** – cursos, comunidade online, vídeos e mentorias.
+* **Consultoria e implementaçêo (B2B)** – projetos diretos com empresas.
 
 A maior parte da receita vem do modelo **educacional**, por ser escalável e atingir milhares de pessoas ao mesmo tempo.
 
@@ -41,13 +41,13 @@ A maior parte da receita vem do modelo **educacional**, por ser escalável e ati
 
 ### 3. Diferença entre B2C e B2B
 
-**B2C – Educação e Comunidade**
+**B2C – Educaçêo e Comunidade**
 
 * Ensinar ferramentas como n8n, ChatGPT, automações, etc.
 * Monetizar com cursos, comunidade, mentorias, templates e coaching.
-* Escalável, mas exige criação de conteúdo e construção de audiência.
+* Escalável, mas exige criaçêo de conteúdo e construçêo de audiência.
 
-**B2B – Consultoria e Implementação**
+**B2B – Consultoria e Implementaçêo**
 
 * Trabalhar com empresas médias e pequenas.
 * Fazer diagnósticos (“auditoria de IA”), desenhar e implantar soluções.
@@ -67,7 +67,7 @@ Quando os clientes chegam, já confiam na sua expertise e compram facilmente.
 
 ### 5. Framework de sucesso
 
-1. **Foco em problemas, não em ferramentas**
+1. **Foco em problemas, nêo em ferramentas**
    Diagnostique dores antes de oferecer soluções.
    Às vezes, um simples SaaS resolve sem precisar de IA complexa.
 
@@ -88,11 +88,11 @@ Quando os clientes chegam, já confiam na sua expertise e compram facilmente.
 
 ---
 
-### 6. Plano de ação de 30 dias
+### 6. Plano de açêo de 30 dias
 
 **Dias 1–3:** Escolha um nicho (imobiliário, e-commerce, coaching, marketing).
 **Dias 3–10:** Pesquise problemas reais e linguagem do setor.
-**Dias 10–15:** Ofereça **auditorias gratuitas** de automação (aprendizado e portfólio).
+**Dias 10–15:** Ofereça **auditorias gratuitas** de automaçêo (aprendizado e portfólio).
 **Dias 15–20:** Converta os melhores contatos em **projetos pagos iniciais**.
 **Dias 20–30:** Entregue com excelência, gere **cases e conteúdos** para atrair novos clientes.
 
@@ -100,9 +100,9 @@ Quando os clientes chegam, já confiam na sua expertise e compram facilmente.
 
 ### 7. Filosofia central
 
-* A IA não é sobre automatizar tudo, mas **criar alavancagem**.
+* A IA nêo é sobre automatizar tudo, mas **criar alavancagem**.
 * Você só precisa estar **alguns passos à frente** do seu cliente.
-* O sucesso vem ao **combinar educação, consultoria e implementação** com consistência.
+* O sucesso vem ao **combinar educaçêo, consultoria e implementaçêo** com consistência.
 
 ---
 
@@ -115,10 +115,10 @@ Quando os clientes chegam, já confiam na sua expertise e compram facilmente.
 
 ---
 
-### 9. Conclusão
+### 9. Conclusêo
 
-Ser um consultor de IA é unir **conhecimento prático + comunicação + entrega real**.
-Comece simples, resolva um problema por vez e documente o processo — o crescimento e a autoridade virão naturalmente.
+Ser um consultor de IA é unir **conhecimento prático + comunicaçêo + entrega real**.
+Comece simples, resolva um problema por vez e documente o processo — o crescimento e a autoridade virêo naturalmente.
 
 ---
 

@@ -13,7 +13,7 @@ MENSAGEM 1
 Autor: INEMA
 Data: 2025-10-03T02:53:48+00:00
 Texto:
-### Passo a Passo SEO + Automação
+### Passo a Passo SEO + Automaçêo
 
 1. **Definir Objetivo**
 
@@ -33,16 +33,16 @@ Texto:
      * **Informativo** (artigos de apoio que fortalecem autoridade).
    * Crie outline (estrutura H1, H2, H3) para cada página.
 
-4. **Criação de Conteúdo**
+4. **Criaçêo de Conteúdo**
 
    * Gere esboço com ChatGPT/Claude.
    * Insira **experiência pessoal ou da empresa** no prompt.
    * Produza imagens com Ideogram → otimize com TinyPNG.
 
-5. **Automatização do Fluxo**
+5. **Automatizaçêo do Fluxo**
 
    * Configure Google Sheets (ao adicionar keyword → dispara webhook).
-   * Automação (n8n/Make):
+   * Automaçêo (n8n/Make):
 
      * Gera outline + conteúdo.
      * Cria imagem destacada.
@@ -92,7 +92,7 @@ Texto:
 
 * Divida sempre o site em **conteúdos transacionais** (páginas de venda) e **conteúdos informativos** (artigos de apoio).
 * Use **H1, H2, H3 em hierarquia correta** – nunca pule níveis.
-* Em páginas transacionais, finalize sempre com **CTA** (formulário, botão, WhatsApp, etc.).
+* Em páginas transacionais, finalize sempre com **CTA** (formulário, botêo, WhatsApp, etc.).
 * Use **conteúdo informativo** como apoio para aumentar autoridade e empurrar as páginas transacionais no ranking.
 
 ### Hacks de Palavras-chave
@@ -101,9 +101,9 @@ Texto:
 * Valide ideias no ChatGPT/Claude pedindo sugestões de conteúdo alinhado ao seu público.
 * Gere **clusters temáticos** para estruturar conteúdos em família de tópicos.
 
-### Hacks de Automação
+### Hacks de Automaçêo
 
-* Dispare criação de conteúdo via **webhook** sempre que adicionar uma keyword em uma planilha (Google Sheets + n8n/Make).
+* Dispare criaçêo de conteúdo via **webhook** sempre que adicionar uma keyword em uma planilha (Google Sheets + n8n/Make).
 * Gere outline e texto com GPT/Claude, mas **inclua experiência pessoal** nos prompts para evitar conteúdo genérico.
 * Crie imagens com **Ideogram** e otimize no **TinyPNG** antes de publicar.
 * Publique em WordPress de forma automática como rascunho (já com categorias e metadados).
@@ -145,7 +145,7 @@ Data: 2025-10-03T02:52:20+00:00
 Texto:
 ### Contexto
 
-O apresentador fala para uma comunidade de freelancers e empresas interessadas em SEO e automação. Ele traz uma visão prática de como estruturar páginas web para gerar resultados de negócio com SEO, destacando a importância de alinhar conteúdos informativos e transacionais.
+O apresentador fala para uma comunidade de freelancers e empresas interessadas em SEO e automaçêo. Ele traz uma visêo prática de como estruturar páginas web para gerar resultados de negócio com SEO, destacando a importância de alinhar conteúdos informativos e transacionais.
 
 ### Principais pontos abordados
 
@@ -158,49 +158,49 @@ O apresentador fala para uma comunidade de freelancers e empresas interessadas e
 
    * Uso correto de **H1, H2, H3** em hierarquia.
    * Conteúdo deve ser organizado e contextualizado, evitando títulos vagos.
-   * Páginas precisam ter **call-to-action** claros (formulário, botão, WhatsApp, etc.).
+   * Páginas precisam ter **call-to-action** claros (formulário, botêo, WhatsApp, etc.).
 
 3. **Ferramentas citadas**
 
    * Google Keyword Planner, Answer the Public, SeRanking → pesquisa de palavras-chave.
-   * Ranklytics e Machined → geração de conteúdo estruturado.
+   * Ranklytics e Machined → geraçêo de conteúdo estruturado.
    * WordPress para sites de conteúdo; Shopify para e-commerce.
    * Plugins: WP Rocket (performance), RankMath/Yoast (SEO).
-   * Extensões Chrome: Wappalyzer (tecnologias usadas), SEO Meta 1 Click (verificação de estrutura).
+   * Extensões Chrome: Wappalyzer (tecnologias usadas), SEO Meta 1 Click (verificaçêo de estrutura).
 
-4. **Automação do fluxo**
+4. **Automaçêo do fluxo**
 
-   * Uso de **webhooks** para disparar criação de conteúdos a partir de palavras-chave.
-   * Geração de outlines + textos via GPT/Claude, incorporando experiências pessoais para originalidade.
-   * Criação de imagens com Ideogram e compressão com TinyPNG.
-   * Publicação automática em WordPress como rascunho, com metadados e categorias.
+   * Uso de **webhooks** para disparar criaçêo de conteúdos a partir de palavras-chave.
+   * Geraçêo de outlines + textos via GPT/Claude, incorporando experiências pessoais para originalidade.
+   * Criaçêo de imagens com Ideogram e compressêo com TinyPNG.
+   * Publicaçêo automática em WordPress como rascunho, com metadados e categorias.
    * Registro em planilhas (Google Sheets, Baserow) e uso de Advanced Custom Fields para dados dinâmicos.
 
 5. **Dados estruturados (schemas)**
 
-   * Essenciais para indexação e destaque no Google (estrelas, FAQ, reviews, produtos, serviços).
+   * Essenciais para indexaçêo e destaque no Google (estrelas, FAQ, reviews, produtos, serviços).
    * Podem ser inseridos manualmente em blocos HTML no Elementor.
    * Diferenciam páginas informativas e transacionais.
 
 6. **Conselhos-chave**
 
-   * Não focar apenas em blog posts: autoridade vem de páginas transacionais bem estruturadas.
-   * A automação deve manter qualidade: prompts precisam incluir experiência própria.
+   * Nêo focar apenas em blog posts: autoridade vem de páginas transacionais bem estruturadas.
+   * A automaçêo deve manter qualidade: prompts precisam incluir experiência própria.
    * Construir **marca pessoal** aumenta muito a autoridade e facilita o ranqueamento.
-   * SEO atual não é suficiente sozinho: combinar com presença digital e reputação.
+   * SEO atual nêo é suficiente sozinho: combinar com presença digital e reputaçêo.
    * Blogs devem servir como apoio estratégico para posicionar serviços/produtos.
 
-7. **Discussão com participantes**
+7. **Discussêo com participantes**
 
    * Questões sobre como iniciar SEO do zero: recomenda foco em páginas transacionais otimizadas + autoridade da marca.
-   * Debate sobre nichar ou não: no início, melhor explorar; depois, nichar onde há mais retorno.
-   * Importância do **sitemap** para indexação e do **crawl budget** (evitar desperdiçar recursos de rastreamento com páginas irrelevantes).
+   * Debate sobre nichar ou nêo: no início, melhor explorar; depois, nichar onde há mais retorno.
+   * Importância do **sitemap** para indexaçêo e do **crawl budget** (evitar desperdiçar recursos de rastreamento com páginas irrelevantes).
 
 ### Resumindo em 3 prioridades (regra de Pareto 20/80)
 
 1. Criar uma **web bem estruturada** com páginas transacionais claras.
 2. Trabalhar a **autoridade da marca pessoal** (LinkedIn, redes sociais, perfis em diretórios relevantes).
-3. Usar **dados estruturados (schemas)** para reforçar indexação no Google e LLMs.
+3. Usar **dados estruturados (schemas)** para reforçar indexaçêo no Google e LLMs.
 
 ------------------------------
 
@@ -227,48 +227,48 @@ Data: 2025-10-03T02:50:25+00:00
 Texto:
 SEO real: IA + estrutura + negócio
 
-Você aprende a automatizar a geração e publicação de conteúdo SEO em seus sites, combinando inteligência artificial e ferramentas de automação para conquistar um posicionamento orgânico real que gera negócio. O foco não está em criar conteúdos apenas por criar, mas sim em desenvolver estruturas e fluxos que escalem de forma sustentável e efetiva.
+Você aprende a automatizar a geraçêo e publicaçêo de conteúdo SEO em seus sites, combinando inteligência artificial e ferramentas de automaçêo para conquistar um posicionamento orgânico real que gera negócio. O foco nêo está em criar conteúdos apenas por criar, mas sim em desenvolver estruturas e fluxos que escalem de forma sustentável e efetiva.
 
-🛠️ O que conseguimos com essa automação?
+🛠️ O que conseguimos com essa automaçêo?
 
-* Criar conteúdos SEO que realmente ranqueiam e são voltados para gerar negócio.
+* Criar conteúdos SEO que realmente ranqueiam e sêo voltados para gerar negócio.
 * Gerar clusters temáticos com IA e distribuí-los em uma estrutura web coerente.
-* Automatizar a redação de conteúdos com prompts personalizados.
+* Automatizar a redaçêo de conteúdos com prompts personalizados.
 * Publicar conteúdos diretamente no WordPress, com imagem otimizada e metadados.
 * Estruturar corretamente páginas informativas e transacionais.
-* Aplicar dados estruturados (schemas) para melhorar a indexação e aparição no Google e em outros LLMs.
+* Aplicar dados estruturados (schemas) para melhorar a indexaçêo e apariçêo no Google e em outros LLMs.
 
 🧩 Estrutura do fluxo automatizado
 
 * Pesquisa de palavras-chave usando ferramentas como Google Keyword Planner, Answer The Public e SeRanking.
-* Geração de clusters temáticos com Machined ou manualmente.
-* Criação do outline e do conteúdo com ferramentas como Ranklytics ou prompts no ChatGPT/Claude.
-* Automação do fluxo:
+* Geraçêo de clusters temáticos com Machined ou manualmente.
+* Criaçêo do outline e do conteúdo com ferramentas como Ranklytics ou prompts no ChatGPT/Claude.
+* Automaçêo do fluxo:
 
   * Webhook que dispara o fluxo ao inserir uma palavra-chave.
-  * Geração de outline e conteúdo personalizado com Claude + experiência própria.
-  * Criação de imagem destacada com Ideogram e otimização com TinyPNG.
-  * Publicação no WordPress como rascunho com categoria e metadados.
+  * Geraçêo de outline e conteúdo personalizado com Claude + experiência própria.
+  * Criaçêo de imagem destacada com Ideogram e otimizaçêo com TinyPNG.
+  * Publicaçêo no WordPress como rascunho com categoria e metadados.
   * Registro do conteúdo em uma base de controle (ex. Google Sheet ou Baserow).
-  * Aplicação de dados estruturados (FAQ, avaliações, produtos, serviços etc.) por meio de blocos HTML personalizados no Elementor ou Advanced Custom Fields.
+  * Aplicaçêo de dados estruturados (FAQ, avaliações, produtos, serviços etc.) por meio de blocos HTML personalizados no Elementor ou Advanced Custom Fields.
 
 🧰 Ferramentas mencionadas
 
-* Plugin de otimização: [https://wp-rocket.me/es/](https://wp-rocket.me/es/)
+* Plugin de otimizaçêo: [https://wp-rocket.me/es/](https://wp-rocket.me/es/)
 * Plugin RankMath: [https://rankmath.com/wordpress/plugin/seo-suite/](https://rankmath.com/wordpress/plugin/seo-suite/)
-* Extensão Chrome SEO: [https://chromewebstore.google.com/detail/seo-meta-in-1-click/bjogjfinolnhfhkbipphpdlldadpnmhc?hl=es](https://chromewebstore.google.com/detail/seo-meta-in-1-click/bjogjfinolnhfhkbipphpdlldadpnmhc?hl=es)
+* Extensêo Chrome SEO: [https://chromewebstore.google.com/detail/seo-meta-in-1-click/bjogjfinolnhfhkbipphpdlldadpnmhc?hl=es](https://chromewebstore.google.com/detail/seo-meta-in-1-click/bjogjfinolnhfhkbipphpdlldadpnmhc?hl=es)
 * Ferramenta de conteúdo Ranklytics: [https://ranklytics.ai/](https://ranklytics.ai/)
 * Ferramenta de conteúdo Machined: [https://machined.ai/](https://machined.ai/)
 
 🧠 Conselhos chave que aprendemos
 
 * Nem todo conteúdo que ranqueia gera negócio: foque nas páginas transacionais.
-* O conteúdo informativo deve fortalecer a autoridade do domínio, não apenas atrair visitas.
+* O conteúdo informativo deve fortalecer a autoridade do domínio, nêo apenas atrair visitas.
 * Estrutura clara com H1, H2 e H3 coerentes é fundamental.
-* Automatizar não significa perder qualidade: use prompts que incorporem experiência própria.
+* Automatizar nêo significa perder qualidade: use prompts que incorporem experiência própria.
 * A autoridade também se constrói pela marca pessoal: exponha-se.
 * Os schemas fazem a diferença em LLMs e no Google: use-os sempre.
-* Não abuse de conteúdos gerados sem critério: a IA pode ser sua aliada, não sua desculpa.
+* Nêo abuse de conteúdos gerados sem critério: a IA pode ser sua aliada, nêo sua desculpa.
 Midia: MessageMediaWebPage
 
 ------------------------------

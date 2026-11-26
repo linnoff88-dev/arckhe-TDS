@@ -49,12 +49,12 @@ hacks de dados e supabase
 
 * comece autohospedado: schema relacional simples + views para dashboards + índices nas colunas de filtro.
 * crie uma tabela events para logs universais (quem, o quê, quando, contexto). Exemplo: events(tipo='booking\_created', payload JSON).
-* consultas com IA: cole o DDL das tabelas no ChatGPT e peça SELECT/INSERT/UPDATE prontos. Pergunta comum: “Não sei SQL.” Resposta: gere no ChatGPT, teste no editor SQL do Supabase e salve como view.
+* consultas com IA: cole o DDL das tabelas no ChatGPT e peça SELECT/INSERT/UPDATE prontos. Pergunta comum: “Nêo sei SQL.” Resposta: gere no ChatGPT, teste no editor SQL do Supabase e salve como view.
 
 hacks de n8n (cérebro e backoffice)
 
-* fluxo orquestrador: um webhook → roteador por tipo de solicitação → subfluxos especializados. Evita monólitos.
-* retriable e idempotente: use nós IF e códigos de status; salve execution\_key para não duplicar pedidos.
+* fluxo orquestrador: um webhook → roteador por tipo de solicitaçêo → subfluxos especializados. Evita monólitos.
+* retriable e idempotente: use nós IF e códigos de status; salve execution\_key para nêo duplicar pedidos.
 * checkpoints: após cada etapa crítica, grave no events e marque status no pedido/booking.
 * filas e picos: aumente memory/cpu no stack quando houver campanhas; use rate limit em integrações.
 * feature flags: tabela settings para ligar/desligar funções sem mexer no fluxo.
@@ -63,24 +63,24 @@ hacks de frontend rápido
 
 * dashboard HTML servido por webhook do n8n para MVP; troque por Lovable depois se precisar.
 * componentes reutilizáveis: card de KPI, tabela paginada, gráfico simples; todos consumindo uma rota JSON única.
-* modo conversa: adicione um bot no painel que chama endpoints do n8n e retorna resposta + atualiza o DOM. Exemplo: “projeção 8 semanas” → rota /forecast.
+* modo conversa: adicione um bot no painel que chama endpoints do n8n e retorna resposta + atualiza o DOM. Exemplo: “projeçêo 8 semanas” → rota /forecast.
 
 hacks de bots e UX
 
-* linguagem natural com guarda: extraia intenção e parâmetros, valide contra schema e só então execute ação.
+* linguagem natural com guarda: extraia intençêo e parâmetros, valide contra schema e só entêo execute açêo.
 * voice-in/voice-out: instrutor manda áudio no Telegram; n8n transcreve, resume e grava no supabase.
-* mensagens transacionais com contexto: cada notificação inclui link direto para o registro correspondente.
+* mensagens transacionais com contexto: cada notificaçêo inclui link direto para o registro correspondente.
 
-hacks de documentação viva
+hacks de documentaçêo viva
 
-* peça ao ChatGPT: “gere documentação a partir do schema + fluxos”, incluindo diagramas mermaid. Armazene no repositório e num endpoint /docs do app.
-* changelog automático: toda migração de tabela vira uma entry em docs\_versions com data e autor.
+* peça ao ChatGPT: “gere documentaçêo a partir do schema + fluxos”, incluindo diagramas mermaid. Armazene no repositório e num endpoint /docs do app.
+* changelog automático: toda migraçêo de tabela vira uma entry em docs\_versions com data e autor.
 
 hacks de vendas consultivas
 
-* pacote de valor: dor mapeada → métrica alvo → automação → dashboard → bot de ação.
+* pacote de valor: dor mapeada → métrica alvo → automaçêo → dashboard → bot de açêo.
 * preço em duas camadas: setup (projeto) + mensalidade (suporte, ajustes, hospedagem, relatórios executivos).
-* prova de valor em 72h: MVP com 1 processo crítico, 1 relatório e 1 automação de alto impacto.
+* prova de valor em 72h: MVP com 1 processo crítico, 1 relatório e 1 automaçêo de alto impacto.
 
 hacks de custo e escalabilidade
 
@@ -101,15 +101,15 @@ hacks de segurança e conformidade
 
 hacks de reuso e templates
 
-* esqueleto de solução: bookings, payments, customers, inventory, notifications, insights.
+* esqueleto de soluçêo: bookings, payments, customers, inventory, notifications, insights.
 * gerador de cliente novo: script que clona schema, seed de dados e ajusta env em 10 minutos.
-* prompts reutilizáveis: coleções para SQL, validação, resumo de logs, geração de e-mails e recomendações.
+* prompts reutilizáveis: coleções para SQL, validaçêo, resumo de logs, geraçêo de e-mails e recomendações.
 
 hacks de métricas e “superpoderes”
 
-* sempre entregue 3 camadas: dados brutos, visualização, recomendação acionável.
-* recomendações com causa e ação: “estoque em 15 dias crítico → gerar ordem de compra hoje”.
-* KPI de adoção: quantos usam, com que frequência, quais módulos; direciona evolução e prova ROI.
+* sempre entregue 3 camadas: dados brutos, visualizaçêo, recomendaçêo acionável.
+* recomendações com causa e açêo: “estoque em 15 dias crítico → gerar ordem de compra hoje”.
+* KPI de adoçêo: quantos usam, com que frequência, quais módulos; direciona evoluçêo e prova ROI.
 
 perguntas comuns com respostas curtas
 
@@ -142,7 +142,7 @@ Aqui está um resumo:
 ### Ideia central do workshop
 
 * Mudar o foco de **vender automatizações isoladas** para **oferecer serviços completos** e soluções digitais personalizadas.
-* O cliente não quer “IA ou automação”, mas sim **resultados concretos**.
+* O cliente nêo quer “IA ou automaçêo”, mas sim **resultados concretos**.
 
 ### Exemplos apresentados
 
@@ -150,41 +150,41 @@ Aqui está um resumo:
 
    * Antes usava Access e servidores remotos.
    * Hoje utiliza Lovable e Supabase autohospedado.
-   * Substituiu custos mensais altos por uma solução personalizada (25 dólares).
+   * Substituiu custos mensais altos por uma soluçêo personalizada (25 dólares).
    * Permite controle total de clientes, pedidos, distribuidores e relatórios.
 
 2. **Dashboard inteligente conectado a N8N**
 
    * Vai além de mostrar dados: responde perguntas em linguagem natural.
-   * Gera relatórios, projeções e recomendações de ação.
-   * Exemplo: projeção de vendas por temporadas ou eventos.
+   * Gera relatórios, projeções e recomendações de açêo.
+   * Exemplo: projeçêo de vendas por temporadas ou eventos.
 
 3. **Sistema de agendamento para um Swim Studio**
 
    * Frontend em Lovable + Supabase.
    * Permite reservas automáticas, controle de instrutores, pacotes de sessões e relatórios.
    * Integra bots de lembrete via Telegram.
-   * Inclui dashboards administrativos (gestão de horários, carris de piscina, feriados) e comerciais (clientes, pacotes, vendas).
-   * Automatização para que instrutores registrem relatórios por áudio no Telegram, convertidos em texto por IA.
+   * Inclui dashboards administrativos (gestêo de horários, carris de piscina, feriados) e comerciais (clientes, pacotes, vendas).
+   * Automatizaçêo para que instrutores registrem relatórios por áudio no Telegram, convertidos em texto por IA.
 
 ### Princípios destacados
 
-* **Planejamento é 70% do trabalho**: definir fluxo, tabelas e estrutura antes da execução acelera o processo.
-* **Documentação com IA**: usar ChatGPT para gerar e atualizar documentação viva do sistema.
-* **Customização**: cada empresa é única; soluções sob medida têm mais valor do que pacotes prontos.
+* **Planejamento é 70% do trabalho**: definir fluxo, tabelas e estrutura antes da execuçêo acelera o processo.
+* **Documentaçêo com IA**: usar ChatGPT para gerar e atualizar documentaçêo viva do sistema.
+* **Customizaçêo**: cada empresa é única; soluções sob medida têm mais valor do que pacotes prontos.
 * **Uso de ferramentas open source**: Supabase autohospedado, N8N e contêineres reduzem custos e aumentam escalabilidade.
 * **Escalabilidade**: tudo deve ser feito para crescer sem limites (banco de dados, dashboards, bots).
 
 ### Intervenções dos participantes
 
-* Harvey: reforçou que soluções **sob medida** são mais valiosas que softwares genéricos.
+* Harvey: reforçou que soluções **sob medida** sêo mais valiosas que softwares genéricos.
 * Miguel: destacou que a maior dificuldade é o **frontend** (UI) em Lovable, e que usar N8N para lógica é mais eficiente.
-* Mauricio: perguntou sobre dashboards e integração de dados. Foi mostrado como usar **Supabase + queries SQL** para alimentar dashboards interativos.
+* Mauricio: perguntou sobre dashboards e integraçêo de dados. Foi mostrado como usar **Supabase + queries SQL** para alimentar dashboards interativos.
 
-### Conclusão
+### Conclusêo
 
-* O futuro não está em vender bots ou automatizações simples, mas em **criar sistemas completos que centralizam dados, oferecem insights e automatizam processos críticos**.
-* Isso gera **valor real, retenção de clientes e receita recorrente**.
+* O futuro nêo está em vender bots ou automatizações simples, mas em **criar sistemas completos que centralizam dados, oferecem insights e automatizam processos críticos**.
+* Isso gera **valor real, retençêo de clientes e receita recorrente**.
 
 ------------------------------
 
@@ -200,11 +200,11 @@ MENSAGEM 9
 Autor: INEMA
 Data: 2025-09-05T17:16:31+00:00
 Texto:
-03/09 Não venda bots, venda soluções
+03/09 Nêo venda bots, venda soluções
 
-Como mudar o enfoque tradicional de “vender automações” para o design e a venda de serviços digitais completos, baseados em soluções reais com inteligência artificial e automação. Exploramos casos reais combinando ferramentas como Lovable, Supabase e N8N para construir sistemas completos que resolvem problemas concretos de negócio.
+Como mudar o enfoque tradicional de “vender automações” para o design e a venda de serviços digitais completos, baseados em soluções reais com inteligência artificial e automaçêo. Exploramos casos reais combinando ferramentas como Lovable, Supabase e N8N para construir sistemas completos que resolvem problemas concretos de negócio.
 
-🛠️ O que conseguimos com essa automação?
+🛠️ O que conseguimos com essa automaçêo?
 
 * Aprender a criar soluções integrais que geram receitas recorrentes.
 * Entender por que vender “automações soltas” é um modelo obsoleto.
@@ -218,37 +218,37 @@ Caso 1 – ERP de vendas com bot comercial:
 
 * Bot comercial automatiza 100% das vendas.
 * Sistema de ERP próprio criado com Lovable e Supabase autohospedado.
-* Conexão com logística para entrega de pedidos.
+* Conexêo com logística para entrega de pedidos.
 * Relatórios em tempo real: clientes, vendas, produtos, distribuidores.
 
 Caso 2 – Dashboard inteligente + bot conversacional:
 
 * Dashboard em HTML conectado ao N8N.
 * Bot responde consultas de vendas em linguagem natural.
-* Projeções automáticas, recomendações de ação e controle de KPIs.
+* Projeções automáticas, recomendações de açêo e controle de KPIs.
 
 Caso 3 – Sistema de agendamento para Swim Studio:
 
 * Frontend em Lovable conectado ao Supabase.
-* Automação para reservas, pagamentos, lembretes e controle de instrutores.
-* Dashboard para gestão comercial, relatórios e acompanhamento por voz no Telegram.
+* Automaçêo para reservas, pagamentos, lembretes e controle de instrutores.
+* Dashboard para gestêo comercial, relatórios e acompanhamento por voz no Telegram.
 
 🛠️ Ferramentas utilizadas
 
 * Lovable: desenvolvimento visual low-code com IA.
 * Supabase (autohospedado): banco de dados relacional escalável.
 * N8N: motor de automações sem limites.
-* ChatGPT: geração de estrutura, SQL e prompts.
+* ChatGPT: geraçêo de estrutura, SQL e prompts.
 * Bots do Telegram: para automatizar tarefas da equipe em campo.
 * HTML com Webhooks do N8N: para criar dashboards conversacionais.
 
 🧠 Conselhos-chave que aprendemos
 
-* Não venda automações, venda soluções: o valor está no impacto, não na ferramenta.
-* Planejamento antes da execução: dedicar 70% do tempo a definir bem o sistema.
-* O cliente não quer “IA”, quer resultados: fale a linguagem dele e resolva suas dores.
+* Nêo venda automações, venda soluções: o valor está no impacto, nêo na ferramenta.
+* Planejamento antes da execuçêo: dedicar 70% do tempo a definir bem o sistema.
+* O cliente nêo quer “IA”, quer resultados: fale a linguagem dele e resolva suas dores.
 * Frontends sem limites: é possível criar sistemas visuais sem saber programar.
-* Documente sempre: use IA para criar documentação viva das soluções.
+* Documente sempre: use IA para criar documentaçêo viva das soluções.
 * Tudo pode ser escalado e reutilizado: cada sistema pode servir como modelo para outros nichos.
 
 ------------------------------
@@ -341,7 +341,7 @@ MENSAGEM 19
 Autor: INEMA
 Data: 2025-09-05T17:08:35+00:00
 Texto:
-Não Venda Automações e Sim Soluções
+Nêo Venda Automações e Sim Soluções
 
 ------------------------------
 

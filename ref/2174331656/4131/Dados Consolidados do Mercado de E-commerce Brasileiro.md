@@ -4,18 +4,18 @@
 
 ### Faturamento e Crescimento
 - **Faturamento 2024**: R$ 200-225 bilhões
-- **Projeção 2025**: R$ 234-235 bilhões
+- **Projeçêo 2025**: R$ 234-235 bilhões
 - **Crescimento médio anual**: 15%
-- **Participação no varejo total**: 9% das vendas totais
+- **Participaçêo no varejo total**: 9% das vendas totais
 - **Ticket médio**: R$ 539 (2024)
 
-### Usuários e Penetração Digital
-- **Usuários de internet**: 187,9 milhões (86,6% da população)
+### Usuários e Penetraçêo Digital
+- **Usuários de internet**: 187,9 milhões (86,6% da populaçêo)
 - **Domicílios com internet**: 74,9 milhões (93,6%)
 - **Novos usuários**: +6,1 milhões em dois anos
 - **Novos compradores online**: +3 milhões em 2024
 
-## Participação de Mercado por Plataforma
+## Participaçêo de Mercado por Plataforma
 
 ### Visitas Mensais (Dezembro 2024)
 1. **Mercado Livre**: 366,7 milhões (13%)
@@ -60,13 +60,13 @@
 
 ### Crescimento Explosivo (2025)
 - **Lançamento**: Maio 2025
-- **Maio**: US$ 1 milhão GMV
+- **Maio**: US$ 1 milhêo GMV
 - **Junho**: US$ 10,1 milhões GMV
 - **Julho**: US$ 25,7 milhões GMV
 - **Agosto**: US$ 46,1 milhões GMV
 - **Crescimento**: 4.500% em 3 meses
 
-### Distribuição por Formato
+### Distribuiçêo por Formato
 - **50%**: Aba Shop
 - **25,7%**: Vídeos curtos
 - **23,4%**: Lives
@@ -86,14 +86,14 @@
 - **Recorde diário**: 250,5 milhões de transações (06/04/2024)
 - **Valor recorde**: R$ 124,4 bilhões em um dia
 
-## Comparação Online vs Físico
+## Comparaçêo Online vs Físico
 
 ### Preferências do Consumidor
 - **61%** dos brasileiros compram mais online que em lojas físicas
 - **76%** escolheram e-commerce em 2023
 - **67%** ainda compraram em lojas físicas
 
-### Participação nas Vendas
+### Participaçêo nas Vendas
 - **E-commerce**: 9% das vendas totais do varejo
 - **Crescimento online**: 15% acima do varejo físico
 - **Vendas online**: Cresceram 4,3% até abril 2025
@@ -104,7 +104,7 @@
 - **2019**: R$ 5 bilhões em vendas online
 - **2024**: R$ 67 bilhões em vendas online
 - **Crescimento**: 1.200% desde a pandemia
-- **Participação**: 30% do e-commerce total (R$ 225 bi)
+- **Participaçêo**: 30% do e-commerce total (R$ 225 bi)
 
 ## Dados Históricos (2020-2024)
 
@@ -114,9 +114,9 @@
 - **2020-2022**: R$ 450 bilhões movimentados em 3 anos
 - **2022**: Aumento de 80% no número de lojas com vendas online
 
-### Evolução do Faturamento
+### Evoluçêo do Faturamento
 - **2015**: R$ 41,3 bilhões
 - **2020**: Boom pandêmico
 - **2024**: R$ 200-225 bilhões
-- **Projeção 2028**: R$ 350 bilhões
+- **Projeçêo 2028**: R$ 350 bilhões
 

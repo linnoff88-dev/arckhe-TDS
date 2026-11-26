@@ -59,7 +59,7 @@ resolve seu problema X e gera Y resultado em Z tempo”. Simples e mensurável.
    → Crie um radar de tendências, mas valide com resultado. Só implemente o que tem case real no seu mercado.
 
 26. **Parar de gerar leads após conseguir primeiros clientes**  
-   → Tenha um processo contínuo de prospecção. Meta mínima: 5 novas abordagens por semana sempre.
+   → Tenha um processo contínuo de prospecçêo. Meta mínima: 5 novas abordagens por semana sempre.
 
 ---
 
@@ -74,15 +74,15 @@ MENSAGEM 7
 Autor: INEMA
 Data: 2025-04-23T05:08:35+00:00
 Texto:
-Abaixo estão as soluções diretas, práticas e estratégicas para cada um dos principais erros identificados nas 173 agências de IA, como se fosse o conselho de um especialista de elite na área:
+Abaixo estêo as soluções diretas, práticas e estratégicas para cada um dos principais erros identificados nas 173 agências de IA, como se fosse o conselho de um especialista de elite na área:
 
 ### Estratégia e Foco
 
-1. **Não encontrar ou manter um nicho definido**  
+1. **Nêo encontrar ou manter um nicho definido**  
    → Escolha um segmento claro, que tenha demanda e margem. Use dados e entrevistas com clientes reais para validar antes de tudo.
 
 2. **Ser amplo demais ou tentar agradar a todos**  
-   → Recorte seu público ideal. Faça um “perfil anti-cliente” e diga NÃO para quem não se encaixa no seu foco.
+   → Recorte seu público ideal. Faça um “perfil anti-cliente” e diga NêO para quem nêo se encaixa no seu foco.
 
 3. **Focar em vários nichos ao mesmo tempo**  
    → Priorize um único nicho por trimestre. Construa autoridade nele antes de expandir.
@@ -90,26 +90,26 @@ Abaixo estão as soluções diretas, práticas e estratégicas para cada um dos 
 4. **Criar produtos antes de validar a demanda**  
    → Use o modelo Lean: valide com landing page + anúncio + feedback antes de desenvolver.
 
-5. **Não focar nos problemas e dores dos clientes**  
-   → Faça 10 entrevistas profundas com potenciais clientes. Crie um mapa de dor e foque 100% nele na comunicação e produto.
+5. **Nêo focar nos problemas e dores dos clientes**  
+   → Faça 10 entrevistas profundas com potenciais clientes. Crie um mapa de dor e foque 100% nele na comunicaçêo e produto.
 
 ---
 
-### Precificação e Vendas
+### Precificaçêo e Vendas
 
 6. **Cobrar muito barato ou subvalorizar o trabalho**  
-   → Precifique com base no valor entregue, não nas horas. Mostre ROI antes de falar em preço.
+   → Precifique com base no valor entregue, nêo nas horas. Mostre ROI antes de falar em preço.
 
 7. **Calcular mal o tempo necessário vs. valor do projeto**  
-   → Crie uma planilha padrão com tempo real por tipo de tarefa. Sempre acrescente 30% como margem de segurança.
+   → Crie uma planilha padrêo com tempo real por tipo de tarefa. Sempre acrescente 30% como margem de segurança.
 
-8. **Não alinhar expectativas com os clientes**  
-   → Tenha uma proposta formal + checklist de entregas + cronograma assinado. Reunião inicial obrigatória.
+8. **Nêo alinhar expectativas com os clientes**  
+   → Tenha uma proposta formal + checklist de entregas + cronograma assinado. Reuniêo inicial obrigatória.
 
-9. **Vender sem contratos de manutenção (retainers)**  
+9. **Vender sem contratos de manutençêo (retainers)**  
    → Estruture serviços contínuos com entrega mensal de relatórios e reuniões de valor. Transforme projeto único em assinatura.
 
-10. **Não focar em fechar negócios**  
+10. **Nêo focar em fechar negócios**  
    → Tenha CRM com metas semanais de follow-up. Só 3 palavras: Follow-up fecha vendas.
 
 11. **Assumir que o cliente está garantido antes de assinar/pagar**  
@@ -117,9 +117,9 @@ Abaixo estão as soluções diretas, práticas e estratégicas para cada um dos 
 
 ---
 
-### Marketing e Comunicação
+### Marketing e Comunicaçêo
 
-12. **Não se divulgar de forma eficaz**  
+12. **Nêo se divulgar de forma eficaz**  
    → Escolha um canal (ex: LinkedIn ou Instagram). Poste todos os dias com foco em case, bastidor, prova social e valor.
 
 13. **Falta de foco em um canal de marketing principal**  
@@ -134,17 +134,17 @@ Abaixo estão as soluções diretas, práticas e estratégicas para cada um dos 
 16. **Sobrecarregar clientes com opções/informações**  
    → Menos é mais. Apresente só 1 proposta personalizada, baseada no que o cliente disse que precisa.
 
-17. **Não criar urgência nas ofertas**  
+17. **Nêo criar urgência nas ofertas**  
    → Use escassez real: bônus até data tal, vagas limitadas, próxima abertura em 30 dias.
 
 ---
 
-### Gestão de Projetos
+### Gestêo de Projetos
 
 18. **Escopo crescendo além do planejado (scope creep)**  
-   → Contrato com cláusula de alteração de escopo. Novo pedido = novo orçamento.
+   → Contrato com cláusula de alteraçêo de escopo. Novo pedido = novo orçamento.
 
-19. **Não considerar tempo de testes e ajustes**  
+19. **Nêo considerar tempo de testes e ajustes**  
    → Adicione fase de QA e testes em todas as entregas. Reserve 20% do tempo só para isso.
 
 20. **Subestimar prazos de entrega**  
@@ -160,10 +160,10 @@ Abaixo estão as soluções diretas, práticas e estratégicas para cada um dos 
 
 ### Desafios de Mercado
 
-23. **PMEs não veem valor na IA**  
-   → Faça demonstrações práticas: “veja como sua equipe ganha 1h por dia com isso”. Mostre economia e resultado, não IA.
+23. **PMEs nêo veem valor na IA**  
+   → Faça demonstrações práticas: “veja como sua equipe ganha 1h por dia com isso”. Mostre economia e resultado, nêo IA.
 
-24. **Não apresentar valor corretamente para o cliente**  
+24. **Nêo apresentar valor corretamente para o cliente**  
    → Use linguagem direta: “isso
 
 ------------------------------
@@ -183,47 +183,47 @@ Texto:
 Analisando 173 agências de IA e esses foram seus maiores erros…
 
 
-Se você é dono de um negócio, tem uma agência ou está construindo projetos por diversão, aqui tem VERDADEIRAS JOIAS 💎  
+Se você é dono de um negócio, tem uma agência ou está construindo projetos por diversêo, aqui tem VERDADEIRAS JOIAS 💎  
 
 Você pode aplicar isso no seu SaaS, nas redes sociais, no seu negócio ou agência.  
 
-Esses são os maiores erros cometidos por eles:
+Esses sêo os maiores erros cometidos por eles:
 
 **Estratégia e Foco**  
-🎯 Não encontrar ou manter um nicho definido  
+🎯 Nêo encontrar ou manter um nicho definido  
 🔄 Ser amplo demais ou tentar agradar a todos  
 📱 Focar em vários nichos ao mesmo tempo  
 🏗️ Criar produtos antes de validar a demanda ou conseguir clientes  
-🛒 Não focar nos problemas e dores dos clientes  
+🛒 Nêo focar nos problemas e dores dos clientes  
 
-**Precificação e Vendas**  
+**Precificaçêo e Vendas**  
 💸 Cobrar muito barato ou subvalorizar o trabalho  
-⏱️ Calcular mal o tempo necessário para o projeto em relação ao preço  
-📝 Não alinhar corretamente as expectativas com os clientes  
-🔄 Vender sem contratos de manutenção (retainers)  
-📈 Não focar em fechar negócios  
+⏱️ Calcular mal o tempo necessário para o projeto em relaçêo ao preço  
+📝 Nêo alinhar corretamente as expectativas com os clientes  
+🔄 Vender sem contratos de manutençêo (retainers)  
+📈 Nêo focar em fechar negócios  
 🤝 Assumir que o cliente está garantido antes de assinar contrato ou pagar  
 
-**Marketing e Comunicação**  
-📣 Não se divulgar de forma eficaz  
+**Marketing e Comunicaçêo**  
+📣 Nêo se divulgar de forma eficaz  
 📢 Falta de foco em um canal de marketing principal  
 🗣️ Falar sobre detalhes técnicos em vez de valor  
 💬 Mostrar soluções antes de entender a dor do cliente  
 🤔 Sobrecarregar o cliente com muitas opções ou informações  
-🚀 Não criar senso de urgência nas ofertas  
+🚀 Nêo criar senso de urgência nas ofertas  
 
-**Gestão de Projetos**  
+**Gestêo de Projetos**  
 📋 Escopo que cresce além do planejado (scope creep)  
-⏰ Não considerar o tempo de testes e ajustes  
+⏰ Nêo considerar o tempo de testes e ajustes  
 ⌛ Subestimar prazos de entrega  
 💼 Trabalhar de graça para conquistar clientes  
 💰 Gastar com ferramentas (como GHL) antes de fechar com clientes  
 
 **Desafios de Mercado**  
-🤖 Pequenas e médias empresas não enxergam valor na IA  
-📊 Não apresentar o valor da forma correta para os clientes  
+🤖 Pequenas e médias empresas nêo enxergam valor na IA  
+📊 Nêo apresentar o valor da forma correta para os clientes  
 ✨ “Síndrome do objeto brilhante” – correr atrás de modinhas em vez de estratégias comprovadas  
-🛑 Parar a geração de leads depois de conseguir os primeiros clientes  
+🛑 Parar a geraçêo de leads depois de conseguir os primeiros clientes  
 
 Espero que ache essas observações úteis!
 
@@ -241,21 +241,21 @@ MENSAGEM 11
 Autor: INEMA
 Data: 2025-04-23T05:06:38+00:00
 Texto:
-Aqui estão os 5 principais tópicos abordados no estudo das 173 agências de IA:
+Aqui estêo os 5 principais tópicos abordados no estudo das 173 agências de IA:
 
 1. **Falta de foco e nicho definido**  
    Muitas agências tentam atender a todos os públicos e perdem força. Especializar-se é essencial.
 
-2. **Precificação incorreta e vendas mal estruturadas**  
-   Cobrar pouco, não prever o tempo real dos projetos e vender sem contratos gera prejuízo.
+2. **Precificaçêo incorreta e vendas mal estruturadas**  
+   Cobrar pouco, nêo prever o tempo real dos projetos e vender sem contratos gera prejuízo.
 
 3. **Marketing desalinhado com o valor percebido**  
    Falar sobre tecnologia em vez de resultados confunde o cliente e afasta oportunidades.
 
-4. **Gestão de projetos ineficaz**  
-   Escopo mal definido, prazos mal estimados e falta de processos causam retrabalho e insatisfação.
+4. **Gestêo de projetos ineficaz**  
+   Escopo mal definido, prazos mal estimados e falta de processos causam retrabalho e insatisfaçêo.
 
-5. **Descontinuidade na prospecção e foco em modismos**  
+5. **Descontinuidade na prospecçêo e foco em modismos**  
    Parar de captar leads após conseguir os primeiros clientes e correr atrás de tendências gera instabilidade.
 
 ------------------------------

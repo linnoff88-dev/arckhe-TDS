@@ -28,10 +28,10 @@ Texto:
    * Depende, mas em geral, é melhor usar uma só ferramenta por tarefa clara.
    * Facilita o controle e reduz ambiguidade no uso dos agentes.
 
-3. **Voice Agents ainda são um bom negócio?**
+3. **Voice Agents ainda sêo um bom negócio?**
 
    * Sim, mas com data de validade.
-   * Ideal como “extra” ou “brinde”, não como produto central.
+   * Ideal como “extra” ou “brinde”, nêo como produto central.
 
 4. **Como me manter atualizado sobre mudanças rápidas na IA?**
 
@@ -42,7 +42,7 @@ Texto:
 5. **Vale a pena começar com white-label?**
 
    * Sim, se for para aprender ou vender rápido.
-   * Mas o ideal é migrar para uma solução própria o quanto antes.
+   * Mas o ideal é migrar para uma soluçêo própria o quanto antes.
 
 6. **Como evitar que meu canal pareça genérico de IA?**
 
@@ -63,33 +63,33 @@ Data: 2025-06-22T03:08:50+00:00
 Texto:
 .**Resumo Completo das Dicas e Estratégicas**
 
-**1. Integração com Airtable e Estrutura de Dados**
+**1. Integraçêo com Airtable e Estrutura de Dados**
 
-* Discussão sobre como conectar um agente de chat à Airtable, separando os dados em múltiplas tabelas: `Contatos`, `Parceiros` e `Respostas`.
-* Sugestão de usar um *Raw Table* (tabela bruta) para armazenar tudo e depois filtrar e curar os dados em tabelas temáticas (modelo Bronze, Silver, Gold da Medallion Architecture).
+* Discussêo sobre como conectar um agente de chat à Airtable, separando os dados em múltiplas tabelas: `Contatos`, `Parceiros` e `Respostas`.
+* Sugestêo de usar um *Raw Table* (tabela bruta) para armazenar tudo e depois filtrar e curar os dados em tabelas temáticas (modelo Bronze, Silver, Gold da Medallion Architecture).
 * Argumento: mais escalável e flexível no longo prazo, principalmente ao migrar para Superbase ou Postgres.
 * Exemplo: dump de dados completo (bronze), limpeza leve (silver), dados prontos para análise (gold).
 
 **2. Voice Agents e Futuro**
 
 * Voz sintetizada está se tornando indistinguível da humana.
-* Surgem estratégias para enganar a regulação, como:
+* Surgem estratégias para enganar a regulaçêo, como:
 
-  * IA faz o início da ligação e transfere para um humano com voz parecida.
+  * IA faz o início da ligaçêo e transfere para um humano com voz parecida.
   * Empresas usando truques para parecerem humanas e evitar serem detectadas.
 * Expectativa de leis mais rígidas em breve, o que pode inviabilizar negócios inteiros baseados em voz IA.
 
 **3. Sustentabilidade de Modelos de Negócio com IA**
 
-* Voice agents hoje ainda são vendáveis, mas o valor percebido tende a cair rapidamente (commoditização).
-* Sugestão: usar como diferencial agregado (ex: brinde num pacote maior), não como produto principal.
-* Avaliar sempre se o que está oferecendo será facilmente substituído por uma solução gratuita ou embutida em breve.
+* Voice agents hoje ainda sêo vendáveis, mas o valor percebido tende a cair rapidamente (commoditizaçêo).
+* Sugestêo: usar como diferencial agregado (ex: brinde num pacote maior), nêo como produto principal.
+* Avaliar sempre se o que está oferecendo será facilmente substituído por uma soluçêo gratuita ou embutida em breve.
 
-**4. Organização de Prompts e Aprendizado**
+**4. Organizaçêo de Prompts e Aprendizado**
 
 * Estratégia: usar *reverse metaprompting* para revisar interações e sintetizar prompts mais eficazes para uso futuro.
 * Criar repositório pessoal de prompts otimizados e combiná-los em *mega-prompts*.
-* Valor da organização e documentação pessoal dos testes para gerar escalabilidade e reuso.
+* Valor da organizaçêo e documentaçêo pessoal dos testes para gerar escalabilidade e reuso.
 
 **5. Estratégia de Canal no YouTube**
 
@@ -100,7 +100,7 @@ Texto:
 **6. Considerações sobre Ferramentas de Prompting (ex: Fido)**
 
 * Boa para iniciantes entenderem estrutura.
-* Não deve substituir o aprendizado manual — habilidade de prompt será valiosa por muito tempo.
+* Nêo deve substituir o aprendizado manual — habilidade de prompt será valiosa por muito tempo.
 
 **7. Avatares de Clientes**
 
@@ -110,11 +110,11 @@ Texto:
   2. Quer tentar sozinho, mas volta se achar difícil.
   3. Sabe que quer contratar, mas quer aprender durante o processo (cliente estratégico).
 
-**8. Organização de Workflows no n8n com MCP**
+**8. Organizaçêo de Workflows no n8n com MCP**
 
 * Dica: evitar inflar o número de ferramentas em um só agente.
-* Melhor manter ferramentas separadas e com nomes explícitos para facilitar o controle e evitar confusão.
-* Usar agentes separados e bem organizados facilita a manutenção e o escalonamento.
+* Melhor manter ferramentas separadas e com nomes explícitos para facilitar o controle e evitar confusêo.
+* Usar agentes separados e bem organizados facilita a manutençêo e o escalonamento.
 
 ------------------------------
 

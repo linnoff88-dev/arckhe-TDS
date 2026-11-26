@@ -13,7 +13,7 @@ MENSAGEM 1
 Autor: INEMA
 Data: 2025-06-22T06:31:40+00:00
 Texto:
-Aqui estão os **principais hacks e atalhos práticos** extraídos da masterclass para crescer no YouTube com foco em negócios e monetização:
+Aqui estêo os **principais hacks e atalhos práticos** extraídos da masterclass para crescer no YouTube com foco em negócios e monetizaçêo:
 
 ---
 
@@ -33,13 +33,13 @@ Aqui estão os **principais hacks e atalhos práticos** extraídos da masterclas
 3. **Faça vídeos voltados para o cliente ideal**
 
    * Esqueça "vistas genéricas".
-   * Exemplo: Seu público são empreendedores? Foque em vídeos como “Como usar IA para automatizar seu negócio”.
+   * Exemplo: Seu público sêo empreendedores? Foque em vídeos como “Como usar IA para automatizar seu negócio”.
 
 4. **Transforme apresentações em vídeos lucrativos**
 
    * Grave uma call, Zoom ou webinar.
    * Use trechos para criar shorts e longos com CTA.
-   * Exemplo real: \$20K gerado de uma apresentação para 30 pessoas.
+   * Exemplo real: \$20K gerado de uma apresentaçêo para 30 pessoas.
 
 ---
 
@@ -47,14 +47,14 @@ Aqui estão os **principais hacks e atalhos práticos** extraídos da masterclas
 
 5. **Crie thumbnails com “curiosity gap”**
 
-   * Exemplo ruim: “Magnésio faz bem pela manhã”.
-   * Exemplo bom: “Por que você deveria comer chocolate no café da manhã?”
+   * Exemplo ruim: “Magnésio faz bem pela manhê”.
+   * Exemplo bom: “Por que você deveria comer chocolate no café da manhê?”
 
 6. **Use IA para gerar thumbnails**
 
    * Prompt para imagem:
      “Homem de costas, em um quarto escuro, editando vídeos no computador — estilo realista, 16:9.”
-   * Use como inspiração ou publique diretamente.
+   * Use como inspiraçêo ou publique diretamente.
 
 7. **Regra dos 5 passos para thumbnails**
 
@@ -76,11 +76,11 @@ Aqui estão os **principais hacks e atalhos práticos** extraídos da masterclas
 
 ---
 
-### HACKS DE MONETIZAÇÃO
+### HACKS DE MONETIZAÇêO
 
-9. **Não mire em views, mire em público comprador**
+9. **Nêo mire em views, mire em público comprador**
 
-   * Melhor 2 mil views de clientes do que 2 milhões que não compram.
+   * Melhor 2 mil views de clientes do que 2 milhões que nêo compram.
    * Exemplo: canal de games com 1.5B views = quase nada de dinheiro. Canal de negócio = \$50K no 1º mês.
 
 10. **Faça vídeos que resolvem problemas específicos**
@@ -90,18 +90,18 @@ Aqui estão os **principais hacks e atalhos práticos** extraídos da masterclas
 
 ---
 
-### HACKS DE PRODUÇÃO E CONSISTÊNCIA
+### HACKS DE PRODUÇêO E CONSISTÊNCIA
 
 11. **Escolha um estilo e seja constante**
 
     * Pode ser vídeo com rosto, sem rosto, storytelling, podcast, etc.
-    * O importante: **seja diferente ou autêntico**, não o melhor.
+    * O importante: **seja diferente ou autêntico**, nêo o melhor.
     * A consistência é mais para você melhorar do que para agradar o algoritmo.
 
-12. **Evite perder tempo na edição**
+12. **Evite perder tempo na ediçêo**
 
     * Use ferramentas simples (CapCut, VN, Adobe Premiere).
-    * Se puder, terceirize para focar em criação e estratégia.
+    * Se puder, terceirize para focar em criaçêo e estratégia.
 
 ---
 
@@ -127,16 +127,16 @@ Autor: INEMA
 Data: 2025-06-22T06:31:14+00:00
 Texto:
 thumbnails, títulos, hooks
-  * Monetização
+  * Monetizaçêo
   * Acesso à comunidade
 
 ---
 
-**Conclusão prática**:
+**Conclusêo prática**:
 
 * Faça vídeos voltados para o seu cliente ideal.
 * Use IA para gerar ideias, títulos e thumbnails.
-* Priorize vídeos que criam conexão e entregam valor real.
+* Priorize vídeos que criam conexêo e entregam valor real.
 * Seja consistente, autêntico e melhore com prática e análise dos dados.
 * Ignore números de vaidade. Foque em vídeos que geram retorno concreto.
 
@@ -148,23 +148,23 @@ Data: 2025-06-22T06:31:14+00:00
 Texto:
 **Resumo completo da Masterclass sobre YouTube com Kai (com tópicos e exemplos):**
 
-### 1. **Introdução e Credibilidade**
+### 1. **Introduçêo e Credibilidade**
 
-* Kai apresenta seu histórico: 100K ganhos no YouTube aos 19 anos, 1.5 bilhão de visualizações em 3 canais, vídeos com +10M de views.
+* Kai apresenta seu histórico: 100K ganhos no YouTube aos 19 anos, 1.5 bilhêo de visualizações em 3 canais, vídeos com +10M de views.
 * Mostra que YouTube é a maior oportunidade do século XXI para empreendedores.
 * Exemplo: Amigo dele fez 36 mil dólares com 1 vídeo de apenas 2 mil visualizações.
 
-### 2. **Por que YouTube é tão poderoso**
+### 2. **Por que YouTube é têo poderoso**
 
 * Constrói confiança com o público ao longo do tempo (diferente do TikTok ou Instagram).
 * YouTube permite transformar vídeos simples em funis de vendas previsíveis e automatizados.
-* Exemplo: Ele gerou \$20.000 com uma apresentação no Zoom para 30 pessoas.
+* Exemplo: Ele gerou \$20.000 com uma apresentaçêo no Zoom para 30 pessoas.
 
 ### 3. **Como o algoritmo do YouTube funciona**
 
 * Três métricas principais:
   a) Taxa de clique (CTR)
-  b) Duração média de visualização
+  b) Duraçêo média de visualizaçêo
   c) Porcentagem assistida
 * Aumentar essas métricas = vídeos mais promovidos pela plataforma.
 
@@ -173,7 +173,7 @@ Texto:
 * Perguntas-chave:
 
   * Por que você quer fazer vídeos?
-  * Para quem são os vídeos?
+  * Para quem sêo os vídeos?
   * O que você gosta de falar?
   * Quais problemas você resolve bem?
 * Faça vídeos para seus **clientes ideais**.
@@ -195,14 +195,14 @@ Texto:
 
 > “Como conseguir 1.000 inscritos rapidamente com vídeos simples”
 
-### 6. **Criação de thumbnails que geram cliques**
+### 6. **Criaçêo de thumbnails que geram cliques**
 
 * Elementos importantes:
 
   * Mensagem clara
   * Gap de curiosidade
   * Intriga visual
-* Exemplo bom: “Por que você deve comer chocolate no café da manhã?”
+* Exemplo bom: “Por que você deve comer chocolate no café da manhê?”
 * Ferramenta: usar IA (ex. DALL·E) para criar ou inspirar thumbnails realistas.
 
 ### 7. **Hooks virais (baseado em Alex Hormozi)**
@@ -215,12 +215,12 @@ Texto:
 
 ### 8. **Consistência e autenticidade**
 
-* Não importa tanto a frequência para o algoritmo, mas sim para seu próprio aprendizado.
-* Pessoas compram de quem confiam. Seja você mesmo e mantenha uma agenda de publicação.
+* Nêo importa tanto a frequência para o algoritmo, mas sim para seu próprio aprendizado.
+* Pessoas compram de quem confiam. Seja você mesmo e mantenha uma agenda de publicaçêo.
 
 ### 9. **Evitar a armadilha das views**
 
-* Views não pagam contas — as **views certas** sim.
+* Views nêo pagam contas — as **views certas** sim.
 * Faça vídeos específicos para o cliente dos seus produtos e serviços.
 * Exemplo: Ele teve 2M de inscritos em canal de games, mas só lucrou quando mudou para vídeos de negócio no YouTube.
 
@@ -243,12 +243,12 @@ Texto:
 
 ### 13. **Dúvidas frequentes**
 
-* **Assinantes não importam tanto**: o foco deve ser atrair as pessoas certas, não quantidade.
-* **Tamanho do vídeo**: tanto vídeos curtos quanto longos funcionam — depende do valor e da retenção.
-* **Estilo de conteúdo**: não importa tanto o formato, mas a **diferença** e a autenticidade no valor entregue.
-* **Edição**: Kai usa Premiere Pro. Recomenda contratar editores se o orçamento permitir para focar em criação.
+* **Assinantes nêo importam tanto**: o foco deve ser atrair as pessoas certas, nêo quantidade.
+* **Tamanho do vídeo**: tanto vídeos curtos quanto longos funcionam — depende do valor e da retençêo.
+* **Estilo de conteúdo**: nêo importa tanto o formato, mas a **diferença** e a autenticidade no valor entregue.
+* **Ediçêo**: Kai usa Premiere Pro. Recomenda contratar editores se o orçamento permitir para focar em criaçêo.
 
-### 14. **Final da apresentação**
+### 14. **Final da apresentaçêo**
 
 * Oferece acesso gratuito ao seu curso no School.com/Kai
 * Curso inclui:

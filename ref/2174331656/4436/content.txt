@@ -46,18 +46,18 @@ O preço deve parecer um **investimento que se paga sozinho** via ROI.
 
 ---
 
-## **2. Dois Modelos Principais de Precificação**
+## **2. Dois Modelos Principais de Precificaçêo**
 
 ### **1) Value-Based Pricing (VBP)**
 
 Cobra-se conforme o impacto para o negócio.
-A mesma automação pode valer mais para uma empresa e menos para outra.
+A mesma automaçêo pode valer mais para uma empresa e menos para outra.
 
 → Ideal para o primeiro projeto com um cliente.
 
 ### **2) Retainer Mensal**
 
-Pagamento recorrente por suporte contínuo, melhorias e manutenção.
+Pagamento recorrente por suporte contínuo, melhorias e manutençêo.
 Benefícios:
 
 * Cliente: previsibilidade e prioridade
@@ -89,7 +89,7 @@ Mapear o processo manual:
 
    → Exemplo: 10% de US$12.000 = **US$1.200**
 
-### **Etapa 3 — Precificação de Retainer**
+### **Etapa 3 — Precificaçêo de Retainer**
 
 1. Estimar custo mensal: ex. **US$5.000**
 2. Aplicar margem alvo (50%–70%)
@@ -100,26 +100,26 @@ Mapear o processo manual:
 
 ## **4. Como Apresentar o Preço**
 
-### **1) Sempre apresentar primeiro a transformação**, depois o valor.
+### **1) Sempre apresentar primeiro a transformaçêo**, depois o valor.
 
 Incluir no escopo:
 
 * Setup
 * Hospedagem
 * Testes
-* Otimização
+* Otimizaçêo
 * Acesso e feedback do cliente
-* Documentação e treinamento
-* Manutenção
+* Documentaçêo e treinamento
+* Manutençêo
 
 ### **2) Clareza de Escopo**
 
 Definir claramente o que significa “pronto”.
-Evitar *scope creep* criando um **backlog da versão 2**.
+Evitar *scope creep* criando um **backlog da versêo 2**.
 
 ### **3) Lidando com Objeções**
 
-* **Reduzir escopo, não preço**
+* **Reduzir escopo, nêo preço**
 * Mostrar economia mensal vs. custo
 * Cliente é dono da IP específica; você mantém templates e infraestrutura reutilizável
 
@@ -129,9 +129,9 @@ Evitar *scope creep* criando um **backlog da versão 2**.
 
 Serviços possíveis:
 
-* 🔧 Manutenção (API, bugs, ajustes)
-* 📊 Monitoramento e otimização contínua
-* 🚀 Expansões (versão 2, novos fluxos)
+* 🔧 Manutençêo (API, bugs, ajustes)
+* 📊 Monitoramento e otimizaçêo contínua
+* 🚀 Expansões (versêo 2, novos fluxos)
 
 Formas de cobrar:
 
@@ -146,7 +146,7 @@ Formas de cobrar:
 **P** – Prepare: mentalidade de VBP
 **R** – Research: mapear processo manual
 **I** – Identify: calcular ROI e economia
-**C** – Communicate: vender transformação antes do preço
+**C** – Communicate: vender transformaçêo antes do preço
 **E** – Expand: buscar recorrência e upgrades
 
 ---

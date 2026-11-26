@@ -17,7 +17,7 @@ Para desenvolver empreendedorismo em **crianças, adolescentes e adultos**, prec
 
 1. **Perfil comportamental** (atitudes e mentalidades)
 2. **Talentos/habilidades desenvolvíveis**
-3. **Experiências práticas** (ação real + projetos)
+3. **Experiências práticas** (açêo real + projetos)
 
 Com isso, preparei um **PROMPT COMPLETO** que você pode usar em treinamentos, cursos, IA, planejamento pedagógico ou desenvolvimento humano.
 
@@ -48,14 +48,14 @@ Desenvolver atitudes que caracterizam empreendedores bem-sucedidos, incluindo:
 * Confiança
 * Perseverança
 * Pensamento crítico
-* Resolução de problemas
+* Resoluçêo de problemas
 * Iniciativa
 * Adaptabilidade
-* Comunicação
+* Comunicaçêo
 * Responsabilidade
-* Visão de oportunidade
+* Visêo de oportunidade
 * Disciplina
-* Gestão emocional e tolerância ao erro
+* Gestêo emocional e tolerância ao erro
 
 Para cada faixa etária, descreva **como essa mentalidade se forma**, o que deve ser estimulado e quais comportamentos observar.
 
@@ -63,27 +63,27 @@ Para cada faixa etária, descreva **como essa mentalidade se forma**, o que deve
 
 ### **2. TALENTOS QUE PODEM SER DESENVOLVIDOS**
 
-Deixar claro que empreendedorismo é **aprendizado**, não destino.
+Deixar claro que empreendedorismo é **aprendizado**, nêo destino.
 
 Liste e desenvolva habilidades que podem ser treinadas:
 
 * Criatividade aplicada
 * Liderança
 * Inteligência emocional
-* Organização
+* Organizaçêo
 * Planejamento
 * Capacidade de vender ideias
-* Negociação
+* Negociaçêo
 * Noções básicas de finanças
-* Visão de cliente
-* Solução criativa de problemas
+* Visêo de cliente
+* Soluçêo criativa de problemas
 * Uso de IA e tecnologia como ferramenta
 
 Mostre **como treinar cada talento nas 3 idades** (criança, adolescente e adulto).
 
 ---
 
-### **3. EXPERIÊNCIAS PRÁTICAS (Aprendizagem pela ação)**
+### **3. EXPERIÊNCIAS PRÁTICAS (Aprendizagem pela açêo)**
 
 Criar atividades práticas e projetos reais para desenvolver empreendedorismo de forma concreta.
 
@@ -92,11 +92,11 @@ Inclua:
 * Mini projetos semanais
 * Atividades colaborativas
 * Micro desafios reais
-* Situações de tomada de decisão
+* Situações de tomada de decisêo
 * Pequenos negócios simulados ou reais
-* Uso de IA para criação de produtos e serviços
-* Ações de apresentação, vendas e comunicação
-* Exercícios de reflexão e melhoria contínua
+* Uso de IA para criaçêo de produtos e serviços
+* Ações de apresentaçêo, vendas e comunicaçêo
+* Exercícios de reflexêo e melhoria contínua
 
 Especifique atividades adequadas para:
 
@@ -110,7 +110,7 @@ Especifique atividades adequadas para:
 
 Peço que você entregue:
 
-### ✔️ 1. **Visão geral do programa**
+### ✔️ 1. **Visêo geral do programa**
 
 Explicar a lógica, pilares e metodologia.
 
@@ -124,7 +124,7 @@ Cada faixa deve ter:
 * Materiais e ferramentas
 * Formas de medir progresso
 
-### ✔️ 3. **Planos de ação**
+### ✔️ 3. **Planos de açêo**
 
 Criar planos de 7 dias, 30 dias e 12 semanas.
 
@@ -132,7 +132,7 @@ Criar planos de 7 dias, 30 dias e 12 semanas.
 
 Listar exercícios, dinâmicas e projetos fáceis de aplicar.
 
-### ✔️ 5. **Indicadores de evolução**
+### ✔️ 5. **Indicadores de evoluçêo**
 
 Como monitorar mentalidade, comportamento e habilidades.
 
@@ -170,7 +170,7 @@ MENSAGEM 2
 Autor: INEMA
 Data: 2025-11-30T20:11:52+00:00
 Texto:
-Formação de Emprendedores
+Formaçêo de Emprendedores
 
 ------------------------------
 

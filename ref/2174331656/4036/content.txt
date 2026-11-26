@@ -13,7 +13,7 @@ MENSAGEM 1
 Autor: INEMA
 Data: 2025-09-03T02:37:15+00:00
 Texto:
-Aqui vai o resumo de tudo o que tratamos nesta sessão:
+Aqui vai o resumo de tudo o que tratamos nesta sessêo:
 
 ---
 
@@ -22,7 +22,7 @@ Aqui vai o resumo de tudo o que tratamos nesta sessão:
 * Baseada nos prints que você trouxe, a fórmula sugerida foi:
 
   1. Gancho forte (3s iniciais, curiosidade, medo ou ganho).
-  2. Desenvolvimento rápido com insight/microtransformação.
+  2. Desenvolvimento rápido com insight/microtransformaçêo.
   3. Quebra de expectativa (“porta na cara”) para looping.
   4. CTA emocional (seguir, salvar, compartilhar).
 * Vídeos devem ser simples, frases curtas, linguagem fácil e ritmo acelerado.
@@ -31,10 +31,10 @@ Aqui vai o resumo de tudo o que tratamos nesta sessão:
 
 ### 2. Trabalhando ganchos
 
-* Criamos várias versões de **ganchos** para atrair atenção sobre engenharia de prompts:
+* Criamos várias versões de **ganchos** para atrair atençêo sobre engenharia de prompts:
 
   * Ganhos: “Você pode se transformar em qualquer coisa se usar engenharia de prompts.”
-  * Medo: “Deu ruim: milhares estão usando IA errado…”
+  * Medo: “Deu ruim: milhares estêo usando IA errado…”
   * Autoridade: “Pablo Marçal ficou milionário porque usou códigos que você também deve usar.”
   * Exclusividade/status: “A mente dos bilionários funciona como a IA usando engenharia de prompts.”
 * Ajustamos os ganchos para ficarem mais fortes, explorando **ganho, perda e interesse direto**.
@@ -48,11 +48,11 @@ Aqui vai o resumo de tudo o que tratamos nesta sessão:
 
 ---
 
-### 4. Criação de imagens
+### 4. Criaçêo de imagens
 
 * Primeiro, fiz ilustrações em estilo cartoon.
-* Você pediu para seguir o **padrão correto (futurista, ultrarrealista, elegante, 16:9)**.
-* Refizemos e geramos uma arte nesse estilo, com contraste entre **frustração humana** e **potencial da IA**, acompanhada do texto centralizado e com margens de segurança.
+* Você pediu para seguir o **padrêo correto (futurista, ultrarrealista, elegante, 16:9)**.
+* Refizemos e geramos uma arte nesse estilo, com contraste entre **frustraçêo humana** e **potencial da IA**, acompanhada do texto centralizado e com margens de segurança.
 
 ---
 
@@ -63,7 +63,7 @@ Aqui vai o resumo de tudo o que tratamos nesta sessão:
   * Criar roteiros de até 30s com forte impacto.
   * Usar ganchos baseados em **medo ou ganho** para reter público.
   * Fechar com CTA para a **Comunidade Inema VIP**.
-  * Criar imagens no padrão visual que fortaleçam a mensagem.
+  * Criar imagens no padrêo visual que fortaleçam a mensagem.
 
 ---
 

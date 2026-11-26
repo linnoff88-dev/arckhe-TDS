@@ -17,13 +17,13 @@
 3. **Brasil**: 91-111 milhões
 4. **México**: 85,4 milhões
 5. **Rússia**: ~80 milhões
-6. **Vietnã**: ~70 milhões
+6. **Vietnê**: ~70 milhões
 7. **Filipinas**: ~65 milhões
 8. **Tailândia**: ~60 milhões
 9. **Turquia**: ~55 milhões
 10. **Reino Unido**: ~50 milhões
 
-## Análise de Penetração por Região
+## Análise de Penetraçêo por Regiêo
 
 ### América Latina
 - **Brasil**: Líder regional com 91-111 milhões
@@ -34,10 +34,10 @@
 
 ### Ásia-Pacífico
 - **Indonésia**: Maior mercado asiático
-- **Vietnã**: Alto crescimento
+- **Vietnê**: Alto crescimento
 - **Filipinas**: Mercado consolidado
-- **Tailândia**: Penetração significativa
-- **Singapura**: Alta penetração per capita
+- **Tailândia**: Penetraçêo significativa
+- **Singapura**: Alta penetraçêo per capita
 
 ### América do Norte
 - **Estados Unidos**: Maior mercado individual
@@ -64,7 +64,7 @@
 - **Estados Unidos**: Crescimento estabilizado
 - **Reino Unido**: Mercado maduro
 - **Alemanha**: Crescimento moderado
-- **França**: Estabilização
+- **França**: Estabilizaçêo
 
 ## Características Regionais
 
@@ -87,15 +87,15 @@
 - **Mercado jovem**
 - **Crescimento orgânico forte**
 
-## Desafios por Região
+## Desafios por Regiêo
 
 ### Regulamentações Governamentais
 - **Estados Unidos**: Possível banimento/venda forçada
 - **Índia**: Banimento ativo desde 2020
-- **União Europeia**: Regulamentações de privacidade
-- **China**: Versão separada (Douyin)
+- **Uniêo Europeia**: Regulamentações de privacidade
+- **China**: Versêo separada (Douyin)
 
-### Competição Local
+### Competiçêo Local
 - **Brasil**: Instagram Reels, YouTube Shorts
 - **Estados Unidos**: Instagram, Snapchat
 - **Europa**: Regulamentações locais
@@ -105,18 +105,18 @@
 
 ### Mercados Emergentes
 - **África**: Nigéria, África do Sul
-- **Ásia**: Bangladesh, Paquistão
+- **Ásia**: Bangladesh, Paquistêo
 - **América Latina**: Peru, Equador
 
 ### Segmentos Específicos
 - **E-commerce**: TikTok Shop expansion
-- **Educação**: Conteúdo educacional
+- **Educaçêo**: Conteúdo educacional
 - **B2B**: Marketing empresarial
 - **Live Commerce**: Vendas ao vivo
 
-## Estratégias de Localização
+## Estratégias de Localizaçêo
 
-### Adaptação Cultural
+### Adaptaçêo Cultural
 - **Conteúdo local**: Criadores regionais
 - **Idiomas**: Suporte multilíngue
 - **Festivais**: Campanhas sazonais

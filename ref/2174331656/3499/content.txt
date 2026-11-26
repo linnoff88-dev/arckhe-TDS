@@ -25,14 +25,14 @@ Texto:
 
 **15. Treine a IA com o seu tom de voz**
 
-* Envie transcrição de vídeo ou áudio seu.
+* Envie transcriçêo de vídeo ou áudio seu.
 * Diga: “Você é um copywriter que escreve como \[SEU NOME] falando para \[PÚBLICO].”
 
 **16. Exija linguagem visual e emocional**
 
 * Prompt: “Reescreva este texto usando imagens mentais, linguagem emocional e ritmo de LinkedIn.”
 
-**17. Valide a precisão com IA**
+**17. Valide a precisêo com IA**
 
 * Peça: “Verifique se este texto está 100% alinhado com os vídeos e falas anteriores.”
 
@@ -48,7 +48,7 @@ Texto:
 
 **8. Melhor horário para postar:**
 
-* 07:00 – 09:00 da manhã (horário de NY / Brasília entre 08:00 e 10:00).
+* 07:00 – 09:00 da manhê (horário de NY / Brasília entre 08:00 e 10:00).
 
 **9. Frequência ideal:**
 
@@ -72,9 +72,9 @@ Texto:
 
 **13. Estrutura de Post que GERA CLIQUES**
 
-* Hook forte (curiosidade ou transformação)
-* História real (com obstáculos e superação)
-* Chamada para ação leve (Ex: “Comente PROCESSO que te envio o passo a passo”)
+* Hook forte (curiosidade ou transformaçêo)
+* História real (com obstáculos e superaçêo)
+* Chamada para açêo leve (Ex: “Comente PROCESSO que te envio o passo a passo”)
 
 ------------------------------
 
@@ -82,7 +82,7 @@ MENSAGEM 3
 Autor: INEMA
 Data: 2025-06-22T06:21:23+00:00
 Texto:
-Aqui estão **os principais hacks práticos de copywriting e crescimento no LinkedIn** apresentados por Patrice, organizados por categoria e com exemplos claros para facilitar a aplicação:
+Aqui estêo **os principais hacks práticos de copywriting e crescimento no LinkedIn** apresentados por Patrice, organizados por categoria e com exemplos claros para facilitar a aplicaçêo:
 
 ---
 
@@ -100,7 +100,7 @@ Aqui estão **os principais hacks práticos de copywriting e crescimento no Link
 
 **2. Use a Fórmula do Valor (Alex Hormozi)**
 
-* Valor = (Resultado Desejado × Percepção de Sucesso) ÷ (Tempo + Esforço)
+* Valor = (Resultado Desejado × Percepçêo de Sucesso) ÷ (Tempo + Esforço)
 * Exemplo: “R\$10 mil em 30 dias, sem fazer anúncios.”
 
 **3. Reduza pela metade 3 vezes**
@@ -117,7 +117,7 @@ Aqui estão **os principais hacks práticos de copywriting e crescimento no Link
 
 * Exemplos: exclusivo, novo, comprovado, agora, revolucionário, gratuito, acesso antecipado.
 
-**6. Não venda o processo, venda o resultado**
+**6. Nêo venda o processo, venda o resultado**
 
 * Ruim: “Vou te ensinar a editar vídeos com Premiere.”
 * Bom: “Aprenda a criar vídeos que fazem clientes dizerem ‘quero comprar agora’.”
@@ -153,7 +153,7 @@ Aqui está um resumo prático, completo e dividido em tópicos com exemplos do c
 
 * Habilidade mais valiosa hoje, pois tudo está online.
 * Permite transformar produtos comuns em marcas de alto valor percebido.
-* Exemplo: cafés pequenos vs Starbucks — o diferencial é a comunicação e não o produto.
+* Exemplo: cafés pequenos vs Starbucks — o diferencial é a comunicaçêo e nêo o produto.
 
 ---
 
@@ -167,7 +167,7 @@ Aqui está um resumo prático, completo e dividido em tópicos com exemplos do c
 
 **3. Entendendo o Público-Alvo**
 
-* Exemplo: mãe de 40 anos vs homem de 25 anos — linguagem e motivação são diferentes.
+* Exemplo: mêe de 40 anos vs homem de 25 anos — linguagem e motivaçêo sêo diferentes.
 * Usar Reddit, comentários de redes sociais e ferramentas de IA para entender linguagem, dores e desejos do público.
 
 ---
@@ -176,31 +176,31 @@ Aqui está um resumo prático, completo e dividido em tópicos com exemplos do c
 
 * Frases curtas, espaçadas, visualmente leves.
 * Cada frase deve levar o leitor à próxima (efeito cascata).
-* Evitar blocos de texto — isso reduz a retenção.
+* Evitar blocos de texto — isso reduz a retençêo.
 
 ---
 
 **5. Fórmula do Valor (Alex Hormozi)**
 
-* Valor = (Resultado Desejado x Percepção de Sucesso) / (Tempo + Esforço)
+* Valor = (Resultado Desejado x Percepçêo de Sucesso) / (Tempo + Esforço)
 * Exemplo: “Ganhe um six-pack em 6 semanas sem cortar doces.”
 
 ---
 
 **6. Estrutura de Post Ideal para LinkedIn**
 
-* Headline forte (números, transformação, resultado).
+* Headline forte (números, transformaçêo, resultado).
 * Histórias reais ou casos de clientes.
-* Chamada para ação clara ao final.
+* Chamada para açêo clara ao final.
 * Exemplo: "Como a Patrice saiu do zero para R\$50 mil em 3 meses."
 
 ---
 
 **7. Três Estruturas de Copy**
 
-* **DIC**: Disrupt > Intrigue > Click (gancho e progressão até a ação).
+* **DIC**: Disrupt > Intrigue > Click (gancho e progressêo até a açêo).
 * **PAS**: Problem > Agitate > Solution (explora dor e resolve).
-* **HSO**: Hook > Story > Offer (história com transformação + oferta).
+* **HSO**: Hook > Story > Offer (história com transformaçêo + oferta).
 
 ---
 
@@ -244,13 +244,13 @@ Aqui está um resumo prático, completo e dividido em tópicos com exemplos do c
 
 * Começou em 2023 sem saber o que era copywriting.
 * Investiu em cursos, escreveu de graça, e hoje fatura +30K/mês.
-* Sua evolução veio de imersão total, prática constante e contato com empreendedores.
+* Sua evoluçêo veio de imersêo total, prática constante e contato com empreendedores.
 
 ---
 
 **13. Dica Final**
 
-* Não venda o processo, venda o resultado.
+* Nêo venda o processo, venda o resultado.
 * Exemplo: em vez de “vamos treinar 5x por semana”, fale “volte a vestir a roupa que ama”.
 
 ---

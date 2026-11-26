@@ -1,15 +1,15 @@
 # TDS - Guia de Referência de Estilos e Layout
 
-> **Transformação Digital e Social**
+> **Transformaçêo Digital e Social**
 > Sistema de Design para Curso de Vendas, Redes Sociais e Negócios
 
-**Versão:** 1.0 | **Data:** 2025-11-30 | **Autor:** TDS Team
+**Versêo:** 1.0 | **Data:** 2025-11-30 | **Autor:** TDS Team
 
 ---
 
 ## Índice Rápido
 
-- [Visão Geral](#visão-geral)
+- [Visêo Geral](#visêo-geral)
 - [Dark Mode](#dark-mode)
 - [Identidade Visual](#identidade-visual)
 - [Sistema de Cores por Trilha](#sistema-de-cores-por-trilha)
@@ -22,14 +22,14 @@
 
 ---
 
-## Visão Geral
+## Visêo Geral
 
 ### Sobre o Projeto
 
-**TDS** é um curso de **Transformação Digital** com 3 trilhas especializadas:
+**TDS** é um curso de **Transformaçêo Digital** com 3 trilhas especializadas:
 - **Vendas** - Estratégias e técnicas de venda digital
 - **Redes Sociais** - Marketing e engajamento em plataformas sociais
-- **Negócios** - Modelos de negócio, automação e escalabilidade
+- **Negócios** - Modelos de negócio, automaçêo e escalabilidade
 
 ### Princípios de Design
 
@@ -54,7 +54,7 @@ Deploy:         GitHub Pages
 
 ## Dark Mode
 
-### Configuração
+### Configuraçêo
 
 O projeto usa dark mode baseado em classes do Tailwind CSS:
 
@@ -66,7 +66,7 @@ tailwind.config = {
 }
 ```
 
-### Implementação
+### Implementaçêo
 
 **Classes Dark em Todos os Componentes:**
 - `dark:bg-neutral-900` - Background escuro principal
@@ -76,7 +76,7 @@ tailwind.config = {
 - `dark:text-neutral-300` - Texto secundário
 - `dark:border-neutral-700` - Bordas
 
-**Botão Toggle:**
+**Botêo Toggle:**
 ```html
 <button id="theme-toggle" class="p-2 rounded-lg bg-neutral-100 dark:bg-neutral-700 hover:bg-neutral-200 dark:hover:bg-neutral-600">
   <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
@@ -145,14 +145,14 @@ themeToggleBtn.addEventListener('click', function() {
 Nome:     TDS
 Fonte:    Inter Bold (700)
 Cor:      Gradiente (Emerald → Blue → Purple)
-Tagline:  "Transformação Digital e Social"
+Tagline:  "Transformaçêo Digital e Social"
 ```
 
 ### Personalidade
 
 - **Tom**: Profissional, educacional, inspirador
 - **Estilo**: Moderno, minimalista, energético
-- **Emoção**: Confiança, crescimento, transformação
+- **Emoçêo**: Confiança, crescimento, transformaçêo
 
 ---
 
@@ -248,7 +248,7 @@ background: linear-gradient(to bottom right, #A855F7, #9333EA);
 | **Badge** | `bg-emerald-500` | `bg-blue-500` | `bg-purple-500` |
 | **Borda** | `border-emerald-200` | `border-blue-200` | `border-purple-200` |
 | **Hover** | `border-emerald-400` | `border-blue-400` | `border-purple-400` |
-| **Botão** | `bg-emerald-500` | `bg-blue-500` | `bg-purple-500` |
+| **Botêo** | `bg-emerald-500` | `bg-blue-500` | `bg-purple-500` |
 | **Texto Destaque** | `text-emerald-600` | `text-blue-600` | `text-purple-600` |
 | **Check** | `text-emerald-500` | `text-blue-500` | `text-purple-500` |
 
@@ -298,7 +298,7 @@ H3:  1.5rem (24px)
 <h1 class="text-4xl sm:text-6xl font-bold">Título</h1>
 
 <!-- Section Title -->
-<h2 class="text-3xl sm:text-4xl font-bold">Seção</h2>
+<h2 class="text-3xl sm:text-4xl font-bold">Seçêo</h2>
 
 <!-- Card Title -->
 <h3 class="text-2xl font-bold">Card</h3>
@@ -319,14 +319,14 @@ H3:  1.5rem (24px)
 ```
 xs:   0.25rem   (4px)   - Espaços mínimos
 sm:   0.5rem    (8px)   - Gaps pequenos
-md:   1rem      (16px)  - Padrão
+md:   1rem      (16px)  - Padrêo
 lg:   1.5rem    (24px)  - Entre elementos
 xl:   2rem      (32px)  - Entre seções
 2xl:  3rem      (48px)  - Padding de seções
 3xl:  4rem      (64px)  - Espaços grandes
 ```
 
-### Container Padrão
+### Container Padrêo
 
 ```html
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -367,7 +367,7 @@ xl:  1280px  - Large desktop
 
 ## Componentes
 
-### 1. Navegação
+### 1. Navegaçêo
 
 ```html
 <nav class="sticky top-0 z-50 bg-white dark:bg-neutral-900 shadow-sm">
@@ -400,7 +400,7 @@ xl:  1280px  - Large desktop
 ```
 
 **Propriedades:**
-- Posição: `sticky top-0`
+- Posiçêo: `sticky top-0`
 - Z-index: `50`
 - Altura: `h-16` (64px)
 - Shadow: `shadow-sm`
@@ -413,7 +413,7 @@ xl:  1280px  - Large desktop
 <section class="bg-gradient-to-br from-emerald-500 via-blue-600 to-purple-600 py-20">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
     <h1 class="text-4xl sm:text-6xl font-bold mb-6">
-      Transformação Digital e Social
+      Transformaçêo Digital e Social
     </h1>
     <p class="text-xl sm:text-2xl mb-8 text-white/90">
       Domine Vendas, Redes Sociais e Negócios
@@ -442,7 +442,7 @@ xl:  1280px  - Large desktop
       <h1 class="text-4xl sm:text-5xl font-bold text-white">Trilha Vendas</h1>
     </div>
     <p class="text-xl text-white/90 max-w-2xl">
-      Descrição da trilha
+      Descriçêo da trilha
     </p>
   </div>
 </section>
@@ -473,7 +473,7 @@ xl:  1280px  - Large desktop
     <ul class="space-y-2 mb-6">
       <li class="flex items-start">
         <span class="text-emerald-500 mr-2">✓</span>
-        <span class="text-neutral-700 dark:text-neutral-300">Precificação</span>
+        <span class="text-neutral-700 dark:text-neutral-300">Precificaçêo</span>
       </li>
       <li class="flex items-start">
         <span class="text-emerald-500 mr-2">✓</span>
@@ -481,7 +481,7 @@ xl:  1280px  - Large desktop
       </li>
     </ul>
 
-    <!-- Botão -->
+    <!-- Botêo -->
     <button class="w-full bg-emerald-500 text-white py-3 rounded-lg font-semibold hover:bg-emerald-600 group-hover:shadow-lg transition-all">
       Acessar Trilha
     </button>
@@ -530,7 +530,7 @@ xl:  1280px  - Large desktop
 
         <div class="topic-explanation hidden mt-2 p-4 bg-emerald-50 dark:bg-emerald-900/20 rounded-lg border-l-4 border-emerald-500">
           <p class="text-sm mb-2 text-neutral-700 dark:text-neutral-300">
-            <strong class="text-emerald-600 dark:text-emerald-400">O que é:</strong> Explicação clara
+            <strong class="text-emerald-600 dark:text-emerald-400">O que é:</strong> Explicaçêo clara
           </p>
           <p class="text-sm mb-2 text-neutral-700 dark:text-neutral-300">
             <strong class="text-emerald-600 dark:text-emerald-400">Por que aprender:</strong> Benefícios
@@ -795,7 +795,7 @@ document.addEventListener('keydown', function(e) {
           TDS
         </h3>
         <p class="text-neutral-400 text-sm max-w-md">
-          Transformação Digital e Social - Seu caminho para dominar vendas, redes sociais e negócios digitais.
+          Transformaçêo Digital e Social - Seu caminho para dominar vendas, redes sociais e negócios digitais.
         </p>
       </div>
 
@@ -823,7 +823,7 @@ document.addEventListener('keydown', function(e) {
     </div>
 
     <div class="border-t border-neutral-800 mt-8 pt-8 text-center text-sm text-neutral-500">
-      <p>&copy; 2025 TDS - Transformação Digital e Social. Todos os direitos reservados.</p>
+      <p>&copy; 2025 TDS - Transformaçêo Digital e Social. Todos os direitos reservados.</p>
     </div>
   </div>
 </footer>
@@ -836,7 +836,7 @@ document.addEventListener('keydown', function(e) {
 ### Princípios
 
 1. Usar apenas `transform` e `opacity` (performance)
-2. Duração: 0.2s-0.8s
+2. Duraçêo: 0.2s-0.8s
 3. Easing: `ease-out` ou `cubic-bezier(0.4, 0, 0.2, 1)`
 4. Respeitar `prefers-reduced-motion`
 
@@ -943,7 +943,7 @@ XL Desktop (xl):   >= 1280px
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TDS - Transformação Digital e Social</title>
+  <title>TDS - Transformaçêo Digital e Social</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -964,7 +964,7 @@ XL Desktop (xl):   >= 1280px
 </head>
 <body class="bg-neutral-100 dark:bg-neutral-900">
 
-  <!-- Navegação -->
+  <!-- Navegaçêo -->
   <nav class="sticky top-0 z-50 bg-white dark:bg-neutral-900 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-16">
@@ -984,7 +984,7 @@ XL Desktop (xl):   >= 1280px
   <section class="bg-gradient-to-br from-emerald-500 via-blue-600 to-purple-600 py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
       <h1 class="text-4xl sm:text-6xl font-bold mb-6">
-        Transformação Digital e Social
+        Transformaçêo Digital e Social
       </h1>
       <p class="text-xl sm:text-2xl mb-8 text-white/90">
         Domine Vendas, Redes Sociais e Negócios
@@ -1032,7 +1032,7 @@ XL Desktop (xl):   >= 1280px
         <span class="inline-block px-3 py-1 bg-purple-500 text-white text-sm font-semibold rounded-full mb-4">
           8 Módulos
         </span>
-        <p class="text-neutral-600 dark:text-neutral-400 mb-6">Automação e escalabilidade</p>
+        <p class="text-neutral-600 dark:text-neutral-400 mb-6">Automaçêo e escalabilidade</p>
         <button class="w-full bg-purple-500 text-white py-3 rounded-lg font-semibold hover:bg-purple-600 transition-colors">
           Acessar
         </button>
@@ -1081,7 +1081,7 @@ XL Desktop (xl):   >= 1280px
 
 ---
 
-## Checklist de Implementação
+## Checklist de Implementaçêo
 
 - [ ] Incluir Tailwind CSS CDN com darkMode: 'class'
 - [ ] Incluir Google Fonts (Inter)
@@ -1115,8 +1115,8 @@ curso/
 
 ---
 
-**Última atualização:** 2025-11-30
-**Versão:** 1.0
+**Última atualizaçêo:** 2025-11-30
+**Versêo:** 1.0
 **Autor:** TDS Team
 **Repositório:** https://github.com/inematds/TDS
 

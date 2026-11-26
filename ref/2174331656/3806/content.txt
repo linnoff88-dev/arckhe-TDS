@@ -37,16 +37,16 @@ Fique até o final porque isso vai mudar a forma de vender, treinar a equipe e *
 
 ### 🎯 1. Foco no Negócio e no Processo Comercial
 
-Nesta aula, começamos falando sobre **negócio e vendas**, diferenciando empresas de sucesso das que fracassam: o **motor principal é o processo comercial**, não apenas técnica ou marketing.
+Nesta aula, começamos falando sobre **negócio e vendas**, diferenciando empresas de sucesso das que fracassam: o **motor principal é o processo comercial**, nêo apenas técnica ou marketing.
 
 Foram revisadas estratégias como **cross-selling** e **upselling** para aumentar o ticket médio e a recorrência de compras.
-**Exemplo:** clínicas que integram estética, automação e serviços adicionais para se tornarem mais lucrativas.
+**Exemplo:** clínicas que integram estética, automaçêo e serviços adicionais para se tornarem mais lucrativas.
 
 ---
 
-### 2. Papéis: Setters, Closers e Automação Inteligente
+### 2. Papéis: Setters, Closers e Automaçêo Inteligente
 
-Em Bilbao, a equipe de recepção entregava uma "tabela de preços" e vendia mal.
+Em Bilbao, a equipe de recepçêo entregava uma "tabela de preços" e vendia mal.
 Foi substituído por um **enfoque mais consultivo**, com **role‑play, perguntas estratégicas e mudança de crenças limitantes**.
 
 Foi apresentado o uso de **IA (N8N + GPT)** para analisar chamadas dos setters, qualificá-las e gerar feedback automático:
@@ -63,11 +63,11 @@ Foi apresentado o uso de **IA (N8N + GPT)** para analisar chamadas dos setters, 
 As quatro fases do processo consultivo:
 
 1. **Descoberta** – ouvir e detectar o problema real com perguntas.
-2. **Consciência** – o cliente percebe urgência e consequências da inação.
-3. **Solução** – apresentar solução com foco em **benefícios emocionais**.
-4. **Satisfação** – reforçar confiança e fechar com firmeza.
+2. **Consciência** – o cliente percebe urgência e consequências da inaçêo.
+3. **Soluçêo** – apresentar soluçêo com foco em **benefícios emocionais**.
+4. **Satisfaçêo** – reforçar confiança e fechar com firmeza.
 
-**Importante:** não tentar fechar antes de cumprir bem as três primeiras etapas.
+**Importante:** nêo tentar fechar antes de cumprir bem as três primeiras etapas.
 
 ---
 
@@ -75,7 +75,7 @@ As quatro fases do processo consultivo:
 
 A **pergunta é a ferramenta mais poderosa de vendas**:
 
-* **Abertas** criam conexão e permitem ao cliente se expressar.
+* **Abertas** criam conexêo e permitem ao cliente se expressar.
   Ex: “Qual seu objetivo com esse serviço?”, “Como isso afeta seu dia a dia?”
 
 * **Fechadas** servem para confirmar dados e conduzir ao fechamento.
@@ -89,22 +89,22 @@ A **pergunta é a ferramenta mais poderosa de vendas**:
 
 ### 5. Objeções e Seguimento com Propósito
 
-Objeções como “está caro” não são rejeições, **são sinais de interesse**.
+Objeções como “está caro” nêo sêo rejeições, **sêo sinais de interesse**.
 
 * Validar o prospecto com empatia.
-* Reforçar o valor da solução.
+* Reforçar o valor da soluçêo.
 * Oferecer alternativas.
 
-**Seguimento precisa de objetivo claro**: nada de “ligação de cortesia”. Cada contato deve avançar para o fechamento.
+**Seguimento precisa de objetivo claro**: nada de “ligaçêo de cortesia”. Cada contato deve avançar para o fechamento.
 
 ---
 
 ### 6. De Serviços Técnicos para Benefícios Emocionais
 
-Enfatizou-se a venda de **benefícios emocionais**, não apenas características técnicas:
+Enfatizou-se a venda de **benefícios emocionais**, nêo apenas características técnicas:
 
 * **Característica = dado frio.**
-* **Benefício = transformação sentida pelo cliente.**
+* **Benefício = transformaçêo sentida pelo cliente.**
 
 Exemplos:
 
@@ -116,7 +116,7 @@ Exemplos:
 
 ---
 
-### 7. Automação Avançada com IA para Melhorar Vendas
+### 7. Automaçêo Avançada com IA para Melhorar Vendas
 
 Sistema com N8N + GPT que:
 
@@ -126,7 +126,7 @@ Sistema com N8N + GPT que:
 * Atribui nota, justificativa e 5 recomendações automáticas.
 * Integra tudo ao CRM e Google Sheets.
 
-**Objetivo:** automatizar a qualificação comercial, economizar tempo e profissionalizar o time.
+**Objetivo:** automatizar a qualificaçêo comercial, economizar tempo e profissionalizar o time.
 
 ---
 
@@ -175,7 +175,7 @@ Data: 2025-07-30T21:34:51+00:00
 Texto:
 ### 🚀 HACKS PARA SER UM SUPERVENDEDOR MODERNO
 
-#### 1. **Use perguntas para vender, não para argumentar**
+#### 1. **Use perguntas para vender, nêo para argumentar**
 
 * **Por que funciona?** Ativa o cérebro racional do cliente e o leva a refletir sobre a própria dor.
 * **Hack prático:** Use 3 perguntas abertas no início para criar rapport e entender o real problema antes de apresentar qualquer proposta.
@@ -189,36 +189,36 @@ Texto:
   * “Outros também se sentiram assim…”
   * “Mas descobriram que era exatamente o que precisavam.”
 
-#### 3. **Venda o resultado, não o processo**
+#### 3. **Venda o resultado, nêo o processo**
 
-* O cliente quer “ficar em forma”, não “fazer 30 minutos de cardio”.
+* O cliente quer “ficar em forma”, nêo “fazer 30 minutos de cardio”.
 * **Hack prático:** Apresente o benefício emocional com frases como:
   “Imagine como vai se sentir quando…”
 
-#### 4. **Fechamento sem pressão usando alternativas**
+#### 4. **Fechamento sem pressêo usando alternativas**
 
 * Dê duas opções em vez de perguntar “você quer?”
-* **Exemplo:** “Quer começar hoje ou prefere agendar para amanhã?”
+* **Exemplo:** “Quer começar hoje ou prefere agendar para amanhê?”
 
-#### 5. **Seguimento com ação clara**
+#### 5. **Seguimento com açêo clara**
 
-* Nunca envie um “Oi, tudo bem?”. Envie sempre com **microação**.
+* Nunca envie um “Oi, tudo bem?”. Envie sempre com **microaçêo**.
 * **Hack prático:** “Se quiser ver um caso real de sucesso igual ao seu, posso te mandar agora.”
 
 #### 6. **Grave, ouça e corrija**
 
 * A maioria dos vendedores se sabota sem perceber.
-* **Hack prático:** Use IA para transcrever e analisar suas ligações/vídeos e identificar falhas de comunicação, tom ou argumentos fracos.
+* **Hack prático:** Use IA para transcrever e analisar suas ligações/vídeos e identificar falhas de comunicaçêo, tom ou argumentos fracos.
 
 #### 7. **Treine vendas todos os dias como um atleta**
 
-* Não basta saber. É preciso condicionar.
+* Nêo basta saber. É preciso condicionar.
 * **Hack prático:** 30 minutos por dia com um parceiro de treino (roleplay de objeções e perguntas).
 
 #### 8. **Organize o CRM como um campo de batalha**
 
-* Cada contato deve ter próxima ação marcada.
-* **Hack prático:** Use IA ou automação para alertar leads inativos e retomar com estratégia de conteúdo.
+* Cada contato deve ter próxima açêo marcada.
+* **Hack prático:** Use IA ou automaçêo para alertar leads inativos e retomar com estratégia de conteúdo.
 
 ------------------------------
 
@@ -238,7 +238,7 @@ Texto:
 
 ### 1. **Importância do Processo Comercial**
 
-* Vendas é o que diferencia empresários bem-sucedidos dos que fracassam. Aumentar ticket médio, frequência de compra e margem de contribuição são fundamentais. Estratégias como cross-selling, pricing e otimização de fornecedores foram discutidas.
+* Vendas é o que diferencia empresários bem-sucedidos dos que fracassam. Aumentar ticket médio, frequência de compra e margem de contribuiçêo sêo fundamentais. Estratégias como cross-selling, pricing e otimizaçêo de fornecedores foram discutidas.
 
 ### 2. **Case de Clínica em Bilbao**
 
@@ -246,18 +246,18 @@ Texto:
 
 ### 3. **Papel do Diretor Comercial**
 
-* Atribuição de responsabilidades, promoção de lideranças internas, importância de comunicar alterações de cargo para não gerar conflitos.
+* Atribuiçêo de responsabilidades, promoçêo de lideranças internas, importância de comunicar alterações de cargo para nêo gerar conflitos.
 
 ### 4. **Metodologia "Supervendedor"**
 
-* Menos falar, mais perguntar: as perguntas são a principal ferramenta dos vendedores.
+* Menos falar, mais perguntar: as perguntas sêo a principal ferramenta dos vendedores.
 
 #### 4.1 Etapas da Venda Consultiva (com base no método de Ciglar)
 
 1. **Descoberta da Necessidade** – identificar problemas reais do cliente.
-2. **Consciência da Necessidade** – fazer o cliente reconhecer a urgência da solução.
-3. **Apresentação da Solução** – focar em benefícios e resultados, não em características técnicas.
-4. **Satisfação e Fechamento** – reforçar confiança no produto, empresa e vendedor.
+2. **Consciência da Necessidade** – fazer o cliente reconhecer a urgência da soluçêo.
+3. **Apresentaçêo da Soluçêo** – focar em benefícios e resultados, nêo em características técnicas.
+4. **Satisfaçêo e Fechamento** – reforçar confiança no produto, empresa e vendedor.
 
 #### 4.2 Perguntas
 
@@ -266,7 +266,7 @@ Texto:
 
 #### 4.3 Técnicas de Fechamento
 
-* **Fechamento por Alternativas**: oferecer duas opções claras como “terça ou quarta?”, facilita a decisão.
+* **Fechamento por Alternativas**: oferecer duas opções claras como “terça ou quarta?”, facilita a decisêo.
 * **“Trem do ‘sim’”**: sequência de três perguntas fechadas que levam o cliente gradualmente ao fechamento.
 
 ### 5. **Seguimento (Follow-up)**
@@ -274,25 +274,25 @@ Texto:
 * Essencial para avançar no funil; deve ter objetivo claro (confirmar encontro, sanar dúvida, compartilhar casos de sucesso).
 * Seguimento sem propósito é improdutivo.
 
-### 6. **Gestão de Objeções**
+### 6. **Gestêo de Objeções**
 
 * As três certezas necessárias para o cliente: confiança no produto, na empresa, e no vendedor.
-* Objeções são sinais de interesse, não de rejeição.
+* Objeções sêo sinais de interesse, nêo de rejeiçêo.
 * Técnica **Feel–Felt–Found** (sentir, sentir, descobrir) para lidar com objeções como “é caro”.
 
-### 7. **Transformação de Características em Benefícios**
+### 7. **Transformaçêo de Características em Benefícios**
 
 * Destaque para o valor emocional e transformacional do serviço, em vez de características técnicas, para justificar preço e evitar guerra de preços.
 
-### 8. **Automação e Avaliação de Desempenho**
+### 8. **Automaçêo e Avaliaçêo de Desempenho**
 
-* Uso de CRM, transcrição de chamadas, avaliação de performance do time (como setters e closers) com IA, e integração com ferramentas para melhorar a eficiência e mensurar resultados.
+* Uso de CRM, transcriçêo de chamadas, avaliaçêo de performance do time (como setters e closers) com IA, e integraçêo com ferramentas para melhorar a eficiência e mensurar resultados.
 
 ---
 
-### ✅ Conclusão
+### ✅ Conclusêo
 
-Esta aula final (“Supervendedor”) reforçou conceitos cruciais de vendas consultivas com foco em perguntas bem colocadas, rapport, follow‑up estratégico, fechamento eficiente e uso de automação para maximizar resultados e evolução comercial.
+Esta aula final (“Supervendedor”) reforçou conceitos cruciais de vendas consultivas com foco em perguntas bem colocadas, rapport, follow‑up estratégico, fechamento eficiente e uso de automaçêo para maximizar resultados e evoluçêo comercial.
 
 ------------------------------
 
@@ -308,7 +308,7 @@ MENSAGEM 10
 Autor: INEMA
 Data: 2025-07-30T21:31:21+00:00
 Texto:
-**O supervendedor** é um profissional que domina técnicas avançadas de vendas baseadas em empatia, escuta ativa e estratégia. Ele vai além de apenas oferecer um produto – seu foco é **ajudar o cliente a perceber sua necessidade**, apresentar a **solução certa no momento certo**, e fazer o **acompanhamento com propósito**, sem pressão.
+**O supervendedor** é um profissional que domina técnicas avançadas de vendas baseadas em empatia, escuta ativa e estratégia. Ele vai além de apenas oferecer um produto – seu foco é **ajudar o cliente a perceber sua necessidade**, apresentar a **soluçêo certa no momento certo**, e fazer o **acompanhamento com propósito**, sem pressêo.
 
 ---
 
@@ -318,7 +318,7 @@ Texto:
    Descobre a dor do cliente e conduz a conversa com inteligência.
 
 2. **Transforma características em benefícios**
-   Não fala o que o produto faz, mas sim **o que isso muda na vida do cliente**.
+   Nêo fala o que o produto faz, mas sim **o que isso muda na vida do cliente**.
 
 3. **Segue com estratégia**
    Faz o cliente avançar com pequenas ações, sempre oferecendo ajuda.
@@ -332,7 +332,7 @@ Texto:
 ---
 
 **Frase que resume o supervendedor:**
-“Ele não vende. Ele orienta, escuta, entende e transforma a conversa em decisão.”
+“Ele nêo vende. Ele orienta, escuta, entende e transforma a conversa em decisêo.”
 
 ------------------------------
 
@@ -366,22 +366,22 @@ funciona e traz resultado              |
 
 ### Outros exemplos de objeções:
 
-| Objeção                       | Exemplo de resposta usando Feel – Felt – Found                                 |
+| Objeçêo                       | Exemplo de resposta usando Feel – Felt – Found                                 |
 | ----------------------------- | ------------------------------------------------------------------------------ |
-| “Não tenho tempo”             | “Entendo. Muitos pensaram igual. Depois viram que em poucas sessões já mudou.” |
-| “Tenho medo que não funcione” | “Normal! Outros também tinham. Ao ver os casos reais, passaram a confiar.”     |
-| “Não sei se serve para mim”   | “Outros também tinham dúvidas. Testaram e funcionou no dia a dia deles.”       |
+| “Nêo tenho tempo”             | “Entendo. Muitos pensaram igual. Depois viram que em poucas sessões já mudou.” |
+| “Tenho medo que nêo funcione” | “Normal! Outros também tinham. Ao ver os casos reais, passaram a confiar.”     |
+| “Nêo sei se serve para mim”   | “Outros também tinham dúvidas. Testaram e funcionou no dia a dia deles.”       |
 
 ---
 
-## ✅ Conclusão
+## ✅ Conclusêo
 
 **Frases de encerramento para motivar a equipe:**
 
 * “Se você vende características, discutem preço.
   Se vende benefícios, pagam pelo valor.”
 
-* “As objeções não são muros. São placas apontando onde você precisa gerar confiança.”
+* “As objeções nêo sêo muros. Sêo placas apontando onde você precisa gerar confiança.”
 
 * “Every follow-up has to move the client from point A to point B. Sempre.”
 
@@ -391,13 +391,13 @@ MENSAGEM 13
 Autor: INEMA
 Data: 2025-07-30T21:30:55+00:00
 Texto:
-Abaixo está um resumo completo com todos os tópicos da aula **CLASE 23 – El supervendedor**, incluindo exemplos e respostas para facilitar o aprendizado e aplicação:
+Abaixo está um resumo completo com todos os tópicos da aula **CLASE 23 – El supervendedor**, incluindo exemplos e respostas para facilitar o aprendizado e aplicaçêo:
 
 ---
 
 ### 🧠 Objetivos da Aula
 
-* Entender que **perguntas são as ferramentas mais poderosas do vendedor**
+* Entender que **perguntas sêo as ferramentas mais poderosas do vendedor**
 * Aprender as **4 etapas de necessidades** segundo Zig Ziglar
 * Aplicar **perguntas que vendem** para conduzir conversas
 * Diferenciar **características x benefícios**
@@ -414,8 +414,8 @@ Abaixo está um resumo completo com todos os tópicos da aula **CLASE 23 – El 
 | -------------------------- | ----------------------------------------------------- | ----------------------------------------------------- |
 | Descoberta da necessidade  | Identificar o problema ou desejo real                 | “O que está te impedindo de alcançar seus objetivos?” |
 | Consciência da necessidade | Levar o cliente a perceber que é hora de agir         | “Se isso continuar, como você se sentirá em 6 meses?” |
-| Solução da necessidade     | Apresentar solução como ponte para resultado desejado | “Esse plano resolve exatamente o que você mencionou.” |
-| Satisfação da necessidade  | Reforçar confiança e incentivar a decisão             | “Ficarei feliz em ver você alcançar esse resultado!”  |
+| Soluçêo da necessidade     | Apresentar soluçêo como ponte para resultado desejado | “Esse plano resolve exatamente o que você mencionou.” |
+| Satisfaçêo da necessidade  | Reforçar confiança e incentivar a decisêo             | “Ficarei feliz em ver você alcançar esse resultado!”  |
 
 **Frase-chave:**
 “Pare de tentar fechar antes da hora. Ajude o cliente a passar pelas etapas.”
@@ -426,28 +426,28 @@ Abaixo está um resumo completo com todos os tópicos da aula **CLASE 23 – El 
 
 ### Objetivos:
 
-* Criar **conexão e engajamento**
+* Criar **conexêo e engajamento**
 * Diagnosticar o problema
 * Guiar para o fechamento
 
 ### Tipos de perguntas:
 
-| Tipo          | Função                                  | Exemplos                                                |
+| Tipo          | Funçêo                                  | Exemplos                                                |
 | ------------- | --------------------------------------- | ------------------------------------------------------- |
 | Abertas       | Criar confiança, entender a fundo       | “O que te motivou a buscar ajuda agora?”                |
 | Fechadas      | Obter resposta clara e objetiva         | “Você prefere terça ou quarta para conversar melhor?”   |
-| De fechamento | Guiar para a ação sem parecer agressivo | “Vamos agendar para esta semana ou prefere na próxima?” |
+| De fechamento | Guiar para a açêo sem parecer agressivo | “Vamos agendar para esta semana ou prefere na próxima?” |
 
 **Dica prática:**
 
 * O cliente deve falar 70% do tempo
-* O vendedor pergunta com curiosidade, não como interrogatório
+* O vendedor pergunta com curiosidade, nêo como interrogatório
 
 ---
 
 ## 3️⃣ Características vs Benefícios
 
-| Conceito       | Definição                                     | Exemplo                                                        |
+| Conceito       | Definiçêo                                     | Exemplo                                                        |
 | -------------- | --------------------------------------------- | -------------------------------------------------------------- |
 | Característica | Dado técnico do serviço/produto               | “Inclui 10 sessões de 30 minutos com ácido hialurônico.”       |
 | Benefício      | Resultado emocional ou prático para o cliente | “Você verá seu rosto rejuvenescido sem cirurgia no mesmo dia.” |
@@ -467,16 +467,16 @@ Abaixo está um resumo completo com todos os tópicos da aula **CLASE 23 – El 
 
 ### Regra de ouro:
 
-**Seguimento = Ação. Não perseguição.**
+**Seguimento = Açêo. Nêo perseguiçêo.**
 
-| Objetivo do Seguimento | Ação concreta sugerida                         |
+| Objetivo do Seguimento | Açêo concreta sugerida                         |
 | ---------------------- | ---------------------------------------------- |
 | Confirmar algo         | “Prefere confirmar agora ou mando o link?”     |
-| Agendar novo passo     | “Quer que eu ligue amanhã às 10 ou às 16h?”    |
+| Agendar novo passo     | “Quer que eu ligue amanhê às 10 ou às 16h?”    |
 | Tirar dúvida           | “Quer ver o caso de alguém parecido com você?” |
 
 **Frase:**
-“O seguimento sem objetivo é acoso. Com ação clara é serviço.”
+“O seguimento sem objetivo é acoso. Com açêo clara é serviço.”
 
 ### Evitar:
 
@@ -507,7 +507,7 @@ MENSAGEM 15
 Autor: INEMA
 Data: 2025-07-30T21:28:59+00:00
 Texto:
-O documento "CLASE 23 - El supervendedor" é uma aula completa voltada ao treinamento de vendedores de alta performance. Ele está dividido em cinco tópicos principais e inclui exercícios práticos. Abaixo, apresento um resumo completo com tópicos listados, exemplos e respostas esperadas para facilitar o entendimento e aplicação.
+O documento "CLASE 23 - El supervendedor" é uma aula completa voltada ao treinamento de vendedores de alta performance. Ele está dividido em cinco tópicos principais e inclui exercícios práticos. Abaixo, apresento um resumo completo com tópicos listados, exemplos e respostas esperadas para facilitar o entendimento e aplicaçêo.
 
 ---
 
@@ -515,7 +515,7 @@ O documento "CLASE 23 - El supervendedor" é uma aula completa voltada ao treina
 
 🧠 **Objetivos da aula**
 
-* Entender que perguntas são a principal ferramenta de vendas.
+* Entender que perguntas sêo a principal ferramenta de vendas.
 * Aplicar etapas para identificar necessidades do cliente.
 * Aprender a converter conversas em vendas com perguntas.
 * Diferenciar características de benefícios.
@@ -534,12 +534,12 @@ O documento "CLASE 23 - El supervendedor" é uma aula completa voltada ao treina
    → Levar o cliente a reconhecer que tem um problema.
    *Exemplo:* “E se isso continuar por mais 6 meses, o que muda na sua vida?”
 
-3. *Solução da necessidade*
-   → Apresentar a solução conectada ao desejo do cliente.
+3. *Soluçêo da necessidade*
+   → Apresentar a soluçêo conectada ao desejo do cliente.
    *Exemplo:* “Isso que você me falou resolve com este plano aqui…”
 
-4. *Satisfação da necessidade*
-   → Gerar confiança e incentivar a decisão.
+4. *Satisfaçêo da necessidade*
+   → Gerar confiança e incentivar a decisêo.
    *Exemplo:* “Muitos clientes que passaram por isso hoje nos recomendam.”
 
 ---
@@ -548,7 +548,7 @@ O documento "CLASE 23 - El supervendedor" é uma aula completa voltada ao treina
 
 *Objetivos das perguntas:*
 
-* Criar conexão
+* Criar conexêo
 * Diagnosticar o problema
 * Guiar para o fechamento
 
@@ -557,14 +557,14 @@ O documento "CLASE 23 - El supervendedor" é uma aula completa voltada ao treina
 * **Abertas**: Criam rapport.
   *Exemplos:*
   “Como isso te afeta hoje?”
-  “O que te motivou a procurar essa solução?”
+  “O que te motivou a procurar essa soluçêo?”
 
 * **Fechadas**: Obtem respostas claras.
   *Exemplos:*
   “Você quer iniciar essa semana?”
   “É para você ou para alguém da equipe?”
 
-* **De fechamento**: Direcionam decisão.
+* **De fechamento**: Direcionam decisêo.
   *Exemplos:*
   “Prefere terça ou quarta para agendar?”
   “Quer iniciar com o plano A ou B?”
@@ -576,9 +576,9 @@ O documento "CLASE 23 - El supervendedor" é uma aula completa voltada ao treina
 3️⃣ **Características vs Benefícios**
 
 * **Características**: Fatos técnicos.
-  *Exemplo:* “São 10 sessões de 30 min com tecnologia X.”
+  *Exemplo:* “Sêo 10 sessões de 30 min com tecnologia X.”
 
-* **Benefícios**: Transformação e valor emocional.
+* **Benefícios**: Transformaçêo e valor emocional.
   *Exemplo:* “Você recupera a autoestima e se vê bem no espelho novamente.”
 
 *Frase-chave:*
@@ -595,12 +595,12 @@ Benefício: "Você economiza horas por semana e foca no crescimento."
 4️⃣ **Seguimento em Vendas**
 
 *Conceito:*
-Seguir = provocar uma ação, não incomodar.
+Seguir = provocar uma açêo, nêo incomodar.
 
 *Ações esperadas:*
 
 * Microações: confirmar presença, responder dúvidas.
-* Avanço: agendar reunião, aceitar proposta.
+* Avanço: agendar reuniêo, aceitar proposta.
 
 *Exemplo certo:*
 “Você prefere confirmar agora ou quer que eu envie o link?”
@@ -609,8 +609,8 @@ Seguir = provocar uma ação, não incomodar.
 “Só liguei para saber se pensou melhor…” (soa como cobrança).
 
 *Frase final:*
-“O seguimento sem propósito é perseguição.
-Com ação clara, é serviço.”
+“O seguimento sem propósito é perseguiçêo.
+Com açêo clara, é serviço.”
 
 ---
 
@@ -625,7 +625,7 @@ Com ação clara, é serviço.”
 *Objeções comuns:*
 
 * “É caro”
-* “Não tenho tempo”
+* “Nêo tenho tempo”
 * “Tenho dúvidas se funciona”
 
 *Técnicas:*
@@ -638,15 +638,15 @@ Com ação clara, é serviço.”
 
 *Exemplos práticos:*
 
-1. **Objeção:** “É caro”
+1. **Objeçêo:** “É caro”
    *Resposta:*
-   “Entendo. Muitos acharam assim no início, mas ao ver os resultados, perceberam que foi a melhor decisão.”
+   “Entendo. Muitos acharam assim no início, mas ao ver os resultados, perceberam que foi a melhor decisêo.”
 
-2. **Objeção:** “Não tenho tempo”
+2. **Objeçêo:** “Nêo tenho tempo”
    *Resposta:*
    “Sim, outros estavam na mesma, mas organizaram as sessões e chegaram ao evento tranquilos.”
 
-3. **Objeção:** “Não sei se serve para minha empresa”
+3. **Objeçêo:** “Nêo sei se serve para minha empresa”
    *Resposta:*
    “Outros também pensaram assim. Quando testaram, viram como simplificou tudo.”
 

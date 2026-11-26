@@ -13,36 +13,36 @@ MENSAGEM 1
 Autor: INEMA
 Data: 2025-06-22T06:27:32+00:00
 Texto:
-Aqui estão os **principais hacks práticos** extraídos da masterclass para aplicar imediatamente em seu negócio, seja você vendendo serviços, cursos ou produtos digitais:
+Aqui estêo os **principais hacks práticos** extraídos da masterclass para aplicar imediatamente em seu negócio, seja você vendendo serviços, cursos ou produtos digitais:
 
 ---
 
-### HACKS DE PRECIFICAÇÃO E VENDA HIGH TICKET
+### HACKS DE PRECIFICAÇêO E VENDA HIGH TICKET
 
 1. **Ancoragem Inteligente de Preço**
 
    * Sempre apresente uma oferta *muito mais cara* antes da sua oferta principal.
-   * Exemplo: antes de vender algo por R\$ 297, mostre uma opção de R\$ 9.997 (mesmo que poucos comprem).
+   * Exemplo: antes de vender algo por R\$ 297, mostre uma opçêo de R\$ 9.997 (mesmo que poucos comprem).
    * Resultado: sua oferta parecerá uma oportunidade imperdível.
 
-2. **Use as 4 Perguntas de Precificação com Clientes**
+2. **Use as 4 Perguntas de Precificaçêo com Clientes**
 
    * Qual preço faria você desistir da compra?
    * Qual preço seria justo, mas caro?
    * Qual seria um ótimo custo-benefício?
-   * Qual preço é tão baixo que parece suspeito?
+   * Qual preço é têo baixo que parece suspeito?
    * Ferramenta: use Google Forms com sua base atual.
 
 3. **Crie uma Oferta Super Premium (mesmo que poucos comprem)**
 
-   * Exemplo: se você vende algo por R\$ 500, crie uma versão por R\$ 50.000 com acesso exclusivo.
-   * Isso melhora a percepção da sua marca e pode gerar vendas inesperadas de alto valor.
+   * Exemplo: se você vende algo por R\$ 500, crie uma versêo por R\$ 50.000 com acesso exclusivo.
+   * Isso melhora a percepçêo da sua marca e pode gerar vendas inesperadas de alto valor.
 
 4. **Venda com Escada de Valor**
 
    * Ex: R\$ 47 (ebook) → R\$ 497 (curso) → R\$ 5.000 (mentoria) → R\$ 50.000 (consultoria pessoal).
 
-5. **Validação Privada de Preços**
+5. **Validaçêo Privada de Preços**
 
    * Teste novos preços por DMs, ligações ou e-mails antes de alterar o valor publicamente.
    * Evita críticas e permite refinar sua oferta com segurança.
@@ -58,7 +58,7 @@ Aqui estão os **principais hacks práticos** extraídos da masterclass para apl
 
    * Mesmo que hoje você venda por R\$ 97, diga:
 
-     * “Já vendi essa solução por R\$ 10.000 em mentorias, e agora está acessível por menos de 1% desse valor.”
+     * “Já vendi essa soluçêo por R\$ 10.000 em mentorias, e agora está acessível por menos de 1% desse valor.”
 
 ---
 
@@ -79,7 +79,7 @@ Aqui estão os **principais hacks práticos** extraídos da masterclass para apl
 
    * Faça 10 chamadas vendendo a R\$ 97.
    * Depois, mais 10 chamadas a R\$ 197.
-   * Compare conversão e receita total.
+   * Compare conversêo e receita total.
    * Exemplo: 5 vendas x R\$ 97 = R\$ 485 vs. 3 vendas x R\$ 197 = R\$ 591 → mais lucro com menos clientes.
 
 4. **Mais valor = Menos volume**
@@ -88,19 +88,19 @@ Aqui estão os **principais hacks práticos** extraídos da masterclass para apl
 
 5. **Construa Autoridade com Conteúdo de Bastidores**
 
-   * Mostre: "Essa é a automação que clientes pagaram R\$ 10 mil para eu fazer"
+   * Mostre: "Essa é a automaçêo que clientes pagaram R\$ 10 mil para eu fazer"
    * Isso ativa autoridade + desejo → vende mesmo sem tentar.
 
 6. **Consistência com Feedback**
 
    * Publique 100 vezes, mas melhore a cada 10.
-   * Se seu conteúdo de hoje não te deixa com vergonha daqui a 3 meses, você não está evoluindo o suficiente.
+   * Se seu conteúdo de hoje nêo te deixa com vergonha daqui a 3 meses, você nêo está evoluindo o suficiente.
 
 ---
 
-### Hack Final: **"E se fosse R\$ 1 milhão?"**
+### Hack Final: **"E se fosse R\$ 1 milhêo?"**
 
-* Pergunte-se: *Se alguém me pagasse R\$ 1 milhão hoje, o que eu entregaria?*
+* Pergunte-se: *Se alguém me pagasse R\$ 1 milhêo hoje, o que eu entregaria?*
 * Liste tudo o que faria por esse valor.
 * Reduza para o que é viável e transforme numa oferta real high ticket.
 
@@ -120,11 +120,11 @@ MENSAGEM 3
 Autor: INEMA
 Data: 2025-06-22T06:27:11+00:00
 Texto:
-**Resumo Completo: Masterclass sobre Vendas High Ticket, Precificação e Crescimento Orgânico com Haru**
+**Resumo Completo: Masterclass sobre Vendas High Ticket, Precificaçêo e Crescimento Orgânico com Haru**
 
 ### Tema Central:
 
-Haru compartilha suas estratégias de precificação e vendas high ticket, usando como base a *Teoria das Restrições*, ancoragem de preço e um modelo prático de crescimento orgânico (RAA: *Research, Action, Analysis*). Ele apresenta experiências próprias e estudos de caso, mostrando como vender produtos/serviços caros pode gerar mais lucro e comprometimento do cliente, mesmo com menos volume.
+Haru compartilha suas estratégias de precificaçêo e vendas high ticket, usando como base a *Teoria das Restrições*, ancoragem de preço e um modelo prático de crescimento orgânico (RAA: *Research, Action, Analysis*). Ele apresenta experiências próprias e estudos de caso, mostrando como vender produtos/serviços caros pode gerar mais lucro e comprometimento do cliente, mesmo com menos volume.
 
 ---
 
@@ -133,24 +133,24 @@ Haru compartilha suas estratégias de precificação e vendas high ticket, usand
 Existem quatro principais restrições que impedem o crescimento:
 
 * Tráfego
-* Conversão
+* Conversêo
 * Preço
-* Retenção
+* Retençêo
 
 **Exemplo:** Muitas vezes, o maior gargalo está no preço errado. Ajustá-lo pode acelerar o crescimento.
 
 ---
 
-### 2. **Precificação correta e perguntas para clientes:**
+### 2. **Precificaçêo correta e perguntas para clientes:**
 
 Para saber o valor ideal de um produto, pergunte aos clientes:
 
 * Qual preço te faria desistir da compra?
 * Qual preço você pagaria, mas com dor?
 * Qual seria um ótimo valor?
-* Qual seria tão barato que pareceria de baixa qualidade?
+* Qual seria têo barato que pareceria de baixa qualidade?
 
-**Exemplo:** Evelyn vendia por \$8, aumentou para \$49 e teve a *mesma taxa de conversão*, multiplicando a receita por 6.
+**Exemplo:** Evelyn vendia por \$8, aumentou para \$49 e teve a *mesma taxa de conversêo*, multiplicando a receita por 6.
 
 ---
 
@@ -179,7 +179,7 @@ Quanto mais caro, mais acesso e entrega personalizada o cliente deve ter.
 ### 5. **Vantagens do High Ticket**
 
 * Clientes mais comprometidos e qualificados
-* Melhor percepção de valor
+* Melhor percepçêo de valor
 * É mais fácil entregar mais valor a poucos do que pouco valor a muitos
 * Você pode usar o high ticket como marketing para ofertas mais baratas
 
@@ -189,7 +189,7 @@ Quanto mais caro, mais acesso e entrega personalizada o cliente deve ter.
 
 Ofereça múltiplos níveis:
 
-* Ex: \$1.000/mês (automação)
+* Ex: \$1.000/mês (automaçêo)
 * \$34.000/ano (com site e social media)
 * \$100.000/ano (acesso direto, WhatsApp pessoal, suporte total)
 
@@ -208,7 +208,7 @@ Ofereça múltiplos níveis:
 ### 8. **Crescimento Orgânico com a Fórmula RAA (Research, Action, Analysis)**
 
 **1. Pesquisa:** veja o que funciona no seu nicho (formato, linguagem, estrutura)
-**2. Ação:** poste centenas de vezes; consistência > perfeição
+**2. Açêo:** poste centenas de vezes; consistência > perfeiçêo
 **3. Análise:** veja o que funcionou e melhore continuamente
 
 **Exemplo:** Haru fez 933 posts no Twitter; viralizou com alguns, e outros falharam. A chave é consistência + análise.
@@ -218,15 +218,15 @@ Ofereça múltiplos níveis:
 ### 9. **Adapte para seu país, mas aproveite tendências globais**
 
 * Copie o que funciona em mercados como EUA e adapte para seu idioma/mercado local
-* Muitas vezes seu país ainda não tem aquilo e você pode sair na frente
+* Muitas vezes seu país ainda nêo tem aquilo e você pode sair na frente
 
 ---
 
-### Conclusão:
+### Conclusêo:
 
-* Não tenha medo de cobrar mais: preço é percepção.
-* High ticket não é para todos, mas é uma alavanca poderosa.
-* O único risco é alguém dizer “não”, e você ainda pode vender a oferta mais barata.
+* Nêo tenha medo de cobrar mais: preço é percepçêo.
+* High ticket nêo é para todos, mas é uma alavanca poderosa.
+* O único risco é alguém dizer “nêo”, e você ainda pode vender a oferta mais barata.
 * Crescimento é consistência + escuta do mercado.
 
 ---

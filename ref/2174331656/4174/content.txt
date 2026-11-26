@@ -23,14 +23,14 @@ Data: 2025-09-14T15:38:10+00:00
 Texto:
 ### Hacks de Venda de Agentes de IA
 
-1. **Venda o destino, não o avião**
+1. **Venda o destino, nêo o aviêo**
 
-   * Cliente não compra o agente, compra o resultado.
+   * Cliente nêo compra o agente, compra o resultado.
    * Exemplo: “Você nunca mais vai perder leads porque o sistema segue todos automaticamente.”
 
 2. **Traduza IA em linguagem de negócio**
 
-   * Sempre conecte sua solução a:
+   * Sempre conecte sua soluçêo a:
 
      * Tempo economizado
      * Dinheiro poupado ou ganho
@@ -44,28 +44,28 @@ Texto:
 4. **Diagnóstico como diferencial**
 
    * Primeira call: só escute.
-   * Segunda call: leve um mini-audit/roadmap mostrando exatamente os pontos de dor + solução.
+   * Segunda call: leve um mini-audit/roadmap mostrando exatamente os pontos de dor + soluçêo.
    * Isso gera confiança imediata.
 
-5. **Nicho inteligente, não estreito demais**
+5. **Nicho inteligente, nêo estreito demais**
 
-   * Não escolha “barbearias”, escolha “beleza e estética”.
+   * Nêo escolha “barbearias”, escolha “beleza e estética”.
    * Soluções replicáveis em 70% e customizáveis em 30%.
 
-6. **Venda como parceiro, não fornecedor**
+6. **Venda como parceiro, nêo fornecedor**
 
    * Ofereça jornada de longo prazo para tornar a empresa “AI-first”.
-   * Modele preços criativos: taxa fixa + participação no resultado (ex.: % em leads gerados).
+   * Modele preços criativos: taxa fixa + participaçêo no resultado (ex.: % em leads gerados).
 
 7. **Prove valor rápido (quick win)**
 
-   * Entregue uma automação simples já no início.
+   * Entregue uma automaçêo simples já no início.
    * Mostra impacto imediato → abre portas para projetos maiores.
 
 8. **Crie efeito flywheel**
 
    * Cada cliente satisfeito → estudo de caso + depoimento → novo cliente.
-   * Não espere: peça o depoimento assim que entregar resultados mensuráveis.
+   * Nêo espere: peça o depoimento assim que entregar resultados mensuráveis.
 
 ------------------------------
 
@@ -159,22 +159,22 @@ Texto:
 1. **Foco errado: o que vs. como**
 
    * Muitos vendem o "workflow" em si (número de nós, modelo usado).
-   * O cliente não se importa com isso — ele quer o **resultado**.
-   * Exemplo: vender o fim do problema (postagens no LinkedIn feitas automaticamente), não o agente.
+   * O cliente nêo se importa com isso — ele quer o **resultado**.
+   * Exemplo: vender o fim do problema (postagens no LinkedIn feitas automaticamente), nêo o agente.
 
 2. **Ninguém se importa com IA em si**
 
-   * Empresários não ligam para a tecnologia, mas sim para três coisas:
+   * Empresários nêo ligam para a tecnologia, mas sim para três coisas:
 
      * **Tempo**: horas devolvidas.
      * **Dinheiro**: custos reduzidos ou receita extra.
      * **Foco**: eliminar tarefas de baixo valor.
-   * Se não conecta com um desses pontos, não vende.
+   * Se nêo conecta com um desses pontos, nêo vende.
 
-3. **Valor é resultado, não tempo gasto**
+3. **Valor é resultado, nêo tempo gasto**
 
-   * Clientes não pagam pelas horas trabalhadas.
-   * Pagam pelo **alívio da dor** e **solução entregue**.
+   * Clientes nêo pagam pelas horas trabalhadas.
+   * Pagam pelo **alívio da dor** e **soluçêo entregue**.
    * Mesmo que leve 2h para montar, se gera economia de 20h/mês, é altamente valioso.
 
 4. **Falta de nicho**
@@ -187,22 +187,22 @@ Texto:
 
    * Muitos prometem demais ou entregam pouco → mercado desconfiado.
    * Oportunidade: **vender diferente**, entregando consistência e parceria de longo prazo.
-   * Empresas não querem só um agente, querem ajuda em uma **transformação de anos**.
+   * Empresas nêo querem só um agente, querem ajuda em uma **transformaçêo de anos**.
    * Pensar também em **modelos criativos de preço** (taxa + rev share, ROI baseado em horas salvas).
 
 ---
 
 ### Como realmente vender agentes de IA
 
-* **Não vende IA, vende solução**
+* **Nêo vende IA, vende soluçêo**
 
   * Templates gratuitos existem em todo lugar.
-  * O diferencial é você **diagnosticar a dor** e **prescrever a solução**, como um médico.
+  * O diferencial é você **diagnosticar a dor** e **prescrever a soluçêo**, como um médico.
 
 * **Deixar o cliente perceber a dor**
 
   * Amplificar custo do problema em tempo, dinheiro e oportunidades perdidas.
-  * Depois mostrar como sua solução resolve isso.
+  * Depois mostrar como sua soluçêo resolve isso.
 
 * **Provar ROI**
 
@@ -214,7 +214,7 @@ Texto:
 
   * 1ª call: entender dores.
   * 2ª call: trazer mini-audit/roadmap com proposta personalizada.
-  * Gera confiança, mostra que você **escutou** e não está oferecendo algo genérico.
+  * Gera confiança, mostra que você **escutou** e nêo está oferecendo algo genérico.
 
 * **Flywheel de crescimento**
 
@@ -225,7 +225,7 @@ Texto:
 
 ### Recado final do autor
 
-* O problema não é ser iniciante.
+* O problema nêo é ser iniciante.
 * O erro está em **como você vende**.
 * Ajustando foco (resultado), narrativa (tempo, dinheiro, foco), modelo (nicho e ROI), você se diferencia e cresce rápido.
 

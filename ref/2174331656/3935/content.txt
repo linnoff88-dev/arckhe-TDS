@@ -29,7 +29,7 @@ MENSAGEM 3
 Autor: INEMA
 Data: 2025-08-25T05:16:22+00:00
 Texto:
-**evolução profissional recomendada** para quem quer vender workflows de IA sem se perder no modelo de agência. A sequência é assim:
+**evoluçêo profissional recomendada** para quem quer vender workflows de IA sem se perder no modelo de agência. A sequência é assim:
 
 ---
 
@@ -50,12 +50,12 @@ Exemplo: criar um bot no WhatsApp para responder dúvidas básicas de um e-comme
 ## 2. Consultor de IA
 
 * Segunda etapa, após já ter cases e experiência.
-* Aqui você **não vende mais tarefas**, mas sim **estratégia + solução**.
-* O cliente pede sua visão de especialista: você ajuda a diagnosticar o problema e desenhar a solução de IA.
-* Você pode cobrar bem mais (de US\$ 10k para cima) porque não é só “automatização”, mas sim **impacto no negócio**.
-* Pode fechar contratos de longo prazo, como **retainers mensais, acompanhamento estratégico ou participação em receita**.
+* Aqui você **nêo vende mais tarefas**, mas sim **estratégia + soluçêo**.
+* O cliente pede sua visêo de especialista: você ajuda a diagnosticar o problema e desenhar a soluçêo de IA.
+* Você pode cobrar bem mais (de US\$ 10k para cima) porque nêo é só “automatizaçêo”, mas sim **impacto no negócio**.
+* Pode fechar contratos de longo prazo, como **retainers mensais, acompanhamento estratégico ou participaçêo em receita**.
 
-Exemplo: em vez de vender “um chatbot”, vender “um sistema completo de qualificação de leads que reduz o tempo da equipe de vendas e aumenta taxa de conversão”.
+Exemplo: em vez de vender “um chatbot”, vender “um sistema completo de qualificaçêo de leads que reduz o tempo da equipe de vendas e aumenta taxa de conversêo”.
 
 ---
 
@@ -72,7 +72,7 @@ Exemplo: estruturar uma equipe para atender várias empresas de médio porte em 
 Resumindo:
 Freelancer → Consultor → (talvez) Agência
 
-Quer que eu monte uma **linha do tempo visual com as habilidades e valores médios cobrados em cada fase** (freelancer, consultor, agência), para você enxergar a progressão de forma mais clara e prática?
+Quer que eu monte uma **linha do tempo visual com as habilidades e valores médios cobrados em cada fase** (freelancer, consultor, agência), para você enxergar a progressêo de forma mais clara e prática?
 
 ------------------------------
 
@@ -92,11 +92,11 @@ Texto:
 
 ## 1. Posicionamento
 
-* Nunca diga “faço qualquer automação” → soa genérico.
+* Nunca diga “faço qualquer automaçêo” → soa genérico.
   Hack: escolha 1 dor específica de 1 nicho e repita isso em todo seu discurso.
   Exemplo: “Eu ajudo e-commerces a reduzir em 70% o tempo de atendimento no WhatsApp”.
 
-* Venda resultado, não tecnologia.
+* Venda resultado, nêo tecnologia.
   Hack: fale em **tempo e dinheiro** (horas poupadas, custo evitado, aumento de receita), nunca em “nós usamos GPT/n8n”.
 
 ---
@@ -106,7 +106,7 @@ Texto:
 * Demonstre rápido com **Loom de 2 minutos**.
   Hack: antes/depois direto, sem detalhes técnicos → o cliente só precisa ver o impacto.
 
-* Se não tem cliente ainda, crie um **case fictício realista**.
+* Se nêo tem cliente ainda, crie um **case fictício realista**.
   Hack: use dados médios de mercado (ex.: 4h/dia → 88h/mês) para simular ROI.
 
 ---
@@ -120,8 +120,8 @@ Texto:
 * Estruture o contato em **3 linhas**:
 
   1. dor atual,
-  2. solução com prova,
-  3. chamada de ação curta (“Quer ver o vídeo de 2 minutos?”).
+  2. soluçêo com prova,
+  3. chamada de açêo curta (“Quer ver o vídeo de 2 minutos?”).
 
 ---
 
@@ -142,7 +142,7 @@ Texto:
   Exemplo: empresa perde R\$ 24k/ano em tempo → cobre R\$ 2k para entregar o fluxo.
 
 * Diga “teste de 7 dias com métrica definida”.
-  Hack: reduz risco percebido e acelera sim ou não.
+  Hack: reduz risco percebido e acelera sim ou nêo.
 
 ---
 
@@ -152,15 +152,15 @@ Texto:
   Hack: transforme cada entrega em case de 1 página → vira arma de vendas.
 
 * Peça depoimento com 3 frases:
-  Problema → Resultado → Recomendação.
+  Problema → Resultado → Recomendaçêo.
 
 ---
 
-## 7. Evolução para consultoria
+## 7. Evoluçêo para consultoria
 
-* Hack: mude o discurso de “vou fazer X automação” para “vou desenhar sua estratégia de IA”.
-* Hack: cobre por resultado/roadmap, não por hora de trabalho.
-* Hack: contratos de consultoria permitem **retenção mensal** (recorrência).
+* Hack: mude o discurso de “vou fazer X automaçêo” para “vou desenhar sua estratégia de IA”.
+* Hack: cobre por resultado/roadmap, nêo por hora de trabalho.
+* Hack: contratos de consultoria permitem **retençêo mensal** (recorrência).
 
 ---
 
@@ -174,7 +174,7 @@ Texto:
 
 ---
 
-## 9. Precificação ninja
+## 9. Precificaçêo ninja
 
 * Hack 1: nunca cobre fixo sem antes medir “horas economizadas”.
 * Hack 2: precifique por ROI (2–6× economia mensal projetada).
@@ -184,9 +184,9 @@ Texto:
 
 ## 10. Diferencial competitivo
 
-* Hack: ofereça **estratégia + execução** no mesmo pacote.
+* Hack: ofereça **estratégia + execuçêo** no mesmo pacote.
 * Hack: simplifique o processo para o cliente (“me dê acesso ao WhatsApp + planilha e em 7 dias você tem resultado”).
-* Hack: clientes compram **tranquilidade**, não só automação.
+* Hack: clientes compram **tranquilidade**, nêo só automaçêo.
 
 ------------------------------
 
@@ -250,7 +250,7 @@ Fallback humano claro.
 Perguntas e respostas
 
 * P: Preciso de WhatsApp oficial?
-  R: para produção, sim. Para POC, pode simular ou usar um provedor sandbox.
+  R: para produçêo, sim. Para POC, pode simular ou usar um provedor sandbox.
 
 ## 8) Meça antes/depois e gere o case
 
@@ -268,8 +268,8 @@ Fórmula de valor
 
 Perguntas e respostas
 
-* P: E se a meta não bater?
-  R: ajuste 1 iteração sem custo ou devolução parcial definida na proposta.
+* P: E se a meta nêo bater?
+  R: ajuste 1 iteraçêo sem custo ou devoluçêo parcial definida na proposta.
 
 ## 9) Capture depoimentos e empacote a oferta
 
@@ -277,7 +277,7 @@ Objetivo: transformar o MVP em prova social e produto.
 
 Como fazer
 
-* Depoimento de 3 frases: problema → resultado → recomendação.
+* Depoimento de 3 frases: problema → resultado → recomendaçêo.
 * Case de 1 página com gráficos de antes/depois.
 * Página simples com oferta focada no resultado (tempo/dinheiro).
 
@@ -288,13 +288,13 @@ Objetivo: sair de “projeto” para “sistema”.
 Ofertas de consultoria
 
 * Diagnóstico e roteiro de IA de 2–4 semanas.
-* Roadmap trimestral com OKRs de automação.
+* Roadmap trimestral com OKRs de automaçêo.
 * Retainer mensal de melhoria contínua e monitoramento.
 
 Exemplos de pacotes
 
 * Diagnóstico: R\$ 5k–15k.
-* Implementação por sprints: R\$ 8k–30k/mês.
+* Implementaçêo por sprints: R\$ 8k–30k/mês.
 * Retainer: R\$ 2k–10k/mês conforme SLAs.
 
 Perguntas e respostas
@@ -309,7 +309,7 @@ Perguntas e respostas
 ## Roteiro de Loom de 2 minutos
 
 1. Contexto: em 20s, descreva a tarefa repetitiva e o custo.
-2. Demonstração: mostre o fluxo resolvendo 1–2 casos reais.
+2. Demonstraçêo: mostre o fluxo resolvendo 1–2 casos reais.
 3. Impacto: horas e reais economizados/mês.
 4. Fechamento: meta da POC e chamada para próxima etapa.
 
@@ -325,7 +325,7 @@ Perguntas e respostas
 
 ```Objetivo: reduzir X horas/semana no [processo].
 Escopo MVP: [canais], [3 intenções], [handoff humano].
-Meta: ≥[percentual]% auto-resolução em 7 dias.
+Meta: ≥[percentual]% auto-resoluçêo em 7 dias.
 Métricas: antes/depois em planilha compartilhada.
 Prazo: 7 dias corridos a partir do acesso.
 Preço: R$ [valor] (50% início, 50% entrega).
@@ -334,9 +334,9 @@ Mudanças fora do escopo: R$ [hora]/h.```
 ## Tabela de ideias por nicho
 
 * E-commerce: WhatsApp/Email de status, trocas/devoluções, FAQ.
-* Clínicas: pré-triagem, lembrete de consulta, confirmação automática.
-* Imobiliárias: qualificação de leads, agendamento de visitas, perguntas sobre imóveis.
-* Escolas/cursos: dúvidas recorrentes, emissão de 2ª via, matrícula.
+* Clínicas: pré-triagem, lembrete de consulta, confirmaçêo automática.
+* Imobiliárias: qualificaçêo de leads, agendamento de visitas, perguntas sobre imóveis.
+* Escolas/cursos: dúvidas recorrentes, emissêo de 2ª via, matrícula.
 * Academias: planos, horário de pico, follow-up de leads.
 
 Exemplo e resposta
@@ -352,7 +352,7 @@ Exemplo e resposta
 
 ---
 
-# Plano de execução em 10 dias
+# Plano de execuçêo em 10 dias
 
 Dia 1: escolher nicho e dor; escrever meta de 7 dias.
 Dia 2: gravar Loom de 2 min.
@@ -368,8 +368,8 @@ Dia 10: publicar oferta e repetir.
 
 # Perguntas comuns e respostas curtas
 
-* E se não tivermos dados?
-  Meça por 3 dias a linha de base e só então ative o MVP.
+* E se nêo tivermos dados?
+  Meça por 3 dias a linha de base e só entêo ative o MVP.
 
 * Dá para integrar ao nosso CRM?
   Sim, começamos via CSV/planilha; se mantiver resultado, integramos API.
@@ -406,7 +406,7 @@ Exemplo
 
 Perguntas e respostas
 
-* P: E se eu não souber o nicho?
+* P: E se eu nêo souber o nicho?
   R: Comece pelo que você já usa no dia a dia (lojas, clínicas, cursos). Priorize onde você tem acesso a 1–2 donos para validar.
 
 ## 2) Projete um micro-resultado de 1 semana
@@ -436,18 +436,18 @@ Perguntas e respostas
 
 ## 3) Crie um demo rápido antes/depois
 
-Objetivo: mostrar destino, não o carro.
+Objetivo: mostrar destino, nêo o carro.
 
 Como fazer
 
 * Grave um Loom de 2 minutos:
   30s problema atual → 60s seu fluxo funcionando → 30s impacto em números.
-* Use dados fictícios plausíveis se ainda não tiver cliente.
+* Use dados fictícios plausíveis se ainda nêo tiver cliente.
 
 Roteiro pronto (resumo)
 
 * Antes: 5 h/semana respondendo status.
-* Depois: bot qualifica intenção, responde status e só passa exceções.
+* Depois: bot qualifica intençêo, responde status e só passa exceções.
 * Impacto: −20 h/mês, −R\$ 600/mês, melhora do SLA de 8 h para 2 min.
 
 Perguntas e respostas
@@ -471,13 +471,13 @@ Proponho:
 • POC de 7 dias
 • Meta: resolver ≥60% das perguntas repetidas
 • Investimento único: R$ 2.000
-Se não bater a meta, ajusto sem custo ou devolvo.
+Se nêo bater a meta, ajusto sem custo ou devolvo.
 
 Quer ver um vídeo de 2 minutos?```
 
 Perguntas e respostas
 
-* P: E se não responderem?
+* P: E se nêo responderem?
   R: reenvie com um resumo do Loom e um número: “mostro como economizar R\$ 2.400/ano”.
 
 ## 5) Conduza a call de descoberta
@@ -494,7 +494,7 @@ Perguntas essenciais
 
 Sinais verdes
 
-* Fala em investimento, não milagre.
+* Fala em investimento, nêo milagre.
 * Tem 1 dono do processo.
 * Topa métricas antes/depois.
 
@@ -520,7 +520,7 @@ Exemplo de meta
 
 Condições sugeridas
 
-* 50% na aprovação, 50% na entrega do MVP.
+* 50% na aprovaçêo, 50% na entrega do MVP.
 * Alterações fora do escopo por hora adicional.
 
 ## 7) Entrega técnica mínima viável
@@ -558,16 +558,16 @@ Data: 2025-08-25T05:02:32+00:00
 Texto:
 Aqui está um resumo estruturado:
 
-### 1. Por que não começar com uma agência
+### 1. Por que nêo começar com uma agência
 
 * Iniciar uma agência de IA sem experiência é uma armadilha: margens baixas, excesso de funções (vendas, escopo, entrega) e clientes difíceis.
-* Problemas de precificação, atrasos e reputação prejudicada.
-* Agências exigem lidar com múltiplos clientes e equipes — algo insustentável para quem ainda não domina o processo.
+* Problemas de precificaçêo, atrasos e reputaçêo prejudicada.
+* Agências exigem lidar com múltiplos clientes e equipes — algo insustentável para quem ainda nêo domina o processo.
 
 ### 2. O caminho recomendado
 
 * Começar como freelancer: entregar projetos sozinho, aprender na prática e construir provas de resultado.
-* Evoluir para consultor: vender estratégia e soluções personalizadas, não apenas tarefas.
+* Evoluir para consultor: vender estratégia e soluções personalizadas, nêo apenas tarefas.
 * Só depois, se quiser, montar uma equipe ou agência.
 
 ### 3. Etapas práticas para vender seus primeiros workflows
@@ -576,25 +576,25 @@ Aqui está um resumo estruturado:
 2. Criar um demo ou estudo de caso simples (ex.: Loom de 2 minutos mostrando antes/depois).
 3. Fazer outreach com uma oferta irrecusável, sempre traduzindo para tempo e dinheiro.
 
-   * Exemplo: “Essa tarefa te toma 5h/semana (\$500). Eu entrego uma automação que te economiza \$24k por ano, cobrando só \$2k.”
-4. Documentar e medir métricas antes e depois da automação para comprovar ROI e gerar novos cases.
+   * Exemplo: “Essa tarefa te toma 5h/semana (\$500). Eu entrego uma automaçêo que te economiza \$24k por ano, cobrando só \$2k.”
+4. Documentar e medir métricas antes e depois da automaçêo para comprovar ROI e gerar novos cases.
 
-### 4. Transição para consultoria
+### 4. Transiçêo para consultoria
 
 * Com 3 a 5 projetos entregues, já é possível cobrar mais caro e se posicionar como consultor.
-* O consultor não só executa, mas guia empresas na estratégia de IA.
-* Isso permite cobrar por resultado e não por tarefa, fechar contratos maiores (acima de \$10k) e até obter retenções mensais.
+* O consultor nêo só executa, mas guia empresas na estratégia de IA.
+* Isso permite cobrar por resultado e nêo por tarefa, fechar contratos maiores (acima de \$10k) e até obter retenções mensais.
 
 ### 5. Oportunidade de mercado
 
-* Grandes consultorias faturam bilhões com estratégia de IA, mas pequenas e médias empresas não podem pagar.
+* Grandes consultorias faturam bilhões com estratégia de IA, mas pequenas e médias empresas nêo podem pagar.
 * Isso abre espaço para consultores independentes com preços mais acessíveis.
 * O modelo é sustentável, gera credibilidade e permite crescimento gradual sem se queimar.
 
 ### 6. Mensagem final
 
-* Não pule etapas.
-* Comece pequeno, valide com freelancing, depois escale para consultoria e só então pense em agência.
+* Nêo pule etapas.
+* Comece pequeno, valide com freelancing, depois escale para consultoria e só entêo pense em agência.
 * Foque em resolver problemas reais e gerar ROI.
 
 ------------------------------
@@ -621,9 +621,9 @@ Data: 2025-08-25T05:01:36+00:00
 Texto:
 Como Vender Workflows de IA (Sem Precisar Criar uma Agência)
 
-Vou mostrar como vender workflows de IA sem precisar abrir uma agência. A maioria das pessoas acha que precisa começar uma agência para ganhar dinheiro com IA, mas isso simplesmente não é verdade. Eu sei disso porque já fiz isso na prática.
+Vou mostrar como vender workflows de IA sem precisar abrir uma agência. A maioria das pessoas acha que precisa começar uma agência para ganhar dinheiro com IA, mas isso simplesmente nêo é verdade. Eu sei disso porque já fiz isso na prática.
 
-Então, hoje vou compartilhar meu guia passo a passo de como vender workflows de IA sem precisar criar uma agência. Aproveite!
+Entêo, hoje vou compartilhar meu guia passo a passo de como vender workflows de IA sem precisar criar uma agência. Aproveite!
 
 ------------------------------
 
@@ -639,7 +639,7 @@ MENSAGEM 21
 Autor: INEMA
 Data: 2025-08-25T05:00:22+00:00
 Texto:
-Não Crie uma Agencia de IA
+Nêo Crie uma Agencia de IA
 
 ------------------------------
 

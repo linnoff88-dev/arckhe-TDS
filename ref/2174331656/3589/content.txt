@@ -13,7 +13,7 @@ MENSAGEM 1
 Autor: INEMA
 Data: 2025-06-22T09:18:03+00:00
 Texto:
-Aqui estão **os principais hacks** extraídos da masterclass de Evelyn para **crescimento e escala de memberships de baixo custo**, com exemplos práticos:
+Aqui estêo **os principais hacks** extraídos da masterclass de Evelyn para **crescimento e escala de memberships de baixo custo**, com exemplos práticos:
 
 ---
 
@@ -23,7 +23,7 @@ Aqui estão **os principais hacks** extraídos da masterclass de Evelyn para **c
 
 **Exemplo:** Grave um vídeo no Loom, transcreva, envie para Claude com o prompt:
 
-> "Transforme essa transcrição em um checklist prático com título atrativo, etapas e campo de observações."
+> "Transforme essa transcriçêo em um checklist prático com título atrativo, etapas e campo de observações."
 
 ---
 
@@ -99,19 +99,19 @@ Aqui estão **os principais hacks** extraídos da masterclass de Evelyn para **c
 
 ---
 
-### 9. **Roda de Retenção**
+### 9. **Roda de Retençêo**
 
-**Hack:** Use uma combinação de:
+**Hack:** Use uma combinaçêo de:
 
 * Onboarding com valor percebido alto
 * Engajamento diário/semana com mini tarefas ou conteúdos
-* Cancelamento facilitado com pesquisas + campanhas de reativação automatizadas
+* Cancelamento facilitado com pesquisas + campanhas de reativaçêo automatizadas
 
 ---
 
 ### 10. **Facebook Ads por US\$5/dia**
 
-**Hack:** Faça campanha contínua de captação de leads com:
+**Hack:** Faça campanha contínua de captaçêo de leads com:
 
 * US\$5–10/dia para leads
 * US\$3/dia para retargeting
@@ -134,7 +134,7 @@ Autor: INEMA
 Data: 2025-06-22T09:16:19+00:00
 Texto:
 **Conclusões práticas**
-* Priorize criar um produto claro e um funil enxuto, com validação real.* Construa sua audiência com foco na lista de e-mails.
+* Priorize criar um produto claro e um funil enxuto, com validaçêo real.* Construa sua audiência com foco na lista de e-mails.
 * Use ads de forma inteligente para captar leads e gerar prova social.* Nutra com conteúdo autêntico e simples, usando IA para agilidade.
 * Faça lançamentos para gerar picos e mantenha vendas diárias rodando.
 * Pense sempre na sustentabilidade pessoal do seu modelo de negócio.
@@ -147,7 +147,7 @@ Data: 2025-06-22T09:16:18+00:00
 Texto:
 **Resumo completo da Masterclass com Evelyn: Como Crescer e Escalar Memberships de Baixo Custo (Low Ticket)**
 
-**1. Introdução e trajetória da Evelyn**
+**1. Introduçêo e trajetória da Evelyn**
 
 * Começou em 2020, após sair de uma agência de anúncios.
 * Teve mais de 30 funis fracassados antes de encontrar o primeiro funil vencedor.
@@ -157,10 +157,10 @@ Texto:
 **2. Princípios que guiam o sucesso**
 
 * Tudo começa com clareza sobre o **produto principal** que será vendido.
-* Criação de uma **página de vendas**, seguida de um **lead magnet estratégico** (freebie).
-* Crescimento sempre com **priorização da lista de e-mails** (ativo mais valioso).
+* Criaçêo de uma **página de vendas**, seguida de um **lead magnet estratégico** (freebie).
+* Crescimento sempre com **priorizaçêo da lista de e-mails** (ativo mais valioso).
 
-**3. Estratégia de captação de leads e vendas**
+**3. Estratégia de captaçêo de leads e vendas**
 
 * Usa anúncios no Facebook para captar leads baratos e qualificados (até US\$1).
 * Modelo reverso de orgânico: atrai via anúncios, depois nutre com conteúdo.
@@ -171,20 +171,20 @@ Texto:
 * Estrutura: página de vendas → order bump (US\$27–37) → upsell com vídeo de venda → página de agradecimento → e-mails com urgência (48h).
 * Objetivo: **quebrar até** (break-even) com a primeira venda para escalar.
 
-**5. Estratégia de nutrição da lista**
+**5. Estratégia de nutriçêo da lista**
 
-* Criação de e-mails diários ou em dias alternados.
+* Criaçêo de e-mails diários ou em dias alternados.
 * Grava um **Loom**, transcreve e envia para **Claude.ai** para formatar como e-mail com storytelling, aprendizados e moral.
-* Isso gera nutrição rápida, natural e com tom de voz próprio.
+* Isso gera nutriçêo rápida, natural e com tom de voz próprio.
 
 **6. Como validar o lead magnet (isca digital)**
 
 * Deve ser criado em até 1 hora.
 * Ideal: checklist, planner, cheat sheet, mini-journal, cartões, etc.
-* Pode ser feito com AI usando transcrição + prompt para gerar formato editável.
+* Pode ser feito com AI usando transcriçêo + prompt para gerar formato editável.
 * Simples = mais barato = mais resultados.
 
-**7. Táticas para monetização recorrente**
+**7. Táticas para monetizaçêo recorrente**
 
 * Flash offers: “bônus de 48h” para novos membros via e-mail.
 * Retirada de conteúdos como gatilho (ex: “última chance de acessar esse recurso antes de virar pago”).
@@ -194,7 +194,7 @@ Texto:
 
 * **Simples**: produto único com upsell.
 * **Recorrente**: mini-membership de entrada com upsell.
-* **Funil de opção**: recurso separado que pode ser comprado ou recebido ao entrar na comunidade.
+* **Funil de opçêo**: recurso separado que pode ser comprado ou recebido ao entrar na comunidade.
 
 **9. Estratégia de anúncios no Facebook**
 
@@ -203,28 +203,28 @@ Texto:
 * Depois testa públicos frios: lookalike, interesses e amplos.
 * Meta final: deixar o algoritmo achar os melhores leads sozinho.
 
-**10. Organização do negócio**
+**10. Organizaçêo do negócio**
 
 * Ads: US\$5–10/dia para crescimento + US\$3/dia para retargeting.
 * Live launches (webinários, desafios, bootcamps): picos de vendas.
 * Sistema de vendas contínuas: daily sales com anúncios e e-mail.
-* Estratégia de retenção: onboarding, engajamento, prevenção de cancelamento, reativação.
+* Estratégia de retençêo: onboarding, engajamento, prevençêo de cancelamento, reativaçêo.
 
 **11. Motivos para usar o School (plataforma)**
 
 * Buscava simplicidade, proximidade com os membros e alta rentabilidade (70% com School vs. 35% com outras plataformas).
-* Escolheu priorizar estilo de vida e propósito ao invés de só escalar time e operação.
+* Escolheu priorizar estilo de vida e propósito ao invés de só escalar time e operaçêo.
 
-**12. Canal ideal de aquisição**
+**12. Canal ideal de aquisiçêo**
 
-* **Email marketing** é o centro da operação.
+* **Email marketing** é o centro da operaçêo.
 * **Facebook Ads** é o canal mais eficiente e barato para construir a base de leads.
 * Outras opções testadas (Pinterest, Reddit, Google Ads, TikTok) têm qualidade menor.
 
 **13. Estratégia de comunidade**
 
 * Evelyn prefere uma newsletter paga de US\$3/mês como "comunidade gratuita gerenciável".
-* O foco não está em grupos gratuitos e caóticos, mas em e-mails altamente segmentados e escaláveis.
+* O foco nêo está em grupos gratuitos e caóticos, mas em e-mails altamente segmentados e escaláveis.
 
 ---
 

@@ -31,7 +31,7 @@ Data: 2025-09-17T04:16:22+00:00
 Texto:
 ### Resumo Geral
 
-O criador explica como conseguiu faturar **US\$ 41.230** em apenas **5 horas de trabalho** com uma automação simples. A chave não foi complexidade, mas sim **estratégia, simplicidade e foco em resolver problemas reais**. Ele detalha o conceito de **estratégia 10 a 100**, mostra o processo de venda, o modelo de proposta que usou e reforça a importância das relações e da consistência para fechar contratos de alto valor.
+O criador explica como conseguiu faturar **US\$ 41.230** em apenas **5 horas de trabalho** com uma automaçêo simples. A chave nêo foi complexidade, mas sim **estratégia, simplicidade e foco em resolver problemas reais**. Ele detalha o conceito de **estratégia 10 a 100**, mostra o processo de venda, o modelo de proposta que usou e reforça a importância das relações e da consistência para fechar contratos de alto valor.
 
 ---
 
@@ -44,7 +44,7 @@ O criador explica como conseguiu faturar **US\$ 41.230** em apenas **5 horas de 
 
 2. **Simplicidade vence complexidade**
 
-   * Automação eficaz não precisa de dezenas de nodes complicados.
+   * Automaçêo eficaz nêo precisa de dezenas de nodes complicados.
    * Workflows simples no Make.com podem gerar resultados enormes.
 
 3. **Trifeta de valor**
@@ -53,23 +53,23 @@ O criador explica como conseguiu faturar **US\$ 41.230** em apenas **5 horas de 
 
      * Economia de tempo
      * Retorno financeiro
-     * Redução de risco
+     * Reduçêo de risco
 
 4. **Proposta ao cliente**
 
-   * Use o **logo do cliente** (gera conexão imediata).
+   * Use o **logo do cliente** (gera conexêo imediata).
    * Explique rapidamente:
 
-     * Situação atual vs. situação após a automação.
-     * Benefícios em números claros (horas poupadas, aumento de receita, redução de falhas).
+     * Situaçêo atual vs. situaçêo após a automaçêo.
+     * Benefícios em números claros (horas poupadas, aumento de receita, reduçêo de falhas).
    * Estrutura:
 
      * TL;DR → resumo direto
-     * Cenário com vs. sem a solução
+     * Cenário com vs. sem a soluçêo
      * “Good to know” → extras relevantes
      * “Próximos passos” → um clique para contrato/fechamento
 
-5. **Relacionamentos são a base**
+5. **Relacionamentos sêo a base**
 
    * Ter múltiplos contatos dentro da empresa reduz riscos.
    * Jornalistas e networking abriram portas para negócios maiores no passado.
@@ -77,25 +77,25 @@ O criador explica como conseguiu faturar **US\$ 41.230** em apenas **5 horas de 
 
 6. **Assessment inicial**
 
-   * Vender uma avaliação do negócio como porta de entrada.
+   * Vender uma avaliaçêo do negócio como porta de entrada.
    * Identificar o maior gargalo da empresa e criar um sistema que resolva esse ponto crítico.
 
 7. **Exemplo prático**
 
-   * Automatização de uma tarefa simples que levava 5 minutos por pessoa.
-   * Geração de impacto contínuo: tempo poupado, mais lucro e menos riscos.
-   * Solução que durou anos, não algo passageiro.
+   * Automatizaçêo de uma tarefa simples que levava 5 minutos por pessoa.
+   * Geraçêo de impacto contínuo: tempo poupado, mais lucro e menos riscos.
+   * Soluçêo que durou anos, nêo algo passageiro.
 
 ---
 
 ### Hacks e Lições do Vídeo
 
-* Não foque em automações complexas para impressionar, foque em resolver problemas que importam.
+* Nêo foque em automações complexas para impressionar, foque em resolver problemas que importam.
 * Mostre resultados em **números positivos** (sucesso, ganho, aumento).
-* Sempre dê um próximo passo claro (contrato, link, botão de ação).
+* Sempre dê um próximo passo claro (contrato, link, botêo de açêo).
 * Customize propostas (ex: incluir o logo do cliente).
 * Use “Good to know” para informações extras que agregam confiança.
-* Relacionamentos > Ferramentas: conexões humanas são o maior ativo.
+* Relacionamentos > Ferramentas: conexões humanas sêo o maior ativo.
 * Construa sorte: aplique-se em atividades que possam gerar visibilidade (ex: entrevistas, imprensa).
 
 ---

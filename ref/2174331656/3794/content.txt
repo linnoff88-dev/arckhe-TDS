@@ -29,15 +29,15 @@ MENSAGEM 3
 Autor: INEMA
 Data: 2025-07-27T03:25:17+00:00
 Texto:
-Aqui está uma validação aprofundada das informações do artigo da *The Economist*, com referências atualizadas para confirmar os dados apresentados:
+Aqui está uma validaçêo aprofundada das informações do artigo da *The Economist*, com referências atualizadas para confirmar os dados apresentados:
 
 ---
 
 ## 📉 Queda de tráfego e impacto na web
 
 * A empresa de análise Similarweb estima uma queda global de **15% no tráfego de buscas feitas por humanos até junho de 2025** ([Outside the Beltway][1], [The Economist][2]).
-* Setores como educação (-10%), sites de referência (-15%) e de saúde (-31%) foram os mais afetados ([SFG Media][3]).
-* A proporção de buscas por notícias que não geram clique em sites subiu de 56% para 69% ([LinkedIn][4]).
+* Setores como educaçêo (-10%), sites de referência (-15%) e de saúde (-31%) foram os mais afetados ([SFG Media][3]).
+* A proporçêo de buscas por notícias que nêo geram clique em sites subiu de 56% para 69% ([LinkedIn][4]).
 
 ---
 
@@ -55,7 +55,7 @@ Aqui está uma validação aprofundada das informações do artigo da *The Econo
 
 ---
 
-## Modelos de monetização alternativos
+## Modelos de monetizaçêo alternativos
 
 * **Cloudflare** está testando um sistema de “pay-as-you-crawl”, cobrando bots de IA pelo acesso a sites ([SFG Media][3]).
 * **Tollbit** processou 15 milhões de micropagamentos no primeiro trimestre de 2025 para sites como Associated Press e Newsweek, com preços variáveis para conteúdo recente e arquivado ([SFG Media][3]).
@@ -63,9 +63,9 @@ Aqui está uma validação aprofundada das informações do artigo da *The Econo
 
 ---
 
-## Estratégias de adaptação dos criadores de conteúdo
+## Estratégias de adaptaçêo dos criadores de conteúdo
 
-* Plataformas como o Stack Overflow estão migrando para modelos de assinaturas corporativas, newsletters, aplicativos e eventos ao vivo, buscando compensar a perda de tráfego orgânico ([SFG Media][3]).
+* Plataformas como o Stack Overflow estêo migrando para modelos de assinaturas corporativas, newsletters, aplicativos e eventos ao vivo, buscando compensar a perda de tráfego orgânico ([SFG Media][3]).
 * Conteúdo em áudio e vídeo, como no YouTube, continua a gerar cliques porque é mais difícil de ser resumido pela IA ([SFG Media][3], [Outside the Beltway][1]).
 
 ---
@@ -73,7 +73,7 @@ Aqui está uma validação aprofundada das informações do artigo da *The Econo
 ## O ponto de vista da Google
 
 * Apesar da queda no tráfego para sites, representantes do Google sugerem que os dados podem refletir fatores como algoritmos, sazonalidade ou mudanças no comportamento dos usuários, e negam que os seus resumos por IA causaram declínios significativos ([eWEEK][6], [SFG Media][3]).
-* Google reporta que a web cresceu **45% em números de domínios nos últimos dois anos**, embora não disponibilize dados públicos de cliques reais ([SFG Media][3]).
+* Google reporta que a web cresceu **45% em números de domínios nos últimos dois anos**, embora nêo disponibilize dados públicos de cliques reais ([SFG Media][3]).
 
 ---
 
@@ -81,19 +81,19 @@ Aqui está uma validação aprofundada das informações do artigo da *The Econo
 
 [AI Is Disrupting the Web's Economic Model & Can It Be Saved?](https://www.youtube.com/watch?v=dTsZlI7Gu6U&utm_source=chatgpt.com)
 
-Este vídeo no YouTube oferece uma explicação visual clara sobre os impactos da IA nos sites, além das iniciativas de Cloudflare, Tollbit e ProRata.
+Este vídeo no YouTube oferece uma explicaçêo visual clara sobre os impactos da IA nos sites, além das iniciativas de Cloudflare, Tollbit e ProRata.
 
 ---
 
-## ✅ Conclusão
+## ✅ Conclusêo
 
-As informações do artigo da *The Economist* são amplamente confirmadas por diversas fontes confiáveis:
+As informações do artigo da *The Economist* sêo amplamente confirmadas por diversas fontes confiáveis:
 
 * ✅ A queda de tráfego global está comprovada e significativa.
 * ✅ Setores específicos foram severamente impactados.
-* ✅ Grandes sites realmente estão perdendo receita e tráfego.
-* ✅ Modelos alternativos de monetização estão surgindo em resposta.
-* ✅ As reações da indústria e as adaptações de modelos de negócio são verídicas.
+* ✅ Grandes sites realmente estêo perdendo receita e tráfego.
+* ✅ Modelos alternativos de monetizaçêo estêo surgindo em resposta.
+* ✅ As reações da indústria e as adaptações de modelos de negócio sêo verídicas.
 * ✅ Google apresenta uma narrativa diferente, mas os dados apontam para uma mudança estrutural no ecossistema digital.
 Midia: MessageMediaWebPage
 
@@ -103,9 +103,9 @@ MENSAGEM 4
 Autor: INEMA
 Data: 2025-07-27T03:24:21+00:00
 Texto:
-Conclusão
+Conclusêo
 
-As informações do artigo da __The Economist__ são amplamente confirmadas por diversas fontes confiáveis:
+As informações do artigo da __The Economist__ sêo amplamente confirmadas por diversas fontes confiáveis:
 
 
 ✅ A queda de tráfego global está comprovada e significativa.
@@ -114,13 +114,13 @@ As informações do artigo da __The Economist__ são amplamente confirmadas por 
 ✅ Setores específicos foram severamente impactados.
 
 
-✅ Grandes sites realmente estão perdendo receita e tráfego.
+✅ Grandes sites realmente estêo perdendo receita e tráfego.
 
 
-✅ Modelos alternativos de monetização estão surgindo em resposta.
+✅ Modelos alternativos de monetizaçêo estêo surgindo em resposta.
 
 
-✅ As reações da indústria e as adaptações de modelos de negócio são verídicas.
+✅ As reações da indústria e as adaptações de modelos de negócio sêo verídicas.
 
 
 ✅ Google apresenta uma narrativa diferente, mas os dados apontam para uma mudança estrutural no ecossistema digital.

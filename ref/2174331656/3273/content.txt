@@ -13,7 +13,7 @@ MENSAGEM 1
 Autor: INEMA
 Data: 2025-04-03T01:08:55+00:00
 Texto:
-Boa noite! Tudo ótimo por aqui, e contigo? Que bom que você está no grupo VIP e já atua como correspondente bancário — isso já é um grande passo. Se você trabalha com operações de **FGTS**, **INSS**, **consórcios** e **imóveis**, você tem um leque poderoso de soluções financeiras nas mãos.
+Boa noite! Tudo ótimo por aqui, e contigo? Que bom que você está no grupo VIP e já atua como correspondente bancário — isso já é um grande passo. Se você trabalha com operações de **FGTS**, **INSS**, **consórcios** e **imóveis**, você tem um leque poderoso de soluções financeiras nas mêos.
 
 Vamos organizar isso direitinho para te mostrar **por onde começar e como implementar soluções para atrair mais clientes e fechar negócios**.
 
@@ -22,7 +22,7 @@ Vamos organizar isso direitinho para te mostrar **por onde começar e como imple
 ## Caminho para Implementar Soluções como Correspondente Bancário
 
 ### 1. **Defina o seu público ideal (persona)**
-Você atende aposentados? Trabalhadores CLT? Autônomos? Pessoas querendo investir? Isso muda totalmente sua comunicação.
+Você atende aposentados? Trabalhadores CLT? Autônomos? Pessoas querendo investir? Isso muda totalmente sua comunicaçêo.
 
 **Exemplo:**
 - Aposentados → foco em INSS e refinanciamento com segurança
@@ -42,7 +42,7 @@ Nem todo mundo sabe que precisa de crédito, consórcio ou que pode usar o FGTS.
 ---
 
 ### 3. **Escolha o canal de entrada e atendimento**
-Defina como as pessoas vão te encontrar e por onde vai conversar com elas:
+Defina como as pessoas vêo te encontrar e por onde vai conversar com elas:
 - WhatsApp Business (com catálogo de produtos)
 - Instagram (vídeos explicativos e depoimentos)
 - Telegram (canal de ofertas)
@@ -51,7 +51,7 @@ Defina como as pessoas vão te encontrar e por onde vai conversar com elas:
 ---
 
 ### 4. **Crie um funil simples para cada serviço**
-Cada tipo de operação tem um funil ideal. Exemplo:
+Cada tipo de operaçêo tem um funil ideal. Exemplo:
 
 **Para Consórcio Imobiliário:**
 1. Anúncio: “Use o FGTS para dar lance no seu imóvel dos sonhos”
@@ -72,7 +72,7 @@ Você pode usar ferramentas como Make.com, WhatsApp API ou chatbot para:
 
 ### 6. **Eduque seu público com conteúdo**
 Crie postagens e vídeos curtos que expliquem:
-- Como funciona cada operação
+- Como funciona cada operaçêo
 - Quem pode fazer
 - Quais os benefícios
 - O que pouca gente sabe
@@ -98,7 +98,7 @@ Busque parcerias com:
 
 1. Defina quem você quer atingir (aposentado, trabalhador CLT, investidor).
 2. Organize seus produtos conforme o nível de consciência do cliente.
-3. Escolha os canais certos de comunicação (WhatsApp, Instagram, landing page).
+3. Escolha os canais certos de comunicaçêo (WhatsApp, Instagram, landing page).
 4. Crie funis simples com iscas chamativas (ex: “Use o FGTS sem sair do trabalho”).
 5. Automatize respostas e follow-up para ganhar tempo e escalar.
 6. Produza conteúdos educativos mostrando como você pode ajudar.

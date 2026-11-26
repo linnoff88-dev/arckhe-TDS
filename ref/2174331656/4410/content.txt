@@ -22,8 +22,8 @@ MENSAGEM 2
 Autor: INEMA
 Data: 2025-11-11T23:57:01+00:00
 Texto:
-Você está no caminho certo — **a validação crítica de ideias é o coração de todo negócio que dá certo**.
-A maioria das pessoas se apaixona pela ideia e não testa a realidade.
+Você está no caminho certo — **a validaçêo crítica de ideias é o coraçêo de todo negócio que dá certo**.
+A maioria das pessoas se apaixona pela ideia e nêo testa a realidade.
 O que você quer é um **“prompt validador”** — uma ferramenta de raciocínio estratégico que use IA como um **mentor exigente e construtivo**, que te desafia antes de investir tempo e dinheiro.
 
 A seguir, montei **um prompt poderoso, completo e ajustável** para isso.
@@ -42,7 +42,7 @@ Copie e cole o prompt abaixo em qualquer modelo de IA (como ChatGPT, GPT-5, ou o
 
 > Atue como um **consultor de negócios sênior e analista de mercado com pensamento crítico**, especializado em validar ideias antes do investimento.
 >
-> Sua missão é **avaliar com brutal honestidade e profundidade construtiva** a seguinte ideia:
+> Sua missêo é **avaliar com brutal honestidade e profundidade construtiva** a seguinte ideia:
 >
 > 👉 [SUA IDEIA]
 >
@@ -53,11 +53,11 @@ Copie e cole o prompt abaixo em qualquer modelo de IA (como ChatGPT, GPT-5, ou o
 >    * A ideia é fácil de entender?
 >    * O que exatamente ela resolve?
 >    * Está formulada de forma simples e comunicável?
-> 2. **Problema Real x Suposição:**
+> 2. **Problema Real x Suposiçêo:**
 >
->    * Existe realmente um problema forte o bastante para justificar essa solução?
+>    * Existe realmente um problema forte o bastante para justificar essa soluçêo?
 >    * Que sinais de mercado, dores ou comportamentos reais validam essa necessidade?
->    * O que parece ser apenas suposição?
+>    * O que parece ser apenas suposiçêo?
 > 3. **Público-alvo e Valor Percebido:**
 >
 >    * Quem realmente pagaria por isso?
@@ -73,7 +73,7 @@ Copie e cole o prompt abaixo em qualquer modelo de IA (como ChatGPT, GPT-5, ou o
 >    * Quais soluções parecidas já existem?
 >    * Por que alguém trocaria o que já usa pela sua proposta?
 >    * O diferencial é realmente relevante ou apenas cosmético?
-> 6. **Viabilidade com IA e Automação:**
+> 6. **Viabilidade com IA e Automaçêo:**
 >
 >    * Que partes do negócio podem ser automatizadas com IA?
 >    * A IA pode baratear, acelerar ou personalizar a entrega?
@@ -81,19 +81,19 @@ Copie e cole o prompt abaixo em qualquer modelo de IA (como ChatGPT, GPT-5, ou o
 > 7. **Crítica Construtiva Profunda:**
 >
 >    * Liste os 3 principais pontos fracos que podem inviabilizar a ideia.
->    * Para cada ponto, traga uma sugestão prática para melhorar, pivotar ou validar.
+>    * Para cada ponto, traga uma sugestêo prática para melhorar, pivotar ou validar.
 >    * Aponte onde simplificar e onde aprofundar.
 > 8. **Teste de Realidade Rápido:**
 >
 >    * O que eu posso testar em 7 dias com pouco ou nenhum dinheiro para validar essa ideia?
->    * Que métricas simples mostram se há tração real (ex: cliques, inscrições, pré-vendas, feedback)?
+>    * Que métricas simples mostram se há traçêo real (ex: cliques, inscrições, pré-vendas, feedback)?
 >
 > Finalize com uma **nota geral (0–10)** de potencial de mercado e **um veredito breve:**
 >
 > * “Escalar agora”
 > * “Validar com protótipo”
 > * “Reformular antes de investir”
-> * “Abandonar — problema inexistente ou solução fraca.”
+> * “Abandonar — problema inexistente ou soluçêo fraca.”
 
 ---
 
@@ -103,11 +103,11 @@ Depois que a IA te der o diagnóstico, peça:
 
 > “Agora aja como um mentor prático e me ajude a reformular essa ideia para corrigir as falhas e deixá-la validável em 7 dias.”
 
-Assim você transforma **crítica em direção**.
+Assim você transforma **crítica em direçêo**.
 
 ---
 
-### 🔁 Extra: Versão curta para uso rápido
+### 🔁 Extra: Versêo curta para uso rápido
 
 > Valide criticamente esta ideia: [SUA IDEIA].
 > Quero uma análise honesta, dividida em: clareza, problema real, público, modelo de negócio, diferencial, uso de IA, pontos fracos e plano de teste em 7 dias.
@@ -115,7 +115,7 @@ Assim você transforma **crítica em direção**.
 
 ---
 
-Se quiser, posso **adaptar esse prompt para um formato visual (modelo de canvas de validação com IA)** — algo que você possa imprimir, preencher ou usar como ferramenta de mentoria no Espaço INEMA.
+Se quiser, posso **adaptar esse prompt para um formato visual (modelo de canvas de validaçêo com IA)** — algo que você possa imprimir, preencher ou usar como ferramenta de mentoria no Espaço INEMA.
 
 ------------------------------
 
@@ -135,16 +135,16 @@ Texto:
 
 ### 1. O princípio fundamental: **clareza vence complexidade**
 
-Negócios não quebram por falta de ideias — quebram por **excesso de confusão**.
+Negócios nêo quebram por falta de ideias — quebram por **excesso de confusêo**.
 Toda empresa bem-sucedida, do Google ao pequeno café de bairro, nasce de uma **ideia clara que resolve um problema real de forma simples**.
 
-A simplicidade não é pobreza de visão. É **foco cirúrgico**.
+A simplicidade nêo é pobreza de visêo. É **foco cirúrgico**.
 O Google começou com uma barra de busca.
 O WhatsApp, com uma janela de mensagens.
 A Amazon, com um catálogo de livros.
 Eles cresceram porque **sabiam exatamente o que estavam resolvendo**.
 
-➡️ **Lição prática:** se o cliente precisa pensar demais para entender o que você faz, você já perdeu.
+➡️ **Liçêo prática:** se o cliente precisa pensar demais para entender o que você faz, você já perdeu.
 
 ---
 
@@ -166,10 +166,10 @@ Hoje, com IA, você pode **criar, testar e validar ideias em dias**, sem precisa
 
 ---
 
-### 3. Escalar é servir mais, não complicar mais
+### 3. Escalar é servir mais, nêo complicar mais
 
-Escalar não é crescer em peso, é crescer em **alcance e eficiência**.
-Você não precisa de 50 pessoas; precisa de **50 processos inteligentes**.
+Escalar nêo é crescer em peso, é crescer em **alcance e eficiência**.
+Você nêo precisa de 50 pessoas; precisa de **50 processos inteligentes**.
 A IA é o seu novo funcionário invisível, que trabalha 24 horas e **aprende rápido**.
 
 Pense assim:
@@ -187,9 +187,9 @@ Nessa ordem.
 
 ### 4. A nova vantagem competitiva: **autenticidade + tecnologia**
 
-Nos próximos anos, o que vai diferenciar os negócios não é quem tem mais dinheiro, mas **quem usa melhor a IA com propósito humano**.
+Nos próximos anos, o que vai diferenciar os negócios nêo é quem tem mais dinheiro, mas **quem usa melhor a IA com propósito humano**.
 Pessoas compram de quem **entende e se importa**.
-Então, use a IA para escalar, mas mantenha **sua voz, sua visão e seus valores**.
+Entêo, use a IA para escalar, mas mantenha **sua voz, sua visêo e seus valores**.
 
 ➡️ **Pergunte-se:**
 
@@ -202,7 +202,7 @@ Se a resposta for clara — e você usar IA para amplificar isso — você está
 ### ⚙️ 5. Um plano prático para começar hoje
 
 1. **Defina um problema simples** que você quer resolver (ex: ajudar empreendedores locais a vender online).
-2. **Use IA para gerar 10 ideias de solução.**
+2. **Use IA para gerar 10 ideias de soluçêo.**
 3. **Escolha uma e crie o protótipo mais simples possível.**
 4. **Valide com 5 pessoas reais.**
 5. **Melhore, automatize e comunique.**
@@ -212,9 +212,9 @@ Cada rodada vai te deixar mais próximo de algo que **realmente funciona e escal
 
 ---
 
-### 🧠 Conclusão: o futuro pertence aos simples inteligentes
+### 🧠 Conclusêo: o futuro pertence aos simples inteligentes
 
-A IA não veio substituir empreendedores.
+A IA nêo veio substituir empreendedores.
 Veio **eliminar a burocracia e amplificar quem tem clareza e propósito.**
 O simples é o novo poderoso.
 Quem entende isso agora, **sai anos-luz à frente**.
@@ -245,12 +245,12 @@ Texto:
 
 ### 💡 1. A simplicidade como força de crescimento
 
-Empresas como **Google, WhatsApp e Instagram** não venceram por fazer tudo, mas por **fazer uma coisa extremamente bem**:
+Empresas como **Google, WhatsApp e Instagram** nêo venceram por fazer tudo, mas por **fazer uma coisa extremamente bem**:
 
-* **Google** começou com **uma barra de busca limpa e um algoritmo eficiente** — nada de portais cheios de notícias, clima, propaganda e confusão (como era o Yahoo, por exemplo).
+* **Google** começou com **uma barra de busca limpa e um algoritmo eficiente** — nada de portais cheios de notícias, clima, propaganda e confusêo (como era o Yahoo, por exemplo).
   → A simplicidade da experiência fez o usuário confiar e voltar.
 
-* **WhatsApp** surgiu com **um único propósito: mandar mensagens com rapidez, sem complicação.**
+* **WhatsApp** surgiu com **um único propósito: mandar mensagens com rapidez, sem complicaçêo.**
   → Sem anúncios, sem perfis elaborados, sem feeds. Apenas *mensagens instantâneas confiáveis*.
 
 * **Instagram** nasceu como **um app só para fotos com filtros**, sem textos longos, sem grupos, sem mil recursos.
@@ -262,31 +262,31 @@ Essas ideias simples foram **fáceis de entender, usar e recomendar** — e isso
 
 ### 🚀 2. O preço da simplicidade
 
-Quando você menciona que o WhatsApp foi comprado por **US$ 19 bilhões** e o Instagram por **US$ 1 bilhão**, é um reflexo de **como a simplicidade gera valor**.
+Quando você menciona que o WhatsApp foi comprado por **US$ 19 bilhões** e o Instagram por **US$ 1 bilhêo**, é um reflexo de **como a simplicidade gera valor**.
 Empresas grandes (como o Facebook/Meta) pagaram caro justamente por perceber que:
 
 > “Essas soluções simples estavam ganhando corações e mentes de bilhões de pessoas.”
 
-A simplicidade, nesse sentido, não é ingenuidade — é **clareza estratégica**.
+A simplicidade, nesse sentido, nêo é ingenuidade — é **clareza estratégica**.
 
 ---
 
 ### ⚙️ 3. O paradoxo do crescimento
 
-Você também tem razão quando diz que **quem complica sofre depois**.
+Você também tem razêo quando diz que **quem complica sofre depois**.
 
 À medida que empresas crescem (como a própria Meta, o Google, a Amazon), elas:
 
 * acumulam produtos,
 * entram em mercados diferentes,
 * enfrentam regulações,
-* e acabam com burocracia e lentidão.
+* e acabam com burocracia e lentidêo.
 
 A simplicidade, que era o motor inicial, vira algo difícil de manter. É por isso que muitas dessas empresas acabam **tentando se redescobrir o tempo todo**, tentando “voltar às origens”.
 
 ---
 
-### 🧠 4. A lição prática
+### 🧠 4. A liçêo prática
 
 O que você está dizendo, em essência, é quase uma filosofia de negócios:
 

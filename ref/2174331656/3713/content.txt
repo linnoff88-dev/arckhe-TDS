@@ -81,7 +81,7 @@ Texto:
 
 **4.2 Ações detalhadas**
 
-* Avaliar o impacto potencial de cada automação no negócio.
+* Avaliar o impacto potencial de cada automaçêo no negócio.
 * Criar uma matriz Impacto x Esforço para facilitar decisões.
 * Estabelecer quick wins (entregas rápidas) para os primeiros 30 dias.
 * Planejar projetos de médio e longo prazo com maior complexidade.
@@ -89,7 +89,7 @@ Texto:
 **4.3 Exemplos e aplicações reais**
 
 * Quick win: automatizar envio de e-mails de follow-up.
-* Médio prazo: integração de sistemas financeiros com CRM.
+* Médio prazo: integraçêo de sistemas financeiros com CRM.
 * Longo prazo: assistente virtual com IA para atendimento ao cliente.
 
 **4.4 Insights estratégicos e diferenciais**
@@ -100,7 +100,7 @@ Texto:
 
 ---
 
-### **5. Relatório Detalhado e Roadmap de Implementação**
+### **5. Relatório Detalhado e Roadmap de Implementaçêo**
 
 **5.1 Conceito e objetivo**
 Compilar todas as descobertas em um relatório claro e visualmente atraente, que oriente os próximos passos.
@@ -109,38 +109,38 @@ Compilar todas as descobertas em um relatório claro e visualmente atraente, que
 
 * Criar um relatório com resumos executivos, detalhes técnicos e visuais (diagramas).
 * Destacar pontos críticos, soluções recomendadas e possíveis desafios.
-* Apresentar um cronograma de implementação com fases claras.
+* Apresentar um cronograma de implementaçêo com fases claras.
 
 **5.3 Exemplos e aplicações reais**
 
-* Apresentação visual de fluxos de atendimento automatizado com gráficos e diagramas.
+* Apresentaçêo visual de fluxos de atendimento automatizado com gráficos e diagramas.
 * Listagem de APIs necessárias para integrar os sistemas atuais.
-* Sugestão de ferramentas e custos estimados.
+* Sugestêo de ferramentas e custos estimados.
 
 **5.4 Insights estratégicos e diferenciais**
 
-* Torne o relatório um “guia de ação” para o cliente, não apenas um documento.
-* Inclua recomendações de alternativas caso a implementação seja feita por terceiros.
-* Ofereça uma apresentação em vídeo para economizar tempo e facilitar o entendimento.
+* Torne o relatório um “guia de açêo” para o cliente, nêo apenas um documento.
+* Inclua recomendações de alternativas caso a implementaçêo seja feita por terceiros.
+* Ofereça uma apresentaçêo em vídeo para economizar tempo e facilitar o entendimento.
 
 ---
 
-### **6. Revisão e Planejamento da Implementação**
+### **6. Revisêo e Planejamento da Implementaçêo**
 
 **6.1 Conceito e objetivo**
-Revisar o plano com o cliente, esclarecer dúvidas e definir um cronograma de implementação realista.
+Revisar o plano com o cliente, esclarecer dúvidas e definir um cronograma de implementaçêo realista.
 
 **6.2 Ações detalhadas**
 
-* Realizar uma reunião de revisão para discutir o relatório em detalhes.
+* Realizar uma reuniêo de revisêo para discutir o relatório em detalhes.
 * Alinhar expectativas sobre prazos, recursos e responsabilidades.
 * Criar um cronograma inicial com marcos de curto, médio e longo prazo.
 
 **6.3 Exemplos e aplicações reais**
 
-* 1º mês: implementação de lembretes automáticos.
-* 3º mês: integração de CRM com sistema de atendimento.
-* 6º mês: assistente virtual completo em operação.
+* 1º mês: implementaçêo de lembretes automáticos.
+* 3º mês: integraçêo de CRM com sistema de atendimento.
+* 6º mês: assistente virtual completo em operaçêo.
 
 **6.4 Insights estratégicos e diferenciais**
 
@@ -150,28 +150,28 @@ Revisar o plano com o cliente, esclarecer dúvidas e definir um cronograma de im
 
 ---
 
-### **7. Engajamento de Pessoal e Gestão de Mudança**
+### **7. Engajamento de Pessoal e Gestêo de Mudança**
 
 **7.1 Conceito e objetivo**
-Garantir o envolvimento da equipe e preparar o ambiente para uma transição suave.
+Garantir o envolvimento da equipe e preparar o ambiente para uma transiçêo suave.
 
 **7.2 Ações detalhadas**
 
-* Identificar “campeões internos” para liderar a adoção das novas tecnologias.
-* Planejar treinamentos para equipes impactadas pela automação.
-* Criar planos de comunicação para explicar os benefícios da automação.
+* Identificar “campeões internos” para liderar a adoçêo das novas tecnologias.
+* Planejar treinamentos para equipes impactadas pela automaçêo.
+* Criar planos de comunicaçêo para explicar os benefícios da automaçêo.
 
 **7.3 Exemplos e aplicações reais**
 
 * Treinamento para recepcionistas sobre uso de um chatbot.
-* Workshop com a equipe de vendas para integração com novo CRM.
+* Workshop com a equipe de vendas para integraçêo com novo CRM.
 * Sessões de feedback com colaboradores para ajustar o processo.
 
 **7.4 Insights estratégicos e diferenciais**
 
 * Destaque ganhos individuais para reduzir resistência da equipe.
-* Prepare uma narrativa positiva sobre como a tecnologia vai ajudar, e não substituir pessoas.
-* Planeje uma estratégia de gestão de mudança para acompanhar a adoção contínua.
+* Prepare uma narrativa positiva sobre como a tecnologia vai ajudar, e nêo substituir pessoas.
+* Planeje uma estratégia de gestêo de mudança para acompanhar a adoçêo contínua.
 
 ------------------------------
 
@@ -197,29 +197,29 @@ Um guia completo e detalhado.
 ### **1. Descoberta Inicial e Alinhamento de Objetivos**
 
 **1.1 Conceito e objetivo**
-Este passo serve para entender profundamente o negócio do cliente, identificar prioridades e definir metas claras, antes de sugerir qualquer solução tecnológica. É onde você constrói confiança e coleta informações fundamentais.
+Este passo serve para entender profundamente o negócio do cliente, identificar prioridades e definir metas claras, antes de sugerir qualquer soluçêo tecnológica. É onde você constrói confiança e coleta informações fundamentais.
 
 **1.2 Ações detalhadas**
 
-* Realizar uma reunião de descoberta com os principais stakeholders.
-* Levantar os desafios mais críticos enfrentados pela operação no dia a dia.
+* Realizar uma reuniêo de descoberta com os principais stakeholders.
+* Levantar os desafios mais críticos enfrentados pela operaçêo no dia a dia.
 * Formular perguntas como:
 
   * Quais processos mais consomem tempo?
   * Onde ocorrem gargalos frequentes?
   * Quais resultados você espera alcançar em 6 e 12 meses?
-* Registrar fluxos e tarefas principais sem assumir que IA será a solução.
+* Registrar fluxos e tarefas principais sem assumir que IA será a soluçêo.
 
 **1.3 Exemplos e aplicações reais**
 
 * Clínica odontológica: follow-ups com pacientes ausentes e agendamento de consultas.
-* Imobiliária: classificação e gestão de leads de novos imóveis.
-* Comércio varejista: gestão de estoque e reposição automatizada.
+* Imobiliária: classificaçêo e gestêo de leads de novos imóveis.
+* Comércio varejista: gestêo de estoque e reposiçêo automatizada.
 
 **1.4 Insights estratégicos e diferenciais**
 
-* Apresente-se como um parceiro estratégico e não como um vendedor de tecnologia.
-* Use um questionário pré-reunião para chegar mais preparado.
+* Apresente-se como um parceiro estratégico e nêo como um vendedor de tecnologia.
+* Use um questionário pré-reuniêo para chegar mais preparado.
 * Mostre que você compreende o setor, com exemplos genéricos de melhorias que já viu acontecer em negócios semelhantes.
 
 ---
@@ -227,56 +227,56 @@ Este passo serve para entender profundamente o negócio do cliente, identificar 
 ### **2. Análise Profunda das Operações e Stack Tecnológico**
 
 **2.1 Conceito e objetivo**
-Analisar o fluxo operacional atual e o conjunto de ferramentas tecnológicas da empresa para identificar limitações, pontos fortes e possibilidades de integração.
+Analisar o fluxo operacional atual e o conjunto de ferramentas tecnológicas da empresa para identificar limitações, pontos fortes e possibilidades de integraçêo.
 
 **2.2 Ações detalhadas**
 
 * Entrevistar líderes de cada área para mapear os processos ponta a ponta.
 * Listar todos os softwares e sistemas utilizados (ERP, CRM, ferramentas internas).
 * Verificar a existência de APIs ou integrações disponíveis.
-* Identificar restrições técnicas (sistemas legados, falta de digitalização).
+* Identificar restrições técnicas (sistemas legados, falta de digitalizaçêo).
 
 **2.3 Exemplos e aplicações reais**
 
-* Odontologia: mapeamento do ciclo paciente – agendamento → confirmação → cobrança → feedback.
+* Odontologia: mapeamento do ciclo paciente – agendamento → confirmaçêo → cobrança → feedback.
 * Real estate: fluxo de novos clientes – contato inicial → visita ao imóvel → contrato.
-* Vendas: gestão do pipeline comercial – prospecção → qualificação → fechamento.
+* Vendas: gestêo do pipeline comercial – prospecçêo → qualificaçêo → fechamento.
 
 **2.4 Insights estratégicos e diferenciais**
 
 * Prepare uma lista de perguntas técnicas que demonstrem domínio sobre integrações e fluxos.
 * Antecipe possíveis barreiras culturais ao uso de novas ferramentas.
-* Avalie o nível de digitalização da equipe para prever o esforço de implantação.
+* Avalie o nível de digitalizaçêo da equipe para prever o esforço de implantaçêo.
 
 ---
 
-### **3. Avaliação de Oportunidades de Automação**
+### **3. Avaliaçêo de Oportunidades de Automaçêo**
 
 **3.1 Conceito e objetivo**
-Identificar tarefas que podem ser automatizadas e classificá-las por viabilidade e impacto para priorização futura.
+Identificar tarefas que podem ser automatizadas e classificá-las por viabilidade e impacto para priorizaçêo futura.
 
 **3.2 Ações detalhadas**
 
-* Listar tarefas repetitivas e intensivas em mão de obra.
+* Listar tarefas repetitivas e intensivas em mêo de obra.
 * Avaliar a complexidade técnica para automatizar cada uma delas.
 * Identificar ferramentas apropriadas (ex.: Make, n8n, APIs customizadas).
-* Definir o nível de personalização necessário para cada processo.
+* Definir o nível de personalizaçêo necessário para cada processo.
 
 **3.3 Exemplos e aplicações reais**
 
-* Automação de lembretes de agendamentos por WhatsApp.
-* Qualificação automática de leads em um CRM.
+* Automaçêo de lembretes de agendamentos por WhatsApp.
+* Qualificaçêo automática de leads em um CRM.
 * Envio automático de relatórios financeiros semanais por e-mail.
 
 **3.4 Insights estratégicos e diferenciais**
 
 * Mostre como pequenos ajustes (quick wins) podem gerar grandes resultados imediatos.
-* Explique ao cliente a diferença entre automação determinística e IA (para alinhar expectativas).
+* Explique ao cliente a diferença entre automaçêo determinística e IA (para alinhar expectativas).
 * Priorize tarefas de alto impacto e baixo esforço para começar.
 
 ---
 
-### **4. Priorização e Mapeamento de ROI**
+### **4. Priorizaçêo e Mapeamento de ROI**
 
 **4.1 Conceito e objetivo**
 Desenvolver um roadmap com as automações organizadas por prioridade, impacto esperado e retorno sobre investimento
@@ -317,38 +317,38 @@ Texto:
 
    * Identificar problemas prioritários da empresa.
    * Entender tarefas/processos que consomem muitos recursos.
-   * Ex.: odontologia (agendamentos), imobiliária (gestão de leads), vendas (qualificação).
+   * Ex.: odontologia (agendamentos), imobiliária (gestêo de leads), vendas (qualificaçêo).
    * Evitar focar somente em IA; analisar soluções sem pressupor IA como única saída.
 
 2. **Análise Profunda das Operações e Stack Tecnológico**
 
    * Mapeamento de processos com líderes de equipe.
-   * Avaliação de softwares e APIs (Salesforce, Dentrix, OpenDental, Zillow).
-   * Avaliação da prontidão para integração e transição de ferramentas.
+   * Avaliaçêo de softwares e APIs (Salesforce, Dentrix, OpenDental, Zillow).
+   * Avaliaçêo da prontidêo para integraçêo e transiçêo de ferramentas.
 
-3. **Avaliação de Oportunidades de Automação**
+3. **Avaliaçêo de Oportunidades de Automaçêo**
 
    * Tarefas de alta viabilidade: mensagens repetitivas, lembretes.
-   * Tarefas de média viabilidade: interações personalizadas, nutrição de leads.
+   * Tarefas de média viabilidade: interações personalizadas, nutriçêo de leads.
    * Uso de GPTs customizados e ferramentas como Make.com ou n8n.
 
-4. **Priorização e Mapeamento de ROI**
+4. **Priorizaçêo e Mapeamento de ROI**
 
    * Roteiro priorizado com quick wins (ex.: lembretes automáticos) e projetos transformadores de longo prazo.
 
-5. **Relatório Detalhado e Roadmap de Implementação**
+5. **Relatório Detalhado e Roadmap de Implementaçêo**
 
-   * Inclui etapas de implementação, desafios previstos e soluções suplementares (Apify, APIs OpenAI).
+   * Inclui etapas de implementaçêo, desafios previstos e soluções suplementares (Apify, APIs OpenAI).
 
-6. **Revisão e Planejamento da Implementação**
+6. **Revisêo e Planejamento da Implementaçêo**
 
-   * Sessão de revisão para esclarecer dúvidas e alinhar o time.
+   * Sessêo de revisêo para esclarecer dúvidas e alinhar o time.
    * Planejamento de cronograma com base nos recursos disponíveis.
 
-7. **Engajamento de Pessoal e Gestão de Mudança**
+7. **Engajamento de Pessoal e Gestêo de Mudança**
 
-   * Garantir participação dos stakeholders e criar campeões internos.
-   * Orientação para treinamento e upskilling da equipe.
+   * Garantir participaçêo dos stakeholders e criar campeões internos.
+   * Orientaçêo para treinamento e upskilling da equipe.
 
 ------------------------------
 

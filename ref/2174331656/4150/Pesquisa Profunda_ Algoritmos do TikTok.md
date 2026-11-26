@@ -5,7 +5,7 @@
 ### Fatores Principais de Ranqueamento
 1. **Interações do Usuário**
    - Curtidas, compartilhamentos, comentários
-   - Tempo de visualização (watch time)
+   - Tempo de visualizaçêo (watch time)
    - Completude do vídeo
    - Re-watches (assistir novamente)
    - Seguir o criador após assistir
@@ -14,20 +14,20 @@
    - Legendas e hashtags
    - Áudio/música utilizada
    - Efeitos e filtros
-   - Duração do vídeo
+   - Duraçêo do vídeo
    - Qualidade visual
 
 3. **Configurações do Usuário**
    - Idioma preferido
-   - Localização geográfica
+   - Localizaçêo geográfica
    - Tipo de dispositivo
    - Configurações de conta
 
-### Sistema de Recomendação
+### Sistema de Recomendaçêo
 - **Machine Learning**: Redes neurais profundas
 - **Collaborative Filtering**: Baseado em usuários similares
 - **Content-Based Filtering**: Baseado no conteúdo consumido
-- **Real-time Learning**: Adaptação contínua às preferências
+- **Real-time Learning**: Adaptaçêo contínua às preferências
 
 ## Algoritmo do TikTok Shop
 
@@ -39,7 +39,7 @@
    - Compras realizadas
 
 2. **Performance do Vendedor**
-   - Taxa de conversão
+   - Taxa de conversêo
    - Avaliações e reviews
    - Tempo de resposta
    - Histórico de vendas
@@ -48,9 +48,9 @@
    - Qualidade do vídeo promocional
    - Clareza das informações do produto
    - Uso de hashtags relevantes
-   - Integração natural produto-conteúdo
+   - Integraçêo natural produto-conteúdo
 
-### Algoritmo de Recomendação de Produtos
+### Algoritmo de Recomendaçêo de Produtos
 - **Personalized Shopping Feed**: Feed personalizado baseado em comportamento
 - **Dynamic Product Showcasing**: IA determina ordem de produtos
 - **Cross-selling Intelligence**: Recomendações de produtos relacionados
@@ -60,23 +60,23 @@
 ### Fatores para Live Commerce
 1. **Métricas de Engajamento em Tempo Real**
    - Número de espectadores simultâneos
-   - Duração média de visualização
+   - Duraçêo média de visualizaçêo
    - Interações durante a live (comentários, curtidas)
    - Picos de audiência
 
 2. **Performance de Vendas na Live**
-   - Produtos vendidos durante a transmissão
-   - Taxa de conversão em tempo real
+   - Produtos vendidos durante a transmissêo
+   - Taxa de conversêo em tempo real
    - Valor médio do pedido
    - Interações com produtos mostrados
 
-3. **Qualidade da Transmissão**
-   - Estabilidade da conexão
+3. **Qualidade da Transmissêo**
+   - Estabilidade da conexêo
    - Qualidade de áudio e vídeo
    - Frequência de transmissões
-   - Duração das lives
+   - Duraçêo das lives
 
-### Sistema de Distribuição para Lives
+### Sistema de Distribuiçêo para Lives
 - **Real-time Boost**: Algoritmo impulsiona lives com alto engajamento
 - **Audience Matching**: Direciona para audiência mais propensa a comprar
 - **Time-sensitive Promotion**: Prioriza promoções limitadas no tempo
@@ -85,17 +85,17 @@
 
 ### Arquitetura do Sistema
 - **Multi-stage Ranking**: Sistema de ranqueamento em múltiplas etapas
-- **Candidate Generation**: Geração de candidatos a conteúdo
+- **Candidate Generation**: Geraçêo de candidatos a conteúdo
 - **Ranking Models**: Modelos de ranqueamento específicos
 - **Real-time Serving**: Servimento em tempo real
 
 ### Fatores de Qualidade
-- **Video Quality Score**: Pontuação de qualidade técnica
-- **Content Authenticity**: Detecção de conteúdo autêntico vs artificial
+- **Video Quality Score**: Pontuaçêo de qualidade técnica
+- **Content Authenticity**: Detecçêo de conteúdo autêntico vs artificial
 - **Engagement Velocity**: Velocidade de engajamento inicial
-- **Retention Metrics**: Métricas de retenção de audiência
+- **Retention Metrics**: Métricas de retençêo de audiência
 
-### Personalização Avançada
+### Personalizaçêo Avançada
 - **Interest Graph**: Grafo de interesses do usuário
 - **Behavioral Patterns**: Padrões comportamentais
 - **Temporal Preferences**: Preferências temporais
