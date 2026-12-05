@@ -69,7 +69,7 @@ Texto:
 Se quiser gerar variações desse prompt, posso adaptar para:
 
 * Estilo **infográfico flat**
-* Estética **cARCKHÉtográfica escura**
+* Estética **cinematográfica escura**
 * Versêo **minimalista para redes sociais**
 * Visual **emocional com idosos ou expressões humanas reais**
 

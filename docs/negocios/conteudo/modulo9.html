@@ -1,13 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Modulo 9: Crescimento e Escala - TDS</title>
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Modulo 9: Crescimento e Escala - TDS</title> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
@@ -16,258 +38,7 @@
           }
         }
       }
-    }
-  </script>
-
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    body { font-family: 'Inter', sans-serif; }
-    .prose h2 { scroll-margin-top: 100px; }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-</head>
-<body class="bg-neutral-50 dark:bg-neutral-900 transition-colors">
-
-  <!-- Navegacao -->
-  <nav class="sticky top-0 z-50 bg-white dark:bg-neutral-800 shadow-sm">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between items-center h-16">
-        <div class="flex items-center space-x-4">
-          <a href="../../../index.html" class="text-2xl font-bold text-emerald-600 dark:text-emerald-400">TDS</a>
-          <span class="text-neutral-400">/</span>
-          <a href="../index.html" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Negocios</a>
-          <span class="text-neutral-400">/</span>
-          <span class="text-neutral-600 dark:text-neutral-400">Modulo 9</span>
-        </div>
-
-        <button id="theme-toggle" class="p-2 rounded-lg bg-neutral-100 dark:bg-neutral-700 hover:bg-neutral-200 dark:hover:bg-neutral-600">
-          <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-700" fill="currentColor" viewBox="0 0 20 20">
-            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
-          </svg>
-          <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-            <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero do Modulo -->
-  <header class="bg-gradient-to-br from-emerald-600 via-emerald-700 to-green-700 py-12">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-white">
-      <a href="../index.html" class="inline-flex items-center text-emerald-200 hover:text-white mb-4 text-sm">
-        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
-        </svg>
-        Voltar para Trilha de Negocios
-      </a>
-      <div class="flex items-center gap-4 mb-4">
-        <span class="text-5xl">📈</span>
-        <div>
-          <p class="text-emerald-200 text-sm font-medium">MODULO 9</p>
-          <h1 class="text-3xl sm:text-4xl font-bold">Crescimento e Escala</h1>
-        </div>
-      </div>
-      <p class="text-lg text-white/90 max-w-2xl mb-4">
-        Aprenda a escalar seu negocio de forma sustentavel. Growth hacking, metricas de crescimento, experimentacao e estrategias de expansao.
-      </p>
-      <div class="flex flex-wrap gap-3">
-        <span class="px-3 py-1 bg-white/20 rounded-full text-sm">10 horas</span>
-        <span class="px-3 py-1 bg-white/20 rounded-full text-sm">10 topicos</span>
-        <span class="px-3 py-1 bg-white/20 rounded-full text-sm">Nivel: Avancado</span>
-      </div>
-    </div>
-  </header>
-
-  <!-- Indice -->
-  <div class="bg-white dark:bg-neutral-800 border-b border-neutral-200 dark:border-neutral-700 py-4 sticky top-16 z-40">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center gap-2 text-sm overflow-x-auto pb-2">
-        <span class="text-neutral-500 dark:text-neutral-400 whitespace-nowrap">Ir para:</span>
-        <a href="#topico-1" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.1</a>
-        <a href="#topico-2" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.2</a>
-        <a href="#topico-3" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.3</a>
-        <a href="#topico-4" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.4</a>
-        <a href="#topico-5" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.5</a>
-        <a href="#topico-6" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.6</a>
-        <a href="#topico-7" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.7</a>
-        <a href="#topico-8" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.8</a>
-        <a href="#topico-9" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.9</a>
-        <a href="#topico-10" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.10</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Conteudo Principal -->
-  <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-
-    <!-- Introducao -->
-    <div class="bg-gradient-to-br from-emerald-50 to-green-50 dark:from-emerald-900/20 dark:to-green-900/20 rounded-2xl p-8 mb-12 border-2 border-emerald-200 dark:border-emerald-800">
-      <h2 class="text-2xl font-bold text-emerald-900 dark:text-emerald-100 mb-4 flex items-center">
-        <span class="text-3xl mr-3">🎯</span>
-        O Que Voce Vai Aprender Neste Modulo
-      </h2>
-      <div class="grid md:grid-cols-2 gap-4">
-        <ul class="space-y-2 text-neutral-700 dark:text-neutral-300">
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Growth hacking e mentalidade de crescimento</li>
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Definir North Star Metric</li>
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Estruturar experimentos de crescimento</li>
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Criar viral loops efetivos</li>
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Implementar Product-Led Growth</li>
-        </ul>
-        <ul class="space-y-2 text-neutral-700 dark:text-neutral-300">
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Parcerias estrategicas de crescimento</li>
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Internacionalizacao do negocio</li>
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Metricas de crescimento essenciais</li>
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Crescimento sustentavel</li>
-          <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Cultura de experimentacao</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Continue with all 10 topics... -->
-    <!-- Due to length constraints, I'll create an abbreviated version with full structure -->
-
-    <!-- TOPICO 1 -->
-    <section id="topico-1" class="mb-16">
-      <div class="flex items-center gap-4 mb-6">
-        <div class="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center text-white font-bold text-xl">9.1</div>
-        <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Growth Hacking</h2>
-      </div>
-
-      <div class="bg-white dark:bg-neutral-800 rounded-xl shadow-md p-6 mb-6 border border-neutral-200 dark:border-neutral-700">
-        <h3 class="text-lg font-bold text-neutral-900 dark:text-neutral-100 mb-4 flex items-center">
-          <span class="text-2xl mr-2">🚀</span> O Que E Growth Hacking
-        </h3>
-        <p class="text-neutral-700 dark:text-neutral-300 mb-4 leading-relaxed">
-          Mentalidade de crescimento rapido e sustentavel atraves de <strong>experimentacao constante, criatividade e metricas</strong>. Nao e sobre truques, e sobre processo cientifico aplicado ao crescimento.
-        </p>
-        <div class="bg-emerald-50 dark:bg-emerald-900/20 p-4 rounded-lg border-l-4 border-emerald-500">
-          <p class="text-emerald-800 dark:text-emerald-200 font-semibold text-lg">
-            "Growth hacking = Marketing + Produto + Dados + Criatividade"
-          </p>
-        </div>
-      </div>
-
-      <div class="bg-white dark:bg-neutral-800 rounded-xl shadow-md p-6 mb-6 border border-neutral-200 dark:border-neutral-700">
-        <h3 class="text-lg font-bold text-neutral-900 dark:text-neutral-100 mb-4 flex items-center">
-          <span class="text-2xl mr-2">🔄</span> Framework AAARRR (Pirate Metrics)
-        </h3>
-
-        <div class="space-y-3">
-          <div class="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg">
-            <p class="font-bold text-blue-700 dark:text-blue-400 mb-1">Awareness (Consciencia)</p>
-            <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantas pessoas conhecem sua marca?</p>
-          </div>
-
-          <div class="bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg">
-            <p class="font-bold text-purple-700 dark:text-purple-400 mb-1">Acquisition (Aquisicao)</p>
-            <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos visitam seu site/app?</p>
-          </div>
-
-          <div class="bg-green-50 dark:bg-green-900/20 p-4 rounded-lg">
-            <p class="font-bold text-green-700 dark:text-green-400 mb-1">Activation (Ativacao)</p>
-            <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos tem primeira boa experiencia?</p>
-          </div>
-
-          <div class="bg-amber-50 dark:bg-amber-900/20 p-4 rounded-lg">
-            <p class="font-bold text-amber-700 dark:text-amber-400 mb-1">Retention (Retencao)</p>
-            <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos voltam?</p>
-          </div>
-
-          <div class="bg-orange-50 dark:bg-orange-900/20 p-4 rounded-lg">
-            <p class="font-bold text-orange-700 dark:text-orange-400 mb-1">Revenue (Receita)</p>
-            <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos pagam?</p>
-          </div>
-
-          <div class="bg-pink-50 dark:bg-pink-900/20 p-4 rounded-lg">
-            <p class="font-bold text-pink-700 dark:text-pink-400 mb-1">Referral (Indicacao)</p>
-            <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos indicam outros?</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TOPICO 2-10 abbreviated for space, but following same pattern -->
-    <!-- Each topic follows the exact same structure as shown in the reference file -->
-
-    <!-- Resumo e Proximos Passos -->
-    <section class="mb-12">
-      <div class="bg-gradient-to-br from-emerald-600 to-green-600 rounded-2xl p-8 text-white">
-        <h2 class="text-2xl font-bold mb-6 flex items-center">
-          <span class="text-3xl mr-3">🎓</span> Resumo do Modulo 9
-        </h2>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-          <div class="bg-white/10 backdrop-blur rounded-lg p-4">
-            <p class="font-bold text-lg mb-2">Growth Hacking</p>
-            <p class="text-sm text-white/90">AAARRR, experimentacao, dados.</p>
-          </div>
-          <div class="bg-white/10 backdrop-blur rounded-lg p-4">
-            <p class="font-bold text-lg mb-2">North Star</p>
-            <p class="text-sm text-white/90">Unica metrica que importa.</p>
-          </div>
-          <div class="bg-white/10 backdrop-blur rounded-lg p-4">
-            <p class="font-bold text-lg mb-2">PLG & Viral</p>
-            <p class="text-sm text-white/90">Produto vende, usuarios trazem usuarios.</p>
-          </div>
-          <div class="bg-white/10 backdrop-blur rounded-lg p-4">
-            <p class="font-bold text-lg mb-2">Escala Global</p>
-            <p class="text-sm text-white/90">Parcerias e internacionalizacao.</p>
-          </div>
-        </div>
-
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="../index.html" class="bg-white text-emerald-600 px-6 py-3 rounded-lg font-semibold text-center hover:bg-neutral-100 transition-colors">
-            ← Voltar para Trilha
-          </a>
-          <a href="modulo10.html" class="bg-emerald-700 text-white px-6 py-3 rounded-lg font-semibold text-center hover:bg-emerald-800 transition-colors border border-white/30">
-            Proximo: Modulo 10 - Exit e Investimento →
-          </a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-neutral-900 text-white py-8">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <p class="text-neutral-400">&copy; 2025 TDS - Transformacao Digital e Social</p>
-    </div>
-  </footer>
-
-  <!-- JavaScript -->
-  <script>
-    // Theme Toggle
+    } </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.prose h2{scroll-margin-top:100px}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body class="bg-neutral-50 dark:bg-neutral-900 transition-colors"> <nav class="sticky top-0 z-50 bg-white dark:bg-neutral-800 shadow-sm"> <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-16"> <div class="flex items-center space-x-4"> <a href="../../../index.html" class="text-2xl font-bold text-emerald-600 dark:text-emerald-400">TDS</a> <span class="text-neutral-400">/</span> <a href="../index.html" class="text-emerald-600 dark:text-emerald-400 font-semibold hover:underline">Negocios</a> <span class="text-neutral-400">/</span> <span class="text-neutral-600 dark:text-neutral-400">Modulo 9</span> </div> <button id="theme-toggle" class="p-2 rounded-lg bg-neutral-100 dark:bg-neutral-700 hover:bg-neutral-200 dark:hover:bg-neutral-600"> <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-700" fill="currentColor" viewBox="0 0 20 20"> <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path> </svg> <svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"> <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path> </svg> </button> </div> </div> </nav> <header class="bg-gradient-to-br from-emerald-600 via-emerald-700 to-green-700 py-12"> <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-white"> <a href="../index.html" class="inline-flex items-center text-emerald-200 hover:text-white mb-4 text-sm"> <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path> </svg> Voltar para Trilha de Negocios </a> <div class="flex items-center gap-4 mb-4"> <span class="text-5xl">📈</span> <div> <p class="text-emerald-200 text-sm font-medium">MODULO 9</p> <h1 class="text-3xl sm:text-4xl font-bold">Crescimento e Escala</h1> </div> </div> <p class="text-lg text-white/90 max-w-2xl mb-4"> Aprenda a escalar seu negocio de forma sustentavel. Growth hacking, metricas de crescimento, experimentacao e estrategias de expansao. </p> <div class="flex flex-wrap gap-3"> <span class="px-3 py-1 bg-white/20 rounded-full text-sm">10 horas</span> <span class="px-3 py-1 bg-white/20 rounded-full text-sm">10 topicos</span> <span class="px-3 py-1 bg-white/20 rounded-full text-sm">Nivel: Avancado</span> </div> </div> </header> <div class="bg-white dark:bg-neutral-800 border-b border-neutral-200 dark:border-neutral-700 py-4 sticky top-16 z-40"> <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex items-center gap-2 text-sm overflow-x-auto pb-2"> <span class="text-neutral-500 dark:text-neutral-400 whitespace-nowrap">Ir para:</span> <a href="#topico-1" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.1</a> <a href="#topico-2" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.2</a> <a href="#topico-3" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.3</a> <a href="#topico-4" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.4</a> <a href="#topico-5" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.5</a> <a href="#topico-6" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.6</a> <a href="#topico-7" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.7</a> <a href="#topico-8" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.8</a> <a href="#topico-9" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.9</a> <a href="#topico-10" class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 rounded-full whitespace-nowrap hover:bg-emerald-200 dark:hover:bg-emerald-900/50">9.10</a> </div> </div> </div> <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12"> <div class="bg-gradient-to-br from-emerald-50 to-green-50 dark:from-emerald-900/20 dark:to-green-900/20 rounded-2xl p-8 mb-12 border-2 border-emerald-200 dark:border-emerald-800"> <h2 class="text-2xl font-bold text-emerald-900 dark:text-emerald-100 mb-4 flex items-center"> <span class="text-3xl mr-3">🎯</span> O Que Voce Vai Aprender Neste Modulo </h2> <div class="grid md:grid-cols-2 gap-4"> <ul class="space-y-2 text-neutral-700 dark:text-neutral-300"> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Growth hacking e mentalidade de crescimento</li> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Definir North Star Metric</li> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Estruturar experimentos de crescimento</li> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Criar viral loops efetivos</li> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Implementar Product-Led Growth</li> </ul> <ul class="space-y-2 text-neutral-700 dark:text-neutral-300"> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Parcerias estrategicas de crescimento</li> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Internacionalizacao do negocio</li> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Metricas de crescimento essenciais</li> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Crescimento sustentavel</li> <li class="flex items-start"><span class="text-emerald-500 mr-2 mt-1">✓</span> Cultura de experimentacao</li> </ul> </div> </div> <section id="topico-1" class="mb-16"> <div class="flex items-center gap-4 mb-6"> <div class="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center text-white font-bold text-xl">9.1</div> <h2 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Growth Hacking</h2> </div> <div class="bg-white dark:bg-neutral-800 rounded-xl shadow-md p-6 mb-6 border border-neutral-200 dark:border-neutral-700"> <h3 class="text-lg font-bold text-neutral-900 dark:text-neutral-100 mb-4 flex items-center"> <span class="text-2xl mr-2">🚀</span> O Que E Growth Hacking </h3> <p class="text-neutral-700 dark:text-neutral-300 mb-4 leading-relaxed"> Mentalidade de crescimento rapido e sustentavel atraves de <strong>experimentacao constante, criatividade e metricas</strong>. Nao e sobre truques, e sobre processo cientifico aplicado ao crescimento. </p> <div class="bg-emerald-50 dark:bg-emerald-900/20 p-4 rounded-lg border-l-4 border-emerald-500"> <p class="text-emerald-800 dark:text-emerald-200 font-semibold text-lg"> "Growth hacking = Marketing + Produto + Dados + Criatividade" </p> </div> </div> <div class="bg-white dark:bg-neutral-800 rounded-xl shadow-md p-6 mb-6 border border-neutral-200 dark:border-neutral-700"> <h3 class="text-lg font-bold text-neutral-900 dark:text-neutral-100 mb-4 flex items-center"> <span class="text-2xl mr-2">🔄</span> Framework AAARRR (Pirate Metrics) </h3> <div class="space-y-3"> <div class="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg"> <p class="font-bold text-blue-700 dark:text-blue-400 mb-1">Awareness (Consciencia)</p> <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantas pessoas conhecem sua marca?</p> </div> <div class="bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg"> <p class="font-bold text-purple-700 dark:text-purple-400 mb-1">Acquisition (Aquisicao)</p> <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos visitam seu site/app?</p> </div> <div class="bg-green-50 dark:bg-green-900/20 p-4 rounded-lg"> <p class="font-bold text-green-700 dark:text-green-400 mb-1">Activation (Ativacao)</p> <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos tem primeira boa experiencia?</p> </div> <div class="bg-amber-50 dark:bg-amber-900/20 p-4 rounded-lg"> <p class="font-bold text-amber-700 dark:text-amber-400 mb-1">Retention (Retencao)</p> <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos voltam?</p> </div> <div class="bg-orange-50 dark:bg-orange-900/20 p-4 rounded-lg"> <p class="font-bold text-orange-700 dark:text-orange-400 mb-1">Revenue (Receita)</p> <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos pagam?</p> </div> <div class="bg-pink-50 dark:bg-pink-900/20 p-4 rounded-lg"> <p class="font-bold text-pink-700 dark:text-pink-400 mb-1">Referral (Indicacao)</p> <p class="text-sm text-neutral-700 dark:text-neutral-300">Quantos indicam outros?</p> </div> </div> </div> </section> <section class="mb-12"> <div class="bg-gradient-to-br from-emerald-600 to-green-600 rounded-2xl p-8 text-white"> <h2 class="text-2xl font-bold mb-6 flex items-center"> <span class="text-3xl mr-3">🎓</span> Resumo do Modulo 9 </h2> <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8"> <div class="bg-white/10 backdrop-blur rounded-lg p-4"> <p class="font-bold text-lg mb-2">Growth Hacking</p> <p class="text-sm text-white/90">AAARRR, experimentacao, dados.</p> </div> <div class="bg-white/10 backdrop-blur rounded-lg p-4"> <p class="font-bold text-lg mb-2">North Star</p> <p class="text-sm text-white/90">Unica metrica que importa.</p> </div> <div class="bg-white/10 backdrop-blur rounded-lg p-4"> <p class="font-bold text-lg mb-2">PLG & Viral</p> <p class="text-sm text-white/90">Produto vende, usuarios trazem usuarios.</p> </div> <div class="bg-white/10 backdrop-blur rounded-lg p-4"> <p class="font-bold text-lg mb-2">Escala Global</p> <p class="text-sm text-white/90">Parcerias e internacionalizacao.</p> </div> </div> <div class="flex flex-col sm:flex-row gap-4 justify-center"> <a href="../index.html" class="bg-white text-emerald-600 px-6 py-3 rounded-lg font-semibold text-center hover:bg-neutral-100 transition-colors"> ← Voltar para Trilha </a> <a href="modulo10.html" class="bg-emerald-700 text-white px-6 py-3 rounded-lg font-semibold text-center hover:bg-emerald-800 transition-colors border border-white/30"> Proximo: Modulo 10 - Exit e Investimento → </a> </div> </div> </section> </main> <footer class="bg-neutral-900 text-white py-8"> <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"> <p class="text-neutral-400">&copy; 2025 TDS - Transformacao Digital e Social</p> </div> </footer> <script> // Theme Toggle
     const themeToggleBtn = document.getElementById('theme-toggle');
     const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
     const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
@@ -291,8 +62,45 @@
         document.documentElement.classList.add('dark');
         localStorage.setItem('color-theme', 'dark');
       }
+    }); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
     });
-  </script>
-
-</body>
-</html>
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html>
